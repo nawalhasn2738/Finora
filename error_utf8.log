@@ -1,0 +1,133 @@
+﻿python : Traceback 
+(most recent call 
+last):
+At line:1 char:1
++ python scripts/test_
+engine.py 2> error.log
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Traceback    
+ (most recent call    
+ last)::String) [    
+], RemoteExceptio    n
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  File "C:\Users\khapl
+\Documents\sem 8\NLP P
+roject\FinoraWebApp\sc
+ripts\test_engine.py",
+ line 34, in <module>
+    result = generate_
+forecast(expenses, 
+months_ahead=3)
+             ^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^
+  File "C:\Users\khapl
+\Documents\sem 8\NLP P
+roject\FinoraWebApp\ba
+ckend\app\forecasting\
+engine.py", line 48, 
+in generate_forecast
+    
+inflation_multiplier 
+= get_inflation_multip
+lier(months_ahead)
+                      
+     ^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khapl
+\Documents\sem 8\NLP P
+roject\FinoraWebApp\ba
+ckend\app\forecasting\
+economic_data.py", 
+line 36, in get_inflat
+ion_multiplier
+    annual_rate = get_
+current_inflation_rate
+()
+                  ^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "C:\Users\khapl
+\Documents\sem 8\NLP P
+roject\FinoraWebApp\ba
+ckend\app\forecasting\
+economic_data.py", 
+line 31, in get_curren
+t_inflation_rate
+    df = 
+load_cpi_data()
+         
+^^^^^^^^^^^^^^^
+  File "C:\Users\khapl
+\Documents\sem 8\NLP P
+roject\FinoraWebApp\ba
+ckend\app\forecasting\
+economic_data.py", 
+line 23, in 
+load_cpi_data
+    return 
+pd.DataFrame({
+           
+^^^^^^^^^^^^^^
+  File "C:\Users\khapl
+\AppData\Local\Program
+s\Python\Python311\Lib
+\site-packages\pandas\
+core\frame.py", line 
+769, in __init__
+    mgr = 
+dict_to_mgr(data, 
+index, columns, 
+dtype=dtype, 
+copy=copy)
+          ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^
+  File "C:\Users\khapl
+\AppData\Local\Program
+s\Python\Python311\Lib
+\site-packages\pandas\
+core\internals\constru
+ction.py", line 460, 
+in dict_to_mgr
+    return 
+arrays_to_mgr(arrays, 
+columns, index, 
+dtype=dtype, 
+consolidate=copy)
+           ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^
+  File "C:\Users\khapl
+\AppData\Local\Program
+s\Python\Python311\Lib
+\site-packages\pandas\
+core\internals\constru
+ction.py", line 113, 
+in arrays_to_mgr
+    index = 
+_extract_index(arrays)
+            
+^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khapl
+\AppData\Local\Program
+s\Python\Python311\Lib
+\site-packages\pandas\
+core\internals\constru
+ction.py", line 643, 
+in _extract_index
+    raise 
+ValueError("All 
+arrays must be of the 
+same length")
+ValueError: All 
+arrays must be of the 
+same length

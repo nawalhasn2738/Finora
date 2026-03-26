@@ -1,5 +1,7 @@
 import pandas as pd
 from app.forecasting.economic_data import get_current_inflation_rate, get_inflation_multiplier
+from app.forecasting.arima_model import get_arima_forecast
+from app.forecasting.lstm_model import get_lstm_forecast
 
 def generate_forecast(expenses: list, months_ahead: int = 3) -> dict:
     """
@@ -49,14 +51,26 @@ def generate_forecast(expenses: list, months_ahead: int = 3) -> dict:
     likely_by_cat = {}
     likely_total = 0
 
-    for cat, avg_amount in avg_monthly_by_cat.items():
+    for cat in avg_monthly_by_cat.keys():
         cat_df = df[df['category'] == cat]
         
         # Determine if this category is predominantly inflation sensitive
         is_sensitive = cat_df['is_inflation_sensitive'].mode()[0] if not cat_df.empty else False
         
-        # Base likely cost for the period (average monthly * months_ahead)
-        period_cost = avg_amount * months_ahead
+        # Get historical monthly series for this category
+        monthly_series = cat_df.groupby('month_period')['amount'].sum().reset_index()
+        monthly_series['month_period'] = monthly_series['month_period'].dt.to_timestamp()
+        monthly_series = monthly_series.set_index('month_period')['amount']
+        
+        # 1. ARIMA Forecast
+        arima_preds = get_arima_forecast(monthly_series, months_ahead)
+        
+        # 2. LSTM Forecast
+        lstm_preds = get_lstm_forecast(monthly_series.tolist(), months_ahead)
+        
+        # 3. Hybrid 'Likely' Cost (Average of ARIMA and LSTM)
+        hybrid_preds = [(a + l) / 2 for a, l in zip(arima_preds, lstm_preds)]
+        period_cost = sum(hybrid_preds)
         
         if is_sensitive:
             period_cost *= inflation_multiplier

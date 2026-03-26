@@ -1,0 +1,2001 @@
+id,date,description,amount,currency,category,vendor,is_recurring,is_inflation_sensitive
+1,2023-05-06,Weekend grocery,9699,PKR,Food,KFC,False,True
+2,2023-10-03,Monthly electricity bill,45546,PKR,Utilities,StormFiber,True,True
+3,2023-03-30,Upwork withdrawal,227193,PKR,Salary,Upwork,True,False
+4,2024-01-07,Freelance project payment,73343,PKR,Salary,Upwork,True,False
+5,2023-05-10,Freelance project payment,63108,PKR,Salary,Fiverr,True,False
+6,2023-06-15,Medicines from pharmacy,1365,PKR,Healthcare,Chughtai Lab,False,False
+7,2023-05-17,Eid clothes (store),11220,PKR,Shopping,Outfitters,False,False
+8,2023-10-23,Petrol refill,4871,PKR,Transport,Careem,False,True
+9,2023-04-17,Online shopping on Daraz,14825,PKR,Shopping,Alkaram Studio,False,False
+10,2024-02-02,Birthday gift,14908,PKR,Other,Miscellaneous,False,False
+11,2023-12-01,Chicken and veggies,11136,PKR,Food,Chase Up,False,True
+12,2023-12-30,Flight to Lahore,23.93,USD,Travel,PIA,False,False
+13,2024-03-17,Winter jacket (store),7777,PKR,Shopping,J.,False,False
+14,2023-07-24,Gas bill for Feb,35873,PKR,Utilities,K-Electric,True,True
+15,2024-01-19,Vacation trip airfare,35560,PKR,Travel,Booking.com,False,False
+16,2023-09-09,Monthly salary deposit,720.51,USD,Salary,Freelance Client XYZ,True,False
+17,2024-02-12,Upwork withdrawal,97109,PKR,Salary,Freelance Client XYZ,True,False
+18,2023-03-13,Medicines from pharmacy (dawa),9184,PKR,Healthcare,Chughtai Lab,False,False
+19,2023-12-12,Petrol refill,8453,PKR,Transport,Total Parco,False,True
+20,2023-09-04,Lunch delivery via Foodpanda,11010,PKR,Food,Imtiaz Super Market,False,True
+21,2023-08-08,Weekend grocery,605,PKR,Food,Local Sabzi Wala,False,True
+22,2023-08-13,Doctor consultation,10401,PKR,Healthcare,Chughtai Lab,False,False
+23,2023-02-28,Uber to saddar,5677,PKR,Transport,Bykea,False,True
+24,2023-09-01,Gym membership fee,8953,PKR,Subscriptions,Gym,True,False
+25,2023-12-20,Winter jacket,9060,PKR,Shopping,J.,False,False
+26,2023-06-24,Gas bill for Mar,19172,PKR,Utilities,WASA,True,True
+27,2023-12-02,Petrol refill (rickshaw),3823,PKR,Transport,Shell,False,True
+28,2023-06-02,Water tanker,42465,PKR,Utilities,PTCL,True,True
+29,2023-04-24,Dinner with friends (atta),8976,PKR,Food,Local Sabzi Wala,False,True
+30,2023-12-14,Gym membership fee,712,PKR,Subscriptions,Gym,True,False
+31,2023-04-29,Dinner with friends,5846,PKR,Food,Meat One,False,True
+32,2024-02-28,Weekend grocery,1402,PKR,Food,Meat One,False,True
+33,2023-01-11,Chicken and veggies (qeema),11059,PKR,Food,KFC,False,True
+34,2024-02-23,Careem daily commute,4006,PKR,Transport,Shell,False,True
+35,2023-03-28,Monthly electricity bill,27924,PKR,Utilities,WASA,True,True
+36,2023-02-07,Flight to Lahore,40589,PKR,Travel,PIA,False,False
+37,2023-08-24,Blood test lab (dawa),1036,PKR,Healthcare,Aga Khan Hospital,False,False
+38,2023-05-26,Eid clothes,13892,PKR,Shopping,Outfitters,False,False
+39,2023-08-16,Ride to work,5935,PKR,Transport,InDrive,False,True
+40,2024-03-10,Ride to work,1814,PKR,Transport,Total Parco,False,True
+41,2023-07-04,Chicken and veggies (daal),6100,PKR,Food,Imtiaz Super Market,False,True
+42,2024-03-06,Dinner with friends,522,PKR,Food,Foodpanda,False,True
+43,2023-12-19,Dinner with friends,8469,PKR,Food,Chase Up,False,True
+44,2023-10-17,New shoes,4485,PKR,Shopping,Outfitters,False,False
+45,2023-08-29,Online shopping on Daraz (store),7848,PKR,Shopping,Khaadi,False,False
+46,2023-01-14,Freelance project payment,154304,PKR,Salary,Freelance Client XYZ,True,False
+47,2024-03-01,Freelance project payment,289667,PKR,Salary,Upwork,True,False
+48,2023-02-18,Textbooks purchase,18776,PKR,Education,NUST,True,False
+49,2024-01-25,Lunch delivery via Foodpanda,8629,PKR,Food,Meat One,False,True
+50,2023-03-13,Lunch delivery via Foodpanda,7949,PKR,Food,Imtiaz Super Market,False,True
+51,2024-03-08,Eid clothes,2523,PKR,Shopping,Daraz,False,False
+52,2023-01-21,Weekend grocery,8833,PKR,Food,Meat One,False,True
+53,2023-01-14,Lunch delivery via Foodpanda (qeema),3057,PKR,Food,Imtiaz Super Market,False,True
+54,2023-11-25,Random expense,13111,PKR,Other,Miscellaneous,False,False
+55,2023-10-02,Careem daily commute,8787,PKR,Transport,Bykea,False,True
+56,2023-11-19,Dinner with friends,3062,PKR,Food,Local Sabzi Wala,False,True
+57,2023-05-14,Monthly salary deposit,198628,PKR,Salary,Fiverr,True,False
+58,2023-07-15,Internet renewal,24282,PKR,Utilities,Sui Southern Gas,True,True
+59,2024-03-03,Dinner with friends (qeema),14370,PKR,Food,Local Sabzi Wala,False,True
+60,2024-02-10,New shoes,4683,PKR,Shopping,J.,False,False
+61,2023-02-15,New shoes,5577,PKR,Shopping,Daraz,False,False
+62,2024-01-23,Careem daily commute,5158,PKR,Transport,Total Parco,False,True
+63,2023-12-24,Gym membership fee,8463,PKR,Subscriptions,Amazon Prime,True,False
+64,2023-02-18,Doctor consultation,12375,PKR,Healthcare,Local Pharmacy,False,False
+65,2023-08-08,New shoes (store),5665,PKR,Shopping,Outfitters,False,False
+66,2023-04-17,New shoes (store),6493,PKR,Shopping,Outfitters,False,False
+67,2023-09-02,Textbooks purchase,43932,PKR,Education,School Fee,True,False
+68,2023-08-26,Medicines from pharmacy,10678,PKR,Healthcare,Aga Khan Hospital,False,False
+69,2024-01-19,Lunch delivery via Foodpanda,3321,PKR,Food,KFC,False,True
+70,2023-01-06,Gas bill for Apr (wifi),43183,PKR,Utilities,Sui Southern Gas,True,True
+71,2023-07-09,Charity donation,12361,PKR,Other,Edhi Foundation,False,False
+72,2023-12-25,Vacation trip airfare,147.46,USD,Travel,Booking.com,False,False
+73,2023-04-16,Lunch delivery via Foodpanda,6416,PKR,Food,KFC,False,True
+74,2023-07-24,Semester fee,42992,PKR,Education,LUMS,True,False
+75,2023-12-09,Chicken and veggies,2956,PKR,Food,Imtiaz Super Market,False,True
+76,2023-06-03,Freelance project payment,154764,PKR,Salary,Employer A,True,False
+77,2023-12-01,Upwork withdrawal,125892,PKR,Salary,Upwork,True,False
+78,2023-04-25,Monthly salary deposit,269268,PKR,Salary,Employer A,True,False
+79,2023-02-06,Spotify premium,2464,PKR,Subscriptions,Amazon Prime,True,False
+80,2023-04-05,Monthly salary deposit,199246,PKR,Salary,Employer A,True,False
+81,2023-10-25,Doctor consultation,2033,PKR,Healthcare,Shaukat Khanum,False,False
+82,2023-10-29,Gas bill for Mar,49418,PKR,Utilities,StormFiber,True,True
+83,2023-04-09,Weekend grocery,938,PKR,Food,Imtiaz Super Market,False,True
+84,2023-08-17,Weekend grocery,835,PKR,Food,Meat One,False,True
+85,2023-06-15,New shoes,12004,PKR,Shopping,Daraz,False,False
+86,2023-10-11,Lunch delivery via Foodpanda,12648,PKR,Food,Local Sabzi Wala,False,True
+87,2023-08-07,Dinner with friends,1891,PKR,Food,Chase Up,False,True
+88,2023-01-22,Lunch delivery via Foodpanda (atta),8224,PKR,Food,Chase Up,False,True
+89,2023-05-11,Careem daily commute,2506,PKR,Transport,Shell,False,True
+90,2024-03-20,Doctor consultation (clinic),8721,PKR,Healthcare,Local Pharmacy,False,False
+91,2023-01-10,Monthly electricity bill (wifi),14071,PKR,Utilities,PTCL,True,True
+92,2023-12-07,Ride to work (bus fare),1302,PKR,Transport,Careem,False,True
+93,2023-03-17,Freelance project payment,197405,PKR,Salary,Freelance Client XYZ,True,False
+94,2023-07-27,Upwork withdrawal,82921,PKR,Salary,Freelance Client XYZ,True,False
+95,2023-02-19,Chicken and veggies (qeema),4146,PKR,Food,Local Sabzi Wala,False,True
+96,2023-05-01,Chicken and veggies (atta),12756,PKR,Food,Meat One,False,True
+97,2023-01-03,Course registration,129.21,USD,Education,IBA,True,False
+98,2023-08-15,Lunch delivery via Foodpanda,12811,PKR,Food,Foodpanda,False,True
+99,2023-11-08,Petrol refill (rickshaw),6929,PKR,Transport,Shell,False,True
+100,2024-01-21,Internet renewal,23614,PKR,Utilities,PTCL,True,True
+101,2023-07-04,Dinner with friends (daal),1987,PKR,Food,Meat One,False,True
+102,2024-02-09,New shoes,4877,PKR,Shopping,Alkaram Studio,False,False
+103,2023-09-10,Weekend grocery,12992,PKR,Food,KFC,False,True
+104,2024-01-16,Lunch delivery via Foodpanda,5409,PKR,Food,Chase Up,False,True
+105,2023-11-29,Hotel booking in Islamabad,17344,PKR,Travel,Booking.com,False,False
+106,2024-01-12,Hotel booking in Islamabad,20113,PKR,Travel,Airbnb,False,False
+107,2023-08-13,Freelance project payment,284706,PKR,Salary,Freelance Client XYZ,True,False
+108,2023-03-16,Chicken and veggies,4458,PKR,Food,Imtiaz Super Market,False,True
+109,2023-05-03,Dinner with friends,10675,PKR,Food,Imtiaz Super Market,False,True
+110,2023-01-27,Chicken and veggies,10036,PKR,Food,Meat One,False,True
+111,2023-05-09,Spotify premium,3389,PKR,Subscriptions,Netflix,True,False
+112,2023-12-10,Flight to Lahore,30772,PKR,Travel,Booking.com,False,False
+113,2023-08-16,Freelance project payment,267973,PKR,Salary,Fiverr,True,False
+114,2024-03-20,Flight to Lahore,25733,PKR,Travel,Booking.com,False,False
+115,2023-05-22,Semester fee,28337,PKR,Education,Coursera,True,False
+116,2023-02-25,Charity donation,11351,PKR,Other,Miscellaneous,False,False
+117,2023-07-23,Uber to saddar,11814,PKR,Transport,InDrive,False,True
+118,2023-03-04,Petrol refill (diesel),2168,PKR,Transport,Bykea,False,True
+119,2023-07-02,Course registration,13450,PKR,Education,School Fee,True,False
+120,2023-02-10,Winter jacket,2885,PKR,Shopping,Khaadi,False,False
+121,2023-07-16,Monthly salary deposit,729.1,USD,Salary,Fiverr,True,False
+122,2023-05-14,Weekend grocery,13774,PKR,Food,KFC,False,True
+123,2023-04-25,Hotel booking in Islamabad,27367,PKR,Travel,Airbnb,False,False
+124,2024-02-21,Flight to Lahore,28879,PKR,Travel,Serene Air,False,False
+125,2023-12-17,Chicken and veggies (atta),699,PKR,Food,Imtiaz Super Market,False,True
+126,2024-03-03,Water tanker,17806,PKR,Utilities,Sui Southern Gas,True,True
+127,2023-03-21,Medicines from pharmacy,1600,PKR,Healthcare,Shaukat Khanum,False,False
+128,2023-06-13,Hotel booking in Islamabad,27117,PKR,Travel,PIA,False,False
+129,2023-07-13,Blood test lab,1160,PKR,Healthcare,Shaukat Khanum,False,False
+130,2023-02-19,Weekend grocery,12879,PKR,Food,KFC,False,True
+131,2023-01-08,Weekend grocery (daal),2018,PKR,Food,KFC,False,True
+132,2023-06-13,Weekend grocery,10118,PKR,Food,Meat One,False,True
+133,2024-02-25,Gas bill for Feb (sui gas),34797,PKR,Utilities,PTCL,True,True
+134,2023-08-07,Birthday gift,7509,PKR,Other,Edhi Foundation,False,False
+135,2023-08-03,Netflix monthly charge,12925,PKR,Subscriptions,Gym,True,False
+136,2023-06-09,Online shopping on Daraz (store),4712,PKR,Shopping,Khaadi,False,False
+137,2023-12-08,New shoes,39.64,USD,Shopping,Alkaram Studio,False,False
+138,2023-10-15,Dinner with friends,4164,PKR,Food,McDonalds,False,True
+139,2023-05-16,Upwork withdrawal,233188,PKR,Salary,Employer A,True,False
+140,2023-10-12,Petrol refill (bus fare),2653,PKR,Transport,Bykea,False,True
+141,2023-11-22,Monthly electricity bill,35024,PKR,Utilities,WASA,True,True
+142,2023-09-12,Weekend grocery,5.28,USD,Food,Local Sabzi Wala,False,True
+143,2023-08-23,Weekend grocery,11944,PKR,Food,Foodpanda,False,True
+144,2023-11-17,Gas bill for Jan (sui gas),7832,PKR,Utilities,Sui Southern Gas,True,True
+145,2023-03-24,Careem daily commute,10062,PKR,Transport,Careem,False,True
+146,2023-05-29,Freelance project payment,240044,PKR,Salary,Freelance Client XYZ,True,False
+147,2023-08-04,Monthly salary deposit,62301,PKR,Salary,Freelance Client XYZ,True,False
+148,2023-02-09,Eid clothes,676,PKR,Shopping,J.,False,False
+149,2024-02-08,Winter jacket (store),1649,PKR,Shopping,Alkaram Studio,False,False
+150,2023-02-07,Lunch delivery via Foodpanda,3745,PKR,Food,Imtiaz Super Market,False,True
+151,2023-12-12,Weekend grocery,7215,PKR,Food,Meat One,False,True
+152,2023-10-03,Gym membership fee,7372,PKR,Subscriptions,Gym,True,False
+153,2023-04-26,Ride to work,9238,PKR,Transport,Uber,False,True
+154,2024-02-03,Weekend grocery,10157,PKR,Food,KFC,False,True
+155,2023-06-06,Internet renewal (sui gas),44076,PKR,Utilities,PTCL,True,True
+156,2023-08-06,Winter jacket,10403,PKR,Shopping,Alkaram Studio,False,False
+157,2023-02-01,Uber to saddar,8272,PKR,Transport,Bykea,False,True
+158,2023-08-20,Gym membership fee,14018,PKR,Subscriptions,LinkedIn Premium,True,False
+159,2023-08-18,Monthly electricity bill (sui gas),20512,PKR,Utilities,PTCL,True,True
+160,2023-08-07,Careem daily commute (bus fare),6877,PKR,Transport,Total Parco,False,True
+161,2024-03-20,Weekend grocery,6528,PKR,Food,Imtiaz Super Market,False,True
+162,2023-03-31,Hotel booking in Islamabad,16055,PKR,Travel,Emirates,False,False
+163,2023-09-01,Vacation trip airfare,175.45,USD,Travel,Serene Air,False,False
+164,2023-09-07,Birthday gift,4685,PKR,Other,Gift,False,False
+165,2023-08-23,Winter jacket (store),1348,PKR,Shopping,Daraz,False,False
+166,2023-04-16,Freelance project payment,138217,PKR,Salary,Freelance Client XYZ,True,False
+167,2023-10-12,Dinner with friends,5666,PKR,Food,Local Sabzi Wala,False,True
+168,2023-08-27,Eid clothes,7695,PKR,Shopping,Khaadi,False,False
+169,2023-04-18,Spotify premium,8751,PKR,Subscriptions,Spotify,True,False
+170,2023-05-10,Careem daily commute,13126,PKR,Transport,Uber,False,True
+171,2023-01-20,Chicken and veggies,8735,PKR,Food,KFC,False,True
+172,2023-03-29,Freelance project payment,244371,PKR,Salary,Upwork,True,False
+173,2024-01-13,Monthly salary deposit,102110,PKR,Salary,Upwork,True,False
+174,2023-06-08,Dinner with friends,13261,PKR,Food,Chase Up,False,True
+175,2023-06-22,Ride to work,6144,PKR,Transport,PSO,False,True
+176,2023-01-17,Textbooks purchase,29276,PKR,Education,School Fee,True,False
+177,2023-10-29,New shoes,12913,PKR,Shopping,Khaadi,False,False
+178,2023-05-07,Weekend grocery,1665,PKR,Food,Chase Up,False,True
+179,2023-02-13,Gym membership fee,5104,PKR,Subscriptions,Amazon Prime,True,False
+180,2024-02-16,Eid clothes,10.75,USD,Shopping,Khaadi,False,False
+181,2023-04-07,Birthday gift,9545,PKR,Other,Edhi Foundation,False,False
+182,2023-09-10,Monthly salary deposit,170114,PKR,Salary,Fiverr,True,False
+183,2023-06-30,Chicken and veggies (daal),7109,PKR,Food,Meat One,False,True
+184,2024-01-11,Freelance project payment,118426,PKR,Salary,Fiverr,True,False
+185,2023-01-31,Petrol refill,11200,PKR,Transport,PSO,False,True
+186,2023-11-28,Freelance project payment,57040,PKR,Salary,Upwork,True,False
+187,2024-01-05,Upwork withdrawal,114121,PKR,Salary,Employer A,True,False
+188,2023-03-23,Lunch delivery via Foodpanda,6139,PKR,Food,Meat One,False,True
+189,2023-02-05,Netflix monthly charge,1540,PKR,Subscriptions,Netflix,True,False
+190,2023-01-29,Weekend grocery,9186,PKR,Food,Chase Up,False,True
+191,2023-10-14,Petrol refill,2426,PKR,Transport,Bykea,False,True
+192,2023-11-06,New shoes,2069,PKR,Shopping,Local Mall,False,False
+193,2023-05-16,Chicken and veggies,10849,PKR,Food,Chase Up,False,True
+194,2023-02-22,Upwork withdrawal,188425,PKR,Salary,Upwork,True,False
+195,2023-11-30,Textbooks purchase,13784,PKR,Education,IBA,True,False
+196,2023-09-09,Medicines from pharmacy (dawa),10159,PKR,Healthcare,Chughtai Lab,False,False
+197,2023-07-02,Hotel booking in Islamabad,18685,PKR,Travel,Emirates,False,False
+198,2023-09-04,Weekend grocery,12112,PKR,Food,McDonalds,False,True
+199,2023-06-24,Winter jacket,11185,PKR,Shopping,Khaadi,False,False
+200,2023-03-19,Random expense,7106,PKR,Other,Gift,False,False
+201,2023-10-09,Medicines from pharmacy,49.35,USD,Healthcare,Shaukat Khanum,False,False
+202,2023-10-10,Weekend grocery,9412,PKR,Food,McDonalds,False,True
+203,2023-05-13,Chicken and veggies,2533,PKR,Food,Foodpanda,False,True
+204,2023-05-03,Ride to work,3061,PKR,Transport,Careem,False,True
+205,2023-01-25,Winter jacket,3469,PKR,Shopping,Khaadi,False,False
+206,2024-02-05,Dinner with friends,13239,PKR,Food,Imtiaz Super Market,False,True
+207,2024-02-09,Random expense,8899,PKR,Other,Gift,False,False
+208,2023-01-19,Internet renewal,42648,PKR,Utilities,PTCL,True,True
+209,2023-12-12,Textbooks purchase,41042,PKR,Education,FAST NUCES,True,False
+210,2023-05-26,Monthly salary deposit,99052,PKR,Salary,Upwork,True,False
+211,2023-07-10,Lunch delivery via Foodpanda,7735,PKR,Food,Local Sabzi Wala,False,True
+212,2023-10-11,Doctor consultation,14534,PKR,Healthcare,Shaukat Khanum,False,False
+213,2024-02-07,Textbooks purchase,28427,PKR,Education,Coursera,True,False
+214,2023-03-23,Dinner with friends,7552,PKR,Food,Local Sabzi Wala,False,True
+215,2023-11-17,Monthly electricity bill,43167,PKR,Utilities,K-Electric,True,True
+216,2023-10-02,Uber to saddar (bus fare),11632,PKR,Transport,Bykea,False,True
+217,2024-01-21,Careem daily commute (diesel),13901,PKR,Transport,Shell,False,True
+218,2023-01-23,New shoes,1672,PKR,Shopping,J.,False,False
+219,2023-10-12,Careem daily commute,7270,PKR,Transport,InDrive,False,True
+220,2023-08-18,Winter jacket (store),12671,PKR,Shopping,Daraz,False,False
+221,2023-07-20,Hotel booking in Islamabad,38682,PKR,Travel,Pearl Continental,False,False
+222,2023-07-20,Freelance project payment,149902,PKR,Salary,Freelance Client XYZ,True,False
+223,2023-11-22,Weekend grocery,7.79,USD,Food,Meat One,False,True
+224,2023-11-26,Semester fee,17810,PKR,Education,FAST NUCES,True,False
+225,2023-08-29,Winter jacket,13222,PKR,Shopping,Outfitters,False,False
+226,2024-03-16,Lunch delivery via Foodpanda (atta),6745,PKR,Food,Local Sabzi Wala,False,True
+227,2023-08-22,Water tanker,27872,PKR,Utilities,Sui Southern Gas,True,True
+228,2023-08-14,Dinner with friends (daal),10912,PKR,Food,KFC,False,True
+229,2023-01-31,Gas bill for Mar (lpg),44114,PKR,Utilities,PTCL,True,True
+230,2023-01-29,Weekend grocery (atta),26.91,USD,Food,Foodpanda,False,True
+231,2023-06-29,Uber to saddar (bus fare),7410,PKR,Transport,Uber,False,True
+232,2024-01-03,Dinner with friends,10922,PKR,Food,Local Sabzi Wala,False,True
+233,2023-12-11,Lunch delivery via Foodpanda (atta),6390,PKR,Food,Imtiaz Super Market,False,True
+234,2023-10-20,Eid clothes,5189,PKR,Shopping,Daraz,False,False
+235,2023-07-24,Careem daily commute,4142,PKR,Transport,Careem,False,True
+236,2023-03-05,Monthly salary deposit,295349,PKR,Salary,Fiverr,True,False
+237,2023-04-08,Water tanker,40527,PKR,Utilities,K-Electric,True,True
+238,2024-03-05,Lunch delivery via Foodpanda,5105,PKR,Food,Chase Up,False,True
+239,2023-06-28,Online shopping on Daraz (store),4104,PKR,Shopping,J.,False,False
+240,2023-10-07,Weekend grocery,7411,PKR,Food,Foodpanda,False,True
+241,2023-04-23,Weekend grocery,14199,PKR,Food,McDonalds,False,True
+242,2023-09-10,Freelance project payment,269601,PKR,Salary,Fiverr,True,False
+243,2023-06-17,Lunch delivery via Foodpanda,10249,PKR,Food,KFC,False,True
+244,2024-01-23,Flight to Lahore,10724,PKR,Travel,Emirates,False,False
+245,2023-03-14,Careem daily commute (diesel),3328,PKR,Transport,Uber,False,True
+246,2023-10-25,Hotel booking in Islamabad,140.67,USD,Travel,Booking.com,False,False
+247,2023-12-18,Petrol refill,3482,PKR,Transport,Bykea,False,True
+248,2023-08-13,Weekend grocery,4879,PKR,Food,Chase Up,False,True
+249,2023-06-22,Winter jacket,9267,PKR,Shopping,Outfitters,False,False
+250,2023-07-24,Monthly electricity bill,30317,PKR,Utilities,StormFiber,True,True
+251,2023-09-07,Water tanker (sui gas),20511,PKR,Utilities,WASA,True,True
+252,2023-05-13,Dinner with friends,4878,PKR,Food,KFC,False,True
+253,2023-11-07,Freelance project payment,92339,PKR,Salary,Upwork,True,False
+254,2023-08-12,Uber to saddar (bus fare),7657,PKR,Transport,Shell,False,True
+255,2024-01-22,Lunch delivery via Foodpanda,4113,PKR,Food,KFC,False,True
+256,2023-06-05,Charity donation,14838,PKR,Other,Miscellaneous,False,False
+257,2023-09-06,Flight to Lahore,42513,PKR,Travel,Pearl Continental,False,False
+258,2023-08-31,Course registration,23372,PKR,Education,Coursera,True,False
+259,2024-01-30,Uber to saddar,9000,PKR,Transport,InDrive,False,True
+260,2023-06-11,Monthly salary deposit,200605,PKR,Salary,Freelance Client XYZ,True,False
+261,2023-02-19,Birthday gift,14227,PKR,Other,Donation,False,False
+262,2023-10-04,Petrol refill (rickshaw),4686,PKR,Transport,PSO,False,True
+263,2023-03-08,Winter jacket,7276,PKR,Shopping,J.,False,False
+264,2023-09-08,Uber to saddar (bus fare),11059,PKR,Transport,PSO,False,True
+265,2024-03-11,Internet renewal,42417,PKR,Utilities,PTCL,True,True
+266,2023-04-05,Winter jacket (store),8531,PKR,Shopping,Local Mall,False,False
+267,2023-11-14,Weekend grocery (atta),9477,PKR,Food,KFC,False,True
+268,2023-07-07,Semester fee,32701,PKR,Education,NUST,True,False
+269,2023-09-29,Lunch delivery via Foodpanda,7767,PKR,Food,Meat One,False,True
+270,2024-03-03,Dinner with friends (daal),4036,PKR,Food,Meat One,False,True
+271,2023-03-17,Chicken and veggies (daal),14169,PKR,Food,Local Sabzi Wala,False,True
+272,2023-02-23,Vacation trip airfare,36212,PKR,Travel,Emirates,False,False
+273,2023-04-12,Careem daily commute (diesel),10883,PKR,Transport,Total Parco,False,True
+274,2024-01-27,Dinner with friends,884,PKR,Food,KFC,False,True
+275,2023-12-30,Online shopping on Daraz,2567,PKR,Shopping,J.,False,False
+276,2023-11-01,Birthday gift,3893,PKR,Other,Edhi Foundation,False,False
+277,2023-04-09,Eid clothes,6496,PKR,Shopping,Outfitters,False,False
+278,2023-07-23,Internet renewal,22656,PKR,Utilities,WASA,True,True
+279,2023-10-17,Monthly electricity bill (wifi),29061,PKR,Utilities,StormFiber,True,True
+280,2024-03-12,Online shopping on Daraz,3944,PKR,Shopping,Local Mall,False,False
+281,2023-08-29,Internet renewal,10908,PKR,Utilities,K-Electric,True,True
+282,2023-05-02,New shoes,1509,PKR,Shopping,J.,False,False
+283,2023-04-06,Winter jacket,7032,PKR,Shopping,Alkaram Studio,False,False
+284,2023-08-22,Freelance project payment,242915,PKR,Salary,Fiverr,True,False
+285,2023-08-12,Water tanker,13175,PKR,Utilities,PTCL,True,True
+286,2023-06-22,Winter jacket,2962,PKR,Shopping,J.,False,False
+287,2023-07-02,Random expense,2323,PKR,Other,Edhi Foundation,False,False
+288,2023-07-04,Netflix monthly charge,13161,PKR,Subscriptions,Netflix,True,False
+289,2024-02-12,Upwork withdrawal,87744,PKR,Salary,Freelance Client XYZ,True,False
+290,2023-07-09,Upwork withdrawal,73479,PKR,Salary,Freelance Client XYZ,True,False
+291,2024-01-19,Freelance project payment,143547,PKR,Salary,Fiverr,True,False
+292,2024-02-13,Upwork withdrawal,209063,PKR,Salary,Upwork,True,False
+293,2023-03-18,Gym membership fee,2058,PKR,Subscriptions,Netflix,True,False
+294,2023-04-19,Ride to work,11609,PKR,Transport,PSO,False,True
+295,2023-10-13,Lunch delivery via Foodpanda (qeema),5724,PKR,Food,Local Sabzi Wala,False,True
+296,2023-06-07,Internet renewal,13791,PKR,Utilities,WASA,True,True
+297,2023-11-06,Winter jacket (store),13755,PKR,Shopping,Alkaram Studio,False,False
+298,2023-01-23,Freelance project payment,230979,PKR,Salary,Employer A,True,False
+299,2023-03-11,New shoes (store),536,PKR,Shopping,Local Mall,False,False
+300,2023-10-13,Internet renewal,34481,PKR,Utilities,K-Electric,True,True
+301,2023-12-15,Eid clothes,2331,PKR,Shopping,Khaadi,False,False
+302,2023-09-13,Flight to Lahore,37723,PKR,Travel,Booking.com,False,False
+303,2023-08-05,Gym membership fee,1158,PKR,Subscriptions,Amazon Prime,True,False
+304,2023-12-17,Uber to saddar,12602,PKR,Transport,Bykea,False,True
+305,2023-08-09,Eid clothes,6011,PKR,Shopping,J.,False,False
+306,2023-04-09,Monthly salary deposit,226874,PKR,Salary,Freelance Client XYZ,True,False
+307,2023-11-07,Upwork withdrawal,190561,PKR,Salary,Employer A,True,False
+308,2023-07-20,Dinner with friends,3341,PKR,Food,Meat One,False,True
+309,2023-12-17,Freelance project payment,68634,PKR,Salary,Freelance Client XYZ,True,False
+310,2023-01-03,Internet renewal (lpg),14075,PKR,Utilities,WASA,True,True
+311,2023-12-21,Careem daily commute (diesel),5056,PKR,Transport,Bykea,False,True
+312,2023-11-19,Semester fee,6030,PKR,Education,Coursera,True,False
+313,2024-03-05,New shoes,7378,PKR,Shopping,Daraz,False,False
+314,2023-10-18,Chicken and veggies (qeema),12311,PKR,Food,Meat One,False,True
+315,2023-10-17,Blood test lab (clinic),11894,PKR,Healthcare,Local Pharmacy,False,False
+316,2023-06-27,Freelance project payment,216059,PKR,Salary,Freelance Client XYZ,True,False
+317,2023-07-11,Birthday gift,13894,PKR,Other,Miscellaneous,False,False
+318,2023-01-16,Upwork withdrawal,189231,PKR,Salary,Upwork,True,False
+319,2023-08-16,Dinner with friends,2010,PKR,Food,Local Sabzi Wala,False,True
+320,2023-11-13,Birthday gift,7570,PKR,Other,Gift,False,False
+321,2023-12-24,Course registration,12814,PKR,Education,Coursera,True,False
+322,2023-02-27,Monthly salary deposit,257041,PKR,Salary,Freelance Client XYZ,True,False
+323,2023-09-10,Chicken and veggies (atta),28.0,USD,Food,KFC,False,True
+324,2023-08-13,Monthly salary deposit,98672,PKR,Salary,Fiverr,True,False
+325,2023-02-05,Dinner with friends,5522,PKR,Food,Imtiaz Super Market,False,True
+326,2024-02-19,Eid clothes,9389,PKR,Shopping,J.,False,False
+327,2023-07-09,Textbooks purchase,32916,PKR,Education,LUMS,True,False
+328,2023-07-27,Vacation trip airfare,135.52,USD,Travel,PIA,False,False
+329,2023-01-13,Vacation trip airfare,175.56,USD,Travel,Emirates,False,False
+330,2023-11-25,Lunch delivery via Foodpanda,5633,PKR,Food,Imtiaz Super Market,False,True
+331,2024-01-10,Online shopping on Daraz,1143,PKR,Shopping,Alkaram Studio,False,False
+332,2023-09-07,Water tanker,14206,PKR,Utilities,WASA,True,True
+333,2023-11-25,Ride to work (bus fare),2731,PKR,Transport,InDrive,False,True
+334,2023-11-22,Charity donation,12579,PKR,Other,Edhi Foundation,False,False
+335,2024-01-22,New shoes,6670,PKR,Shopping,Khaadi,False,False
+336,2024-03-15,Freelance project payment,275502,PKR,Salary,Employer A,True,False
+337,2023-08-19,Doctor consultation,12125,PKR,Healthcare,Local Pharmacy,False,False
+338,2023-12-28,Netflix monthly charge,11358,PKR,Subscriptions,Netflix,True,False
+339,2023-09-30,Gym membership fee,9374,PKR,Subscriptions,Spotify,True,False
+340,2023-11-26,Weekend grocery,12.42,USD,Food,Chase Up,False,True
+341,2024-01-18,Lunch delivery via Foodpanda,9215,PKR,Food,Meat One,False,True
+342,2023-10-14,Winter jacket (store),14271,PKR,Shopping,J.,False,False
+343,2023-06-13,Course registration,8481,PKR,Education,FAST NUCES,True,False
+344,2024-02-20,Eid clothes,10290,PKR,Shopping,Local Mall,False,False
+345,2023-06-13,Flight to Lahore,26268,PKR,Travel,Booking.com,False,False
+346,2024-03-20,Textbooks purchase,34243,PKR,Education,LUMS,True,False
+347,2023-09-01,Careem daily commute,7050,PKR,Transport,Careem,False,True
+348,2023-02-17,Gym membership fee,12546,PKR,Subscriptions,Netflix,True,False
+349,2023-06-16,Weekend grocery,37.51,USD,Food,Meat One,False,True
+350,2023-11-03,Winter jacket,10746,PKR,Shopping,Alkaram Studio,False,False
+351,2023-01-04,Semester fee,23449,PKR,Education,IBA,True,False
+352,2023-04-22,Freelance project payment,249894,PKR,Salary,Fiverr,True,False
+353,2023-09-29,Hotel booking in Islamabad,36567,PKR,Travel,Airbnb,False,False
+354,2023-12-25,Internet renewal (sui gas),25303,PKR,Utilities,K-Electric,True,True
+355,2024-01-14,Hotel booking in Islamabad,44894,PKR,Travel,Pearl Continental,False,False
+356,2023-02-15,Lunch delivery via Foodpanda (atta),11172,PKR,Food,McDonalds,False,True
+357,2023-09-06,Netflix monthly charge,13170,PKR,Subscriptions,Gym,True,False
+358,2023-12-12,New shoes (store),6605,PKR,Shopping,Alkaram Studio,False,False
+359,2023-04-27,Charity donation,10447,PKR,Other,Edhi Foundation,False,False
+360,2024-01-22,Monthly electricity bill (sui gas),36345,PKR,Utilities,K-Electric,True,True
+361,2023-01-22,Dinner with friends,4868,PKR,Food,Local Sabzi Wala,False,True
+362,2023-03-22,Monthly salary deposit,180841,PKR,Salary,Fiverr,True,False
+363,2023-01-08,Weekend grocery,10411,PKR,Food,Local Sabzi Wala,False,True
+364,2023-02-21,Birthday gift,8036,PKR,Other,Miscellaneous,False,False
+365,2023-10-30,Careem daily commute,6755,PKR,Transport,PSO,False,True
+366,2023-07-30,Monthly electricity bill,6962,PKR,Utilities,K-Electric,True,True
+367,2023-11-13,New shoes,2475,PKR,Shopping,J.,False,False
+368,2024-01-06,Medicines from pharmacy,668,PKR,Healthcare,Local Pharmacy,False,False
+369,2023-12-29,Water tanker (sui gas),22036,PKR,Utilities,Sui Southern Gas,True,True
+370,2023-01-19,Winter jacket,2183,PKR,Shopping,Daraz,False,False
+371,2023-04-13,Netflix monthly charge,1483,PKR,Subscriptions,Gym,True,False
+372,2023-04-08,Semester fee,40860,PKR,Education,Coursera,True,False
+373,2023-02-20,New shoes (store),10877,PKR,Shopping,Local Mall,False,False
+374,2023-03-22,Medicines from pharmacy,14615,PKR,Healthcare,Shaukat Khanum,False,False
+375,2023-07-29,Weekend grocery,8974,PKR,Food,Foodpanda,False,True
+376,2023-12-06,Careem daily commute,4415,PKR,Transport,InDrive,False,True
+377,2023-09-07,Chicken and veggies,3491,PKR,Food,McDonalds,False,True
+378,2023-09-06,Random expense,11.99,USD,Other,Miscellaneous,False,False
+379,2023-11-16,Vacation trip airfare,42695,PKR,Travel,Emirates,False,False
+380,2023-05-24,Winter jacket,7484,PKR,Shopping,Local Mall,False,False
+381,2023-11-12,Blood test lab (dawa),2420,PKR,Healthcare,Sehat Kahani,False,False
+382,2023-11-27,Course registration,10433,PKR,Education,FAST NUCES,True,False
+383,2023-04-02,Blood test lab,4328,PKR,Healthcare,Aga Khan Hospital,False,False
+384,2023-05-29,Spotify premium,4057,PKR,Subscriptions,LinkedIn Premium,True,False
+385,2023-09-29,Upwork withdrawal,249042,PKR,Salary,Employer A,True,False
+386,2023-12-03,Gas bill for Jan,14315,PKR,Utilities,StormFiber,True,True
+387,2023-05-30,Lunch delivery via Foodpanda,11941,PKR,Food,Meat One,False,True
+388,2024-02-05,Lunch delivery via Foodpanda,45.67,USD,Food,Imtiaz Super Market,False,True
+389,2023-07-17,Petrol refill (rickshaw),8044,PKR,Transport,InDrive,False,True
+390,2024-03-06,Uber to saddar,1026,PKR,Transport,Careem,False,True
+391,2023-09-16,Textbooks purchase,6684,PKR,Education,NUST,True,False
+392,2024-03-06,Monthly salary deposit,206814,PKR,Salary,Upwork,True,False
+393,2023-03-14,Dinner with friends (daal),2421,PKR,Food,KFC,False,True
+394,2023-01-14,Doctor consultation,1768,PKR,Healthcare,Chughtai Lab,False,False
+395,2023-06-02,Weekend grocery,9615,PKR,Food,Imtiaz Super Market,False,True
+396,2023-09-07,Petrol refill,10790,PKR,Transport,Careem,False,True
+397,2023-02-01,Medicines from pharmacy,11922,PKR,Healthcare,Shaukat Khanum,False,False
+398,2024-02-10,Upwork withdrawal,126129,PKR,Salary,Freelance Client XYZ,True,False
+399,2023-07-21,Freelance project payment,203969,PKR,Salary,Employer A,True,False
+400,2023-03-31,Textbooks purchase,30807,PKR,Education,School Fee,True,False
+401,2023-08-14,Spotify premium,9507,PKR,Subscriptions,Netflix,True,False
+402,2023-09-11,Careem daily commute,1191,PKR,Transport,Uber,False,True
+403,2023-12-25,Dinner with friends,3745,PKR,Food,Local Sabzi Wala,False,True
+404,2023-08-12,Chicken and veggies,10124,PKR,Food,Chase Up,False,True
+405,2023-08-21,Weekend grocery,6581,PKR,Food,Local Sabzi Wala,False,True
+406,2023-08-17,Uber to saddar,38.39,USD,Transport,Careem,False,True
+407,2023-01-14,Chicken and veggies,13876,PKR,Food,Imtiaz Super Market,False,True
+408,2023-10-20,Uber to saddar,13639,PKR,Transport,Uber,False,True
+409,2023-09-14,Random expense,4738,PKR,Other,Gift,False,False
+410,2023-11-27,Water tanker,32544,PKR,Utilities,WASA,True,True
+411,2023-11-16,Charity donation,9027,PKR,Other,Edhi Foundation,False,False
+412,2023-06-16,Random expense,11300,PKR,Other,Miscellaneous,False,False
+413,2023-10-11,Gas bill for Jan,12605,PKR,Utilities,WASA,True,True
+414,2023-08-04,Lunch delivery via Foodpanda,4358,PKR,Food,KFC,False,True
+415,2023-08-13,Gas bill for Apr,12691,PKR,Utilities,K-Electric,True,True
+416,2023-07-12,Course registration,24081,PKR,Education,IBA,True,False
+417,2023-08-07,Dinner with friends,7700,PKR,Food,Meat One,False,True
+418,2023-06-22,Hotel booking in Islamabad,41434,PKR,Travel,Airbnb,False,False
+419,2023-07-08,Monthly salary deposit,1042.72,USD,Salary,Fiverr,True,False
+420,2024-01-30,Petrol refill,12441,PKR,Transport,Bykea,False,True
+421,2023-06-17,Gym membership fee,4134,PKR,Subscriptions,Netflix,True,False
+422,2023-09-05,Lunch delivery via Foodpanda (atta),6975,PKR,Food,Meat One,False,True
+423,2023-08-13,Charity donation,12165,PKR,Other,Donation,False,False
+424,2023-12-10,Monthly salary deposit,239626,PKR,Salary,Upwork,True,False
+425,2023-09-09,Weekend grocery,5700,PKR,Food,Chase Up,False,True
+426,2024-03-05,Upwork withdrawal,127178,PKR,Salary,Employer A,True,False
+427,2023-05-06,Lunch delivery via Foodpanda (atta),11064,PKR,Food,Meat One,False,True
+428,2024-02-11,Gas bill for Mar (sui gas),35176,PKR,Utilities,WASA,True,True
+429,2023-06-16,Blood test lab,5123,PKR,Healthcare,Chughtai Lab,False,False
+430,2023-11-19,Netflix monthly charge,7540,PKR,Subscriptions,Netflix,True,False
+431,2024-03-14,Gym membership fee,6370,PKR,Subscriptions,Amazon Prime,True,False
+432,2023-05-19,Chicken and veggies,813,PKR,Food,KFC,False,True
+433,2023-05-19,Internet renewal,31909,PKR,Utilities,Sui Southern Gas,True,True
+434,2023-02-27,Hotel booking in Islamabad,47953,PKR,Travel,Airbnb,False,False
+435,2023-08-14,Chicken and veggies,11135,PKR,Food,Foodpanda,False,True
+436,2023-11-10,Blood test lab (dawa),18.25,USD,Healthcare,Chughtai Lab,False,False
+437,2024-01-31,Weekend grocery,53.55,USD,Food,Foodpanda,False,True
+438,2023-11-26,Uber to saddar,6463,PKR,Transport,Total Parco,False,True
+439,2023-06-01,Ride to work,4972,PKR,Transport,InDrive,False,True
+440,2023-07-29,Online shopping on Daraz,14863,PKR,Shopping,J.,False,False
+441,2023-04-19,Dinner with friends (atta),6005,PKR,Food,Imtiaz Super Market,False,True
+442,2023-10-04,Eid clothes,1211,PKR,Shopping,J.,False,False
+443,2023-11-15,Freelance project payment,213125,PKR,Salary,Employer A,True,False
+444,2023-10-03,Weekend grocery,1763,PKR,Food,Imtiaz Super Market,False,True
+445,2023-04-26,Weekend grocery,10730,PKR,Food,Imtiaz Super Market,False,True
+446,2023-06-04,Upwork withdrawal,53188,PKR,Salary,Fiverr,True,False
+447,2023-12-12,Lunch delivery via Foodpanda,5860,PKR,Food,Foodpanda,False,True
+448,2023-11-13,Semester fee,29703,PKR,Education,IBA,True,False
+449,2023-05-25,Upwork withdrawal,249002,PKR,Salary,Upwork,True,False
+450,2023-05-10,Gas bill for Feb (sui gas),8099,PKR,Utilities,StormFiber,True,True
+451,2023-03-18,Internet renewal,28976,PKR,Utilities,StormFiber,True,True
+452,2023-03-12,Online shopping on Daraz (store),11049,PKR,Shopping,Outfitters,False,False
+453,2023-06-28,Weekend grocery,4624,PKR,Food,Foodpanda,False,True
+454,2023-06-27,Freelance project payment,281537,PKR,Salary,Fiverr,True,False
+455,2024-01-09,Internet renewal,21917,PKR,Utilities,K-Electric,True,True
+456,2023-08-02,Hotel booking in Islamabad,49150,PKR,Travel,Emirates,False,False
+457,2023-02-21,Winter jacket,10684,PKR,Shopping,Alkaram Studio,False,False
+458,2023-09-11,Monthly salary deposit,68585,PKR,Salary,Employer A,True,False
+459,2024-01-09,Careem daily commute,6383,PKR,Transport,Shell,False,True
+460,2023-06-25,Water tanker (wifi),5835,PKR,Utilities,K-Electric,True,True
+461,2024-01-26,Upwork withdrawal,231750,PKR,Salary,Freelance Client XYZ,True,False
+462,2023-07-11,Lunch delivery via Foodpanda,4085,PKR,Food,KFC,False,True
+463,2023-09-26,Chicken and veggies,13809,PKR,Food,Meat One,False,True
+464,2023-12-13,Flight to Lahore,12547,PKR,Travel,Serene Air,False,False
+465,2023-02-18,Uber to saddar,5485,PKR,Transport,InDrive,False,True
+466,2024-01-18,Chicken and veggies (qeema),6803,PKR,Food,Imtiaz Super Market,False,True
+467,2023-08-23,Chicken and veggies,7476,PKR,Food,Foodpanda,False,True
+468,2023-07-16,Monthly salary deposit,172111,PKR,Salary,Employer A,True,False
+469,2023-10-28,Freelance project payment,183343,PKR,Salary,Fiverr,True,False
+470,2023-08-14,Ride to work (bus fare),6033,PKR,Transport,Shell,False,True
+471,2023-12-10,Weekend grocery,12292,PKR,Food,Meat One,False,True
+472,2023-08-19,Petrol refill,13586,PKR,Transport,Bykea,False,True
+473,2023-02-11,Careem daily commute,9930,PKR,Transport,Careem,False,True
+474,2023-05-31,Dinner with friends (daal),6975,PKR,Food,KFC,False,True
+475,2023-04-24,Winter jacket (store),1897,PKR,Shopping,Local Mall,False,False
+476,2023-11-17,Internet renewal,18966,PKR,Utilities,PTCL,True,True
+477,2024-01-18,Chicken and veggies (qeema),11763,PKR,Food,Meat One,False,True
+478,2023-08-24,Dinner with friends (daal),38.22,USD,Food,Meat One,False,True
+479,2023-10-19,Monthly electricity bill,12971,PKR,Utilities,K-Electric,True,True
+480,2023-10-30,New shoes,8142,PKR,Shopping,Alkaram Studio,False,False
+481,2023-06-11,Chicken and veggies,5065,PKR,Food,KFC,False,True
+482,2023-04-17,Gym membership fee,11471,PKR,Subscriptions,Amazon Prime,True,False
+483,2023-12-22,Chicken and veggies,6907,PKR,Food,Local Sabzi Wala,False,True
+484,2024-01-29,Freelance project payment,136935,PKR,Salary,Employer A,True,False
+485,2023-09-11,Flight to Lahore,27.48,USD,Travel,Emirates,False,False
+486,2024-02-27,Uber to saddar,6236,PKR,Transport,Careem,False,True
+487,2024-01-13,Netflix monthly charge,8958,PKR,Subscriptions,Amazon Prime,True,False
+488,2023-06-08,New shoes (store),5505,PKR,Shopping,Outfitters,False,False
+489,2023-10-04,Chicken and veggies,6987,PKR,Food,Foodpanda,False,True
+490,2023-06-15,Weekend grocery (atta),9445,PKR,Food,Chase Up,False,True
+491,2023-01-13,Gym membership fee,6517,PKR,Subscriptions,Amazon Prime,True,False
+492,2023-04-10,Winter jacket,10165,PKR,Shopping,Outfitters,False,False
+493,2024-01-28,Hotel booking in Islamabad,23.2,USD,Travel,Emirates,False,False
+494,2023-12-13,Petrol refill,8645,PKR,Transport,Uber,False,True
+495,2023-09-24,Winter jacket,4964,PKR,Shopping,Alkaram Studio,False,False
+496,2023-05-21,Weekend grocery,8304,PKR,Food,Foodpanda,False,True
+497,2023-12-17,Dinner with friends,14427,PKR,Food,Local Sabzi Wala,False,True
+498,2023-10-12,Uber to saddar (bus fare),9889,PKR,Transport,Shell,False,True
+499,2023-11-29,Petrol refill,13909,PKR,Transport,Careem,False,True
+500,2023-12-15,Charity donation,3319,PKR,Other,Gift,False,False
+501,2023-09-11,Chicken and veggies (qeema),10641,PKR,Food,Imtiaz Super Market,False,True
+502,2023-05-20,Dinner with friends,8188,PKR,Food,Foodpanda,False,True
+503,2023-09-17,Weekend grocery,13953,PKR,Food,Foodpanda,False,True
+504,2023-07-06,Winter jacket,2147,PKR,Shopping,Daraz,False,False
+505,2023-07-31,Doctor consultation,3551,PKR,Healthcare,Sehat Kahani,False,False
+506,2023-12-01,Upwork withdrawal,286689,PKR,Salary,Fiverr,True,False
+507,2023-11-12,Doctor consultation,11263,PKR,Healthcare,Local Pharmacy,False,False
+508,2023-02-24,Careem daily commute (bus fare),10879,PKR,Transport,Careem,False,True
+509,2023-10-01,Ride to work (rickshaw),14895,PKR,Transport,Bykea,False,True
+510,2023-12-30,Textbooks purchase,29113,PKR,Education,FAST NUCES,True,False
+511,2023-09-17,Dinner with friends,4417,PKR,Food,Meat One,False,True
+512,2023-04-07,Weekend grocery,14764,PKR,Food,KFC,False,True
+513,2024-02-18,Water tanker,28463,PKR,Utilities,StormFiber,True,True
+514,2023-10-10,Random expense,9190,PKR,Other,Gift,False,False
+515,2023-12-03,Dinner with friends,9141,PKR,Food,Meat One,False,True
+516,2024-02-20,Careem daily commute (diesel),11386,PKR,Transport,Uber,False,True
+517,2023-08-09,Spotify premium,5976,PKR,Subscriptions,Amazon Prime,True,False
+518,2023-03-04,Eid clothes,8883,PKR,Shopping,Local Mall,False,False
+519,2023-12-17,Lunch delivery via Foodpanda,47.13,USD,Food,Meat One,False,True
+520,2023-02-19,Lunch delivery via Foodpanda,7232,PKR,Food,McDonalds,False,True
+521,2023-01-23,Weekend grocery,7331,PKR,Food,McDonalds,False,True
+522,2023-01-14,Charity donation,2863,PKR,Other,Donation,False,False
+523,2024-02-16,Winter jacket (store),12407,PKR,Shopping,Khaadi,False,False
+524,2023-03-19,Dinner with friends (atta),10204,PKR,Food,KFC,False,True
+525,2023-09-20,Weekend grocery,12171,PKR,Food,Chase Up,False,True
+526,2023-05-10,Blood test lab (clinic),14908,PKR,Healthcare,Sehat Kahani,False,False
+527,2024-01-10,Internet renewal,27574,PKR,Utilities,PTCL,True,True
+528,2024-01-26,Lunch delivery via Foodpanda,1701,PKR,Food,Meat One,False,True
+529,2023-05-23,Blood test lab,12936,PKR,Healthcare,Sehat Kahani,False,False
+530,2023-01-20,Upwork withdrawal,927.83,USD,Salary,Upwork,True,False
+531,2023-06-24,Upwork withdrawal,140888,PKR,Salary,Employer A,True,False
+532,2023-06-12,Freelance project payment,277219,PKR,Salary,Employer A,True,False
+533,2023-11-19,Online shopping on Daraz (store),12157,PKR,Shopping,Alkaram Studio,False,False
+534,2024-01-14,Petrol refill,526,PKR,Transport,InDrive,False,True
+535,2023-03-26,Birthday gift,11335,PKR,Other,Donation,False,False
+536,2023-09-29,Freelance project payment,105382,PKR,Salary,Upwork,True,False
+537,2023-09-17,Internet renewal (lpg),7361,PKR,Utilities,PTCL,True,True
+538,2023-03-11,Gym membership fee,9664,PKR,Subscriptions,Amazon Prime,True,False
+539,2023-10-27,Weekend grocery (atta),5807,PKR,Food,Imtiaz Super Market,False,True
+540,2023-01-24,Blood test lab (dawa),5444,PKR,Healthcare,Shaukat Khanum,False,False
+541,2023-09-05,Petrol refill,13825,PKR,Transport,InDrive,False,True
+542,2024-02-01,Chicken and veggies (daal),5504,PKR,Food,Chase Up,False,True
+543,2023-01-15,Chicken and veggies,14748,PKR,Food,Imtiaz Super Market,False,True
+544,2023-03-03,Flight to Lahore,34309,PKR,Travel,Emirates,False,False
+545,2023-07-03,Charity donation,12313,PKR,Other,Miscellaneous,False,False
+546,2023-01-27,Online shopping on Daraz (store),893,PKR,Shopping,Outfitters,False,False
+547,2024-02-01,Spotify premium,11133,PKR,Subscriptions,Gym,True,False
+548,2023-09-09,Internet renewal (sui gas),47625,PKR,Utilities,K-Electric,True,True
+549,2023-04-16,Upwork withdrawal,141872,PKR,Salary,Freelance Client XYZ,True,False
+550,2023-10-20,Dinner with friends,8144,PKR,Food,Local Sabzi Wala,False,True
+551,2024-02-02,Ride to work,1591,PKR,Transport,Total Parco,False,True
+552,2023-12-11,Hotel booking in Islamabad,14558,PKR,Travel,Pearl Continental,False,False
+553,2023-03-05,Weekend grocery,978,PKR,Food,Foodpanda,False,True
+554,2024-03-14,Chicken and veggies (qeema),4728,PKR,Food,Local Sabzi Wala,False,True
+555,2023-07-22,Water tanker,27643,PKR,Utilities,PTCL,True,True
+556,2023-11-07,Gym membership fee,5285,PKR,Subscriptions,Netflix,True,False
+557,2023-08-14,Weekend grocery,11744,PKR,Food,Local Sabzi Wala,False,True
+558,2023-05-23,Online shopping on Daraz (store),7593,PKR,Shopping,Khaadi,False,False
+559,2023-08-09,Careem daily commute,13598,PKR,Transport,PSO,False,True
+560,2023-07-14,Lunch delivery via Foodpanda (daal),8787,PKR,Food,Foodpanda,False,True
+561,2023-07-21,Chicken and veggies (daal),12138,PKR,Food,McDonalds,False,True
+562,2023-06-15,Chicken and veggies,8054,PKR,Food,Foodpanda,False,True
+563,2023-01-26,Weekend grocery,3731,PKR,Food,Chase Up,False,True
+564,2023-02-27,Lunch delivery via Foodpanda,6920,PKR,Food,Local Sabzi Wala,False,True
+565,2023-06-16,Lunch delivery via Foodpanda (atta),7.66,USD,Food,Foodpanda,False,True
+566,2023-03-10,Dinner with friends (daal),5104,PKR,Food,Chase Up,False,True
+567,2023-03-07,Freelance project payment,256664,PKR,Salary,Fiverr,True,False
+568,2023-07-25,Dinner with friends,1326,PKR,Food,Imtiaz Super Market,False,True
+569,2023-10-10,Birthday gift,1112,PKR,Other,Edhi Foundation,False,False
+570,2023-10-10,Doctor consultation,1903,PKR,Healthcare,Local Pharmacy,False,False
+571,2023-01-17,Weekend grocery,3364,PKR,Food,Meat One,False,True
+572,2023-12-14,Monthly salary deposit,76651,PKR,Salary,Upwork,True,False
+573,2023-12-07,Weekend grocery,47.4,USD,Food,Foodpanda,False,True
+574,2023-08-13,Upwork withdrawal,136692,PKR,Salary,Upwork,True,False
+575,2023-03-09,Freelance project payment,250959,PKR,Salary,Fiverr,True,False
+576,2023-04-17,Winter jacket (store),12574,PKR,Shopping,Khaadi,False,False
+577,2023-08-31,Semester fee,10258,PKR,Education,School Fee,True,False
+578,2023-07-06,Weekend grocery (qeema),15.78,USD,Food,Imtiaz Super Market,False,True
+579,2023-07-29,Dinner with friends,11181,PKR,Food,Meat One,False,True
+580,2023-07-19,Careem daily commute,6430,PKR,Transport,InDrive,False,True
+581,2024-02-06,Gym membership fee,10655,PKR,Subscriptions,Amazon Prime,True,False
+582,2023-12-16,Careem daily commute (bus fare),513,PKR,Transport,Bykea,False,True
+583,2023-09-19,Monthly electricity bill,38658,PKR,Utilities,StormFiber,True,True
+584,2023-11-25,Uber to saddar,9405,PKR,Transport,Bykea,False,True
+585,2023-03-28,Weekend grocery,7356,PKR,Food,KFC,False,True
+586,2023-07-01,Chicken and veggies,989,PKR,Food,Imtiaz Super Market,False,True
+587,2023-06-19,Chicken and veggies (daal),8180,PKR,Food,McDonalds,False,True
+588,2023-11-05,Water tanker,39519,PKR,Utilities,PTCL,True,True
+589,2023-02-27,Chicken and veggies,14605,PKR,Food,Imtiaz Super Market,False,True
+590,2023-01-04,Freelance project payment,187359,PKR,Salary,Employer A,True,False
+591,2023-05-19,Textbooks purchase,22937,PKR,Education,Coursera,True,False
+592,2023-04-10,Upwork withdrawal,219419,PKR,Salary,Employer A,True,False
+593,2023-12-25,Lunch delivery via Foodpanda,6485,PKR,Food,Imtiaz Super Market,False,True
+594,2023-01-11,Upwork withdrawal,100424,PKR,Salary,Employer A,True,False
+595,2023-07-23,Monthly salary deposit,183566,PKR,Salary,Fiverr,True,False
+596,2023-09-21,Eid clothes,3901,PKR,Shopping,Khaadi,False,False
+597,2023-07-14,Uber to saddar,5191,PKR,Transport,Uber,False,True
+598,2024-01-05,Internet renewal,28809,PKR,Utilities,WASA,True,True
+599,2023-06-15,Winter jacket (store),13195,PKR,Shopping,Daraz,False,False
+600,2023-07-26,Winter jacket,23.92,USD,Shopping,J.,False,False
+601,2023-08-29,Netflix monthly charge,10949,PKR,Subscriptions,Spotify,True,False
+602,2023-11-26,Petrol refill (bus fare),9228,PKR,Transport,Uber,False,True
+603,2023-02-03,Hotel booking in Islamabad,40378,PKR,Travel,Serene Air,False,False
+604,2023-06-05,Freelance project payment,238368,PKR,Salary,Upwork,True,False
+605,2023-03-30,Lunch delivery via Foodpanda,6454,PKR,Food,Foodpanda,False,True
+606,2023-10-25,Careem daily commute,10018,PKR,Transport,PSO,False,True
+607,2024-02-03,Medicines from pharmacy (dawa),8938,PKR,Healthcare,Chughtai Lab,False,False
+608,2023-10-20,Online shopping on Daraz,2264,PKR,Shopping,Khaadi,False,False
+609,2023-02-28,Uber to saddar (bus fare),2706,PKR,Transport,Uber,False,True
+610,2024-01-23,New shoes,7547,PKR,Shopping,J.,False,False
+611,2024-01-16,Chicken and veggies,8218,PKR,Food,KFC,False,True
+612,2023-04-04,Petrol refill (bus fare),1449,PKR,Transport,Careem,False,True
+613,2023-07-10,Petrol refill,11174,PKR,Transport,InDrive,False,True
+614,2023-12-24,Monthly salary deposit,62281,PKR,Salary,Freelance Client XYZ,True,False
+615,2024-01-11,Spotify premium,1618,PKR,Subscriptions,Spotify,True,False
+616,2023-10-07,Semester fee,25063,PKR,Education,IBA,True,False
+617,2024-02-15,Petrol refill,6662,PKR,Transport,Uber,False,True
+618,2023-06-06,Semester fee,21466,PKR,Education,LUMS,True,False
+619,2023-07-13,Ride to work,3079,PKR,Transport,Total Parco,False,True
+620,2023-10-22,Careem daily commute (bus fare),3000,PKR,Transport,Uber,False,True
+621,2023-06-29,Winter jacket,4.74,USD,Shopping,Alkaram Studio,False,False
+622,2023-10-02,Monthly electricity bill,28323,PKR,Utilities,Sui Southern Gas,True,True
+623,2024-02-14,Textbooks purchase,44107,PKR,Education,FAST NUCES,True,False
+624,2023-03-28,Textbooks purchase,12269,PKR,Education,Coursera,True,False
+625,2023-09-08,Netflix monthly charge,6042,PKR,Subscriptions,LinkedIn Premium,True,False
+626,2023-07-10,Upwork withdrawal,235998,PKR,Salary,Employer A,True,False
+627,2023-01-19,Monthly salary deposit,157142,PKR,Salary,Upwork,True,False
+628,2023-06-06,Gym membership fee,6769,PKR,Subscriptions,Amazon Prime,True,False
+629,2024-03-01,Eid clothes,6638,PKR,Shopping,Local Mall,False,False
+630,2023-09-23,New shoes,12686,PKR,Shopping,Outfitters,False,False
+631,2024-03-02,Ride to work,1085,PKR,Transport,Bykea,False,True
+632,2023-06-09,Upwork withdrawal,131661,PKR,Salary,Employer A,True,False
+633,2023-08-15,Gym membership fee,13224,PKR,Subscriptions,Gym,True,False
+634,2023-06-01,Chicken and veggies,13130,PKR,Food,Foodpanda,False,True
+635,2024-01-12,Gas bill for Feb,46840,PKR,Utilities,StormFiber,True,True
+636,2023-05-27,Monthly salary deposit,227859,PKR,Salary,Freelance Client XYZ,True,False
+637,2023-10-31,Lunch delivery via Foodpanda (atta),10919,PKR,Food,McDonalds,False,True
+638,2023-07-05,Weekend grocery,10116,PKR,Food,Foodpanda,False,True
+639,2023-06-18,Monthly salary deposit,234094,PKR,Salary,Employer A,True,False
+640,2023-04-25,Eid clothes (store),4488,PKR,Shopping,J.,False,False
+641,2023-06-04,Monthly electricity bill (wifi),109.27,USD,Utilities,Sui Southern Gas,True,True
+642,2023-04-14,Uber to saddar,600,PKR,Transport,Shell,False,True
+643,2023-07-24,Birthday gift,3868,PKR,Other,Edhi Foundation,False,False
+644,2023-08-09,Freelance project payment,149854,PKR,Salary,Employer A,True,False
+645,2023-02-03,Winter jacket (store),7707,PKR,Shopping,Local Mall,False,False
+646,2023-03-27,Online shopping on Daraz (store),8040,PKR,Shopping,J.,False,False
+647,2023-01-27,Ride to work (bus fare),14260,PKR,Transport,Shell,False,True
+648,2023-04-26,Course registration,26550,PKR,Education,NUST,True,False
+649,2024-03-06,Blood test lab,4066,PKR,Healthcare,Shaukat Khanum,False,False
+650,2023-03-21,Dinner with friends,10761,PKR,Food,KFC,False,True
+651,2023-04-04,Weekend grocery,11972,PKR,Food,Foodpanda,False,True
+652,2024-02-17,Monthly salary deposit,149100,PKR,Salary,Employer A,True,False
+653,2023-05-06,Course registration,36783,PKR,Education,LUMS,True,False
+654,2023-01-10,Dinner with friends,9652,PKR,Food,Foodpanda,False,True
+655,2023-07-16,Dinner with friends,4171,PKR,Food,McDonalds,False,True
+656,2023-09-06,Charity donation,4509,PKR,Other,Gift,False,False
+657,2023-10-22,Upwork withdrawal,71522,PKR,Salary,Freelance Client XYZ,True,False
+658,2023-04-26,Hotel booking in Islamabad,34510,PKR,Travel,Emirates,False,False
+659,2024-03-18,Uber to saddar,6295,PKR,Transport,Bykea,False,True
+660,2023-04-21,Vacation trip airfare,163.34,USD,Travel,PIA,False,False
+661,2024-02-29,Dinner with friends (daal),9.56,USD,Food,Foodpanda,False,True
+662,2023-01-05,Lunch delivery via Foodpanda (qeema),4413,PKR,Food,Local Sabzi Wala,False,True
+663,2023-03-08,Lunch delivery via Foodpanda,9509,PKR,Food,Foodpanda,False,True
+664,2023-04-03,Medicines from pharmacy,10298,PKR,Healthcare,Sehat Kahani,False,False
+665,2023-02-05,Chicken and veggies,7090,PKR,Food,Foodpanda,False,True
+666,2023-01-09,Medicines from pharmacy,3265,PKR,Healthcare,Chughtai Lab,False,False
+667,2024-03-20,Netflix monthly charge,2521,PKR,Subscriptions,Gym,True,False
+668,2023-08-25,Uber to saddar,11523,PKR,Transport,InDrive,False,True
+669,2023-06-05,Petrol refill,2756,PKR,Transport,Bykea,False,True
+670,2023-03-01,Winter jacket,22.7,USD,Shopping,Daraz,False,False
+671,2023-10-31,Chicken and veggies,11855,PKR,Food,Meat One,False,True
+672,2024-02-19,Dinner with friends,14792,PKR,Food,McDonalds,False,True
+673,2023-06-09,Winter jacket,6913,PKR,Shopping,Outfitters,False,False
+674,2024-02-15,Online shopping on Daraz,4544,PKR,Shopping,Local Mall,False,False
+675,2023-05-29,Ride to work,7855,PKR,Transport,Shell,False,True
+676,2023-01-05,Chicken and veggies (qeema),14887,PKR,Food,Chase Up,False,True
+677,2023-08-12,Water tanker,47815,PKR,Utilities,StormFiber,True,True
+678,2023-12-10,New shoes,6539,PKR,Shopping,Local Mall,False,False
+679,2023-09-20,Semester fee,6440,PKR,Education,Coursera,True,False
+680,2023-08-28,Weekend grocery,13138,PKR,Food,Meat One,False,True
+681,2023-12-26,Freelance project payment,245752,PKR,Salary,Fiverr,True,False
+682,2023-01-14,Weekend grocery (daal),6712,PKR,Food,Chase Up,False,True
+683,2023-10-31,Lunch delivery via Foodpanda,11039,PKR,Food,Imtiaz Super Market,False,True
+684,2023-07-12,Flight to Lahore,10237,PKR,Travel,PIA,False,False
+685,2023-11-16,Ride to work,7494,PKR,Transport,Shell,False,True
+686,2023-01-06,Chicken and veggies,3343,PKR,Food,Local Sabzi Wala,False,True
+687,2023-05-14,Eid clothes (store),12631,PKR,Shopping,Daraz,False,False
+688,2023-12-01,Semester fee,113.46,USD,Education,IBA,True,False
+689,2023-10-31,Freelance project payment,129348,PKR,Salary,Upwork,True,False
+690,2024-03-15,New shoes (store),10177,PKR,Shopping,J.,False,False
+691,2023-05-01,Blood test lab,13622,PKR,Healthcare,Local Pharmacy,False,False
+692,2023-01-21,Birthday gift,12605,PKR,Other,Donation,False,False
+693,2023-07-13,Semester fee,33048,PKR,Education,FAST NUCES,True,False
+694,2023-01-06,Winter jacket,8565,PKR,Shopping,Khaadi,False,False
+695,2023-12-19,Dinner with friends,3486,PKR,Food,Meat One,False,True
+696,2023-10-01,Netflix monthly charge,8874,PKR,Subscriptions,Amazon Prime,True,False
+697,2023-06-01,Winter jacket (store),9185,PKR,Shopping,Outfitters,False,False
+698,2023-03-26,Online shopping on Daraz (store),14175,PKR,Shopping,Outfitters,False,False
+699,2023-10-30,Eid clothes,9547,PKR,Shopping,Daraz,False,False
+700,2023-03-16,Online shopping on Daraz (store),6144,PKR,Shopping,J.,False,False
+701,2023-07-17,Online shopping on Daraz,4831,PKR,Shopping,Alkaram Studio,False,False
+702,2023-09-21,Textbooks purchase,26048,PKR,Education,School Fee,True,False
+703,2023-07-25,Weekend grocery (atta),2574,PKR,Food,Chase Up,False,True
+704,2023-03-26,Semester fee,45332,PKR,Education,NUST,True,False
+705,2024-03-05,Lunch delivery via Foodpanda,3100,PKR,Food,KFC,False,True
+706,2023-03-27,Dinner with friends (qeema),9387,PKR,Food,Local Sabzi Wala,False,True
+707,2023-05-29,Lunch delivery via Foodpanda (qeema),6111,PKR,Food,Imtiaz Super Market,False,True
+708,2023-09-21,Monthly electricity bill (lpg),45183,PKR,Utilities,Sui Southern Gas,True,True
+709,2023-03-10,Chicken and veggies (qeema),9610,PKR,Food,Foodpanda,False,True
+710,2023-01-16,Eid clothes,8409,PKR,Shopping,J.,False,False
+711,2023-08-05,Chicken and veggies (qeema),12903,PKR,Food,McDonalds,False,True
+712,2023-01-17,Monthly electricity bill,44628,PKR,Utilities,K-Electric,True,True
+713,2024-01-04,Eid clothes,14304,PKR,Shopping,Daraz,False,False
+714,2023-12-16,Weekend grocery (daal),10436,PKR,Food,Imtiaz Super Market,False,True
+715,2024-02-29,Petrol refill (rickshaw),14922,PKR,Transport,Total Parco,False,True
+716,2024-02-18,Monthly salary deposit,74553,PKR,Salary,Freelance Client XYZ,True,False
+717,2024-01-17,New shoes,6002,PKR,Shopping,Daraz,False,False
+718,2023-12-30,New shoes (store),7556,PKR,Shopping,Khaadi,False,False
+719,2023-03-17,Dinner with friends,9896,PKR,Food,Local Sabzi Wala,False,True
+720,2023-06-12,Lunch delivery via Foodpanda,13163,PKR,Food,McDonalds,False,True
+721,2023-07-02,Eid clothes,9860,PKR,Shopping,Local Mall,False,False
+722,2023-10-28,Lunch delivery via Foodpanda,3187,PKR,Food,Chase Up,False,True
+723,2023-10-27,Freelance project payment,223753,PKR,Salary,Upwork,True,False
+724,2023-06-20,Textbooks purchase,38907,PKR,Education,Coursera,True,False
+725,2023-12-27,Chicken and veggies,12171,PKR,Food,McDonalds,False,True
+726,2023-10-11,Winter jacket,2672,PKR,Shopping,Khaadi,False,False
+727,2023-02-01,Chicken and veggies,11097,PKR,Food,Meat One,False,True
+728,2023-07-25,Weekend grocery (daal),9516,PKR,Food,Local Sabzi Wala,False,True
+729,2024-02-05,Dinner with friends,8196,PKR,Food,McDonalds,False,True
+730,2024-02-11,Doctor consultation,11501,PKR,Healthcare,Local Pharmacy,False,False
+731,2023-01-27,Careem daily commute (diesel),12825,PKR,Transport,Total Parco,False,True
+732,2023-04-04,Chicken and veggies (qeema),1264,PKR,Food,Local Sabzi Wala,False,True
+733,2023-11-27,Careem daily commute,10938,PKR,Transport,InDrive,False,True
+734,2023-12-26,Petrol refill (bus fare),9439,PKR,Transport,Shell,False,True
+735,2023-03-04,Charity donation,12175,PKR,Other,Donation,False,False
+736,2023-09-23,Uber to saddar (rickshaw),4879,PKR,Transport,Uber,False,True
+737,2023-03-03,Gas bill for Mar,24049,PKR,Utilities,PTCL,True,True
+738,2023-04-20,Chicken and veggies,4432,PKR,Food,McDonalds,False,True
+739,2023-05-05,Chicken and veggies,12314,PKR,Food,Local Sabzi Wala,False,True
+740,2024-02-23,Blood test lab,4125,PKR,Healthcare,Local Pharmacy,False,False
+741,2023-02-24,Petrol refill,12000,PKR,Transport,PSO,False,True
+742,2024-02-09,Gas bill for Mar,6176,PKR,Utilities,WASA,True,True
+743,2023-12-01,Ride to work,898,PKR,Transport,Careem,False,True
+744,2024-01-30,Semester fee,36945,PKR,Education,LUMS,True,False
+745,2024-03-11,Chicken and veggies (daal),3846,PKR,Food,Chase Up,False,True
+746,2023-03-20,Lunch delivery via Foodpanda (atta),6395,PKR,Food,Local Sabzi Wala,False,True
+747,2023-05-21,Eid clothes,7195,PKR,Shopping,Khaadi,False,False
+748,2023-08-04,Netflix monthly charge,3055,PKR,Subscriptions,Amazon Prime,True,False
+749,2023-03-29,Birthday gift,9790,PKR,Other,Gift,False,False
+750,2023-11-17,Weekend grocery (atta),12295,PKR,Food,Imtiaz Super Market,False,True
+751,2023-06-23,Winter jacket,720,PKR,Shopping,Khaadi,False,False
+752,2023-03-04,Online shopping on Daraz,11087,PKR,Shopping,J.,False,False
+753,2023-09-14,Vacation trip airfare,29937,PKR,Travel,PIA,False,False
+754,2023-06-26,Careem daily commute,11453,PKR,Transport,Uber,False,True
+755,2024-01-02,Winter jacket,2671,PKR,Shopping,Outfitters,False,False
+756,2023-01-21,Freelance project payment,266958,PKR,Salary,Freelance Client XYZ,True,False
+757,2024-02-15,Careem daily commute,4650,PKR,Transport,Bykea,False,True
+758,2023-11-18,Medicines from pharmacy (clinic),14545,PKR,Healthcare,Chughtai Lab,False,False
+759,2023-06-10,Monthly salary deposit,296460,PKR,Salary,Fiverr,True,False
+760,2023-07-01,Vacation trip airfare,33906,PKR,Travel,PIA,False,False
+761,2023-11-01,Monthly electricity bill,35008,PKR,Utilities,K-Electric,True,True
+762,2023-10-23,Internet renewal,80.1,USD,Utilities,WASA,True,True
+763,2023-09-02,Flight to Lahore,22181,PKR,Travel,Pearl Continental,False,False
+764,2024-01-23,Random expense,6522,PKR,Other,Edhi Foundation,False,False
+765,2023-10-16,Uber to saddar,13987,PKR,Transport,PSO,False,True
+766,2023-10-31,Medicines from pharmacy,5923,PKR,Healthcare,Local Pharmacy,False,False
+767,2023-12-07,Uber to saddar,1291,PKR,Transport,InDrive,False,True
+768,2023-12-08,Gas bill for Feb,31024,PKR,Utilities,PTCL,True,True
+769,2023-05-30,Spotify premium,2800,PKR,Subscriptions,Amazon Prime,True,False
+770,2023-08-23,Chicken and veggies,5261,PKR,Food,Local Sabzi Wala,False,True
+771,2023-06-01,Blood test lab,13925,PKR,Healthcare,Shaukat Khanum,False,False
+772,2023-02-05,Netflix monthly charge,1791,PKR,Subscriptions,Amazon Prime,True,False
+773,2023-02-09,Gas bill for Feb,65.96,USD,Utilities,PTCL,True,True
+774,2023-11-02,Charity donation,14209,PKR,Other,Gift,False,False
+775,2024-02-07,Netflix monthly charge,3065,PKR,Subscriptions,Netflix,True,False
+776,2023-08-11,Chicken and veggies,12004,PKR,Food,McDonalds,False,True
+777,2023-10-19,Weekend grocery,1793,PKR,Food,Chase Up,False,True
+778,2024-03-13,Semester fee,165.12,USD,Education,Coursera,True,False
+779,2024-01-29,Eid clothes (store),11687,PKR,Shopping,Daraz,False,False
+780,2024-02-15,Random expense,7648,PKR,Other,Miscellaneous,False,False
+781,2023-01-03,Weekend grocery,4158,PKR,Food,Local Sabzi Wala,False,True
+782,2023-04-27,Gym membership fee,8961,PKR,Subscriptions,Gym,True,False
+783,2023-07-16,Monthly salary deposit,88188,PKR,Salary,Freelance Client XYZ,True,False
+784,2023-07-04,Lunch delivery via Foodpanda (daal),14510,PKR,Food,Chase Up,False,True
+785,2023-07-16,Winter jacket,13420,PKR,Shopping,Outfitters,False,False
+786,2023-07-29,Chicken and veggies,4599,PKR,Food,Chase Up,False,True
+787,2024-01-12,Weekend grocery (daal),9547,PKR,Food,Meat One,False,True
+788,2024-02-19,Petrol refill,13197,PKR,Transport,Shell,False,True
+789,2024-03-21,Ride to work (bus fare),695,PKR,Transport,Total Parco,False,True
+790,2023-05-27,Upwork withdrawal,156646,PKR,Salary,Employer A,True,False
+791,2024-03-13,Upwork withdrawal,99334,PKR,Salary,Employer A,True,False
+792,2024-02-16,Winter jacket (store),6859,PKR,Shopping,Local Mall,False,False
+793,2023-09-28,Eid clothes,31.7,USD,Shopping,Khaadi,False,False
+794,2023-06-02,Dinner with friends (atta),507,PKR,Food,Imtiaz Super Market,False,True
+795,2023-10-04,Ride to work (bus fare),10376,PKR,Transport,PSO,False,True
+796,2023-08-08,Uber to saddar,7010,PKR,Transport,Bykea,False,True
+797,2023-05-25,Upwork withdrawal,186937,PKR,Salary,Freelance Client XYZ,True,False
+798,2023-03-08,Freelance project payment,80868,PKR,Salary,Freelance Client XYZ,True,False
+799,2023-12-08,Eid clothes (store),2798,PKR,Shopping,Daraz,False,False
+800,2023-01-27,Petrol refill,14741,PKR,Transport,Bykea,False,True
+801,2023-08-22,Birthday gift,4062,PKR,Other,Edhi Foundation,False,False
+802,2023-03-17,Careem daily commute,757,PKR,Transport,InDrive,False,True
+803,2023-09-27,Uber to saddar (rickshaw),13042,PKR,Transport,Bykea,False,True
+804,2024-03-03,Weekend grocery (daal),25.93,USD,Food,Foodpanda,False,True
+805,2023-11-29,Careem daily commute,2296,PKR,Transport,InDrive,False,True
+806,2023-04-30,Freelance project payment,222378,PKR,Salary,Upwork,True,False
+807,2024-01-24,Textbooks purchase,17393,PKR,Education,School Fee,True,False
+808,2023-01-19,Ride to work,14312,PKR,Transport,PSO,False,True
+809,2023-01-07,New shoes,11656,PKR,Shopping,Alkaram Studio,False,False
+810,2023-07-27,Flight to Lahore,42924,PKR,Travel,Emirates,False,False
+811,2024-01-01,Chicken and veggies,14976,PKR,Food,Chase Up,False,True
+812,2023-04-27,Charity donation,9871,PKR,Other,Gift,False,False
+813,2023-03-05,Petrol refill,9400,PKR,Transport,Total Parco,False,True
+814,2023-11-29,Weekend grocery,5196,PKR,Food,Local Sabzi Wala,False,True
+815,2023-10-24,Freelance project payment,299678,PKR,Salary,Freelance Client XYZ,True,False
+816,2024-01-15,Chicken and veggies (daal),13796,PKR,Food,Foodpanda,False,True
+817,2023-12-31,Random expense,7415,PKR,Other,Miscellaneous,False,False
+818,2023-12-02,Ride to work,12479,PKR,Transport,Shell,False,True
+819,2023-08-29,Course registration,31060,PKR,Education,NUST,True,False
+820,2023-05-28,Uber to saddar,1383,PKR,Transport,Bykea,False,True
+821,2023-06-13,Gym membership fee,1862,PKR,Subscriptions,Amazon Prime,True,False
+822,2023-12-03,Lunch delivery via Foodpanda,7597,PKR,Food,Foodpanda,False,True
+823,2023-09-04,Charity donation,11098,PKR,Other,Gift,False,False
+824,2023-09-16,Ride to work (rickshaw),13097,PKR,Transport,Careem,False,True
+825,2023-10-08,Freelance project payment,286212,PKR,Salary,Upwork,True,False
+826,2023-06-19,Weekend grocery,4899,PKR,Food,Local Sabzi Wala,False,True
+827,2024-03-09,Monthly salary deposit,280499,PKR,Salary,Employer A,True,False
+828,2023-09-29,Gym membership fee,2842,PKR,Subscriptions,Spotify,True,False
+829,2023-12-18,Textbooks purchase,22245,PKR,Education,School Fee,True,False
+830,2023-04-12,Careem daily commute,10.41,USD,Transport,PSO,False,True
+831,2023-02-22,Freelance project payment,202238,PKR,Salary,Employer A,True,False
+832,2023-09-01,Spotify premium,14303,PKR,Subscriptions,Amazon Prime,True,False
+833,2023-11-22,Chicken and veggies,5428,PKR,Food,McDonalds,False,True
+834,2023-07-10,Doctor consultation,6.01,USD,Healthcare,Local Pharmacy,False,False
+835,2024-03-24,Dinner with friends,6287,PKR,Food,Chase Up,False,True
+836,2023-07-11,Uber to saddar (rickshaw),9414,PKR,Transport,Bykea,False,True
+837,2023-03-23,Lunch delivery via Foodpanda (qeema),6251,PKR,Food,KFC,False,True
+838,2023-10-18,Lunch delivery via Foodpanda,9630,PKR,Food,KFC,False,True
+839,2023-09-22,Ride to work,13015,PKR,Transport,InDrive,False,True
+840,2023-04-29,Water tanker,40419,PKR,Utilities,WASA,True,True
+841,2024-01-24,Chicken and veggies,13811,PKR,Food,Meat One,False,True
+842,2023-10-19,Upwork withdrawal,286438,PKR,Salary,Upwork,True,False
+843,2023-08-27,Online shopping on Daraz,519,PKR,Shopping,Outfitters,False,False
+844,2023-11-09,Medicines from pharmacy,10044,PKR,Healthcare,Sehat Kahani,False,False
+845,2023-10-14,Gas bill for Jan (lpg),34508,PKR,Utilities,K-Electric,True,True
+846,2023-08-03,Vacation trip airfare,37129,PKR,Travel,Booking.com,False,False
+847,2023-06-12,Lunch delivery via Foodpanda,13470,PKR,Food,Meat One,False,True
+848,2023-10-23,Weekend grocery,14221,PKR,Food,KFC,False,True
+849,2024-03-10,Weekend grocery,7237,PKR,Food,Chase Up,False,True
+850,2023-03-20,Birthday gift,1542,PKR,Other,Donation,False,False
+851,2023-12-04,Upwork withdrawal,272870,PKR,Salary,Employer A,True,False
+852,2023-03-19,Freelance project payment,86650,PKR,Salary,Freelance Client XYZ,True,False
+853,2023-02-12,Uber to saddar,10742,PKR,Transport,PSO,False,True
+854,2023-02-28,New shoes,7430,PKR,Shopping,Khaadi,False,False
+855,2023-01-06,Charity donation,1540,PKR,Other,Miscellaneous,False,False
+856,2023-06-22,Uber to saddar,549,PKR,Transport,Uber,False,True
+857,2023-06-17,Chicken and veggies (qeema),3222,PKR,Food,Meat One,False,True
+858,2023-10-17,Monthly electricity bill,7990,PKR,Utilities,Sui Southern Gas,True,True
+859,2023-06-11,Freelance project payment,271755,PKR,Salary,Employer A,True,False
+860,2023-03-25,Eid clothes,14162,PKR,Shopping,Alkaram Studio,False,False
+861,2024-01-31,Ride to work (diesel),10044,PKR,Transport,InDrive,False,True
+862,2023-10-21,Random expense,5624,PKR,Other,Edhi Foundation,False,False
+863,2023-08-07,Dinner with friends,14920,PKR,Food,Local Sabzi Wala,False,True
+864,2023-11-21,Textbooks purchase,23547,PKR,Education,FAST NUCES,True,False
+865,2023-06-04,Ride to work,5944,PKR,Transport,Total Parco,False,True
+866,2023-09-03,Uber to saddar,5410,PKR,Transport,Uber,False,True
+867,2023-07-08,New shoes,6276,PKR,Shopping,Alkaram Studio,False,False
+868,2023-10-22,Internet renewal,13816,PKR,Utilities,K-Electric,True,True
+869,2023-07-09,Vacation trip airfare,13259,PKR,Travel,Pearl Continental,False,False
+870,2024-01-12,Gas bill for Jan (lpg),36916,PKR,Utilities,K-Electric,True,True
+871,2024-01-23,Course registration,41161,PKR,Education,Coursera,True,False
+872,2023-05-28,Weekend grocery (atta),4510,PKR,Food,Local Sabzi Wala,False,True
+873,2024-03-11,Uber to saddar,9191,PKR,Transport,Bykea,False,True
+874,2023-03-29,Dinner with friends,9.4,USD,Food,Foodpanda,False,True
+875,2023-03-30,Internet renewal,98.85,USD,Utilities,WASA,True,True
+876,2023-07-31,Chicken and veggies,8600,PKR,Food,Foodpanda,False,True
+877,2023-08-10,Lunch delivery via Foodpanda,6211,PKR,Food,McDonalds,False,True
+878,2023-09-05,Spotify premium,10687,PKR,Subscriptions,Netflix,True,False
+879,2023-07-02,Uber to saddar (rickshaw),13346,PKR,Transport,InDrive,False,True
+880,2023-07-31,Internet renewal,44364,PKR,Utilities,Sui Southern Gas,True,True
+881,2023-01-06,Ride to work,10096,PKR,Transport,Shell,False,True
+882,2023-04-05,Careem daily commute (rickshaw),10930,PKR,Transport,PSO,False,True
+883,2023-01-01,Weekend grocery (qeema),10958,PKR,Food,Chase Up,False,True
+884,2023-10-26,Uber to saddar,6684,PKR,Transport,Shell,False,True
+885,2023-06-16,Monthly salary deposit,243856,PKR,Salary,Employer A,True,False
+886,2024-01-20,Internet renewal,167.1,USD,Utilities,Sui Southern Gas,True,True
+887,2023-07-04,Dinner with friends,3304,PKR,Food,McDonalds,False,True
+888,2023-07-02,Flight to Lahore,10202,PKR,Travel,PIA,False,False
+889,2023-03-27,New shoes,27.53,USD,Shopping,Outfitters,False,False
+890,2023-06-15,Semester fee,39122,PKR,Education,LUMS,True,False
+891,2023-07-06,Uber to saddar (bus fare),6570,PKR,Transport,Bykea,False,True
+892,2023-08-31,Chicken and veggies (qeema),6072,PKR,Food,Local Sabzi Wala,False,True
+893,2023-03-25,Dinner with friends,8572,PKR,Food,KFC,False,True
+894,2023-11-18,Monthly electricity bill,36861,PKR,Utilities,Sui Southern Gas,True,True
+895,2024-01-10,New shoes,725,PKR,Shopping,Local Mall,False,False
+896,2023-07-23,Monthly salary deposit,165589,PKR,Salary,Freelance Client XYZ,True,False
+897,2023-04-24,Uber to saddar,951,PKR,Transport,Careem,False,True
+898,2024-03-07,Lunch delivery via Foodpanda (atta),1622,PKR,Food,Meat One,False,True
+899,2023-11-16,Lunch delivery via Foodpanda (qeema),14028,PKR,Food,Local Sabzi Wala,False,True
+900,2023-12-31,Textbooks purchase,26859,PKR,Education,NUST,True,False
+901,2023-01-24,Petrol refill,8014,PKR,Transport,Shell,False,True
+902,2024-03-11,Dinner with friends,10875,PKR,Food,Chase Up,False,True
+903,2024-03-20,Semester fee,33331,PKR,Education,School Fee,True,False
+904,2023-02-05,Gas bill for Mar,42873,PKR,Utilities,WASA,True,True
+905,2023-10-15,Flight to Lahore,5097,PKR,Travel,PIA,False,False
+906,2023-08-22,Weekend grocery,2409,PKR,Food,Meat One,False,True
+907,2023-09-23,Weekend grocery,727,PKR,Food,Local Sabzi Wala,False,True
+908,2024-01-21,Monthly salary deposit,618.65,USD,Salary,Employer A,True,False
+909,2024-01-07,Lunch delivery via Foodpanda (atta),3723,PKR,Food,KFC,False,True
+910,2023-10-15,Dinner with friends,8665,PKR,Food,Meat One,False,True
+911,2023-12-28,Dinner with friends,6698,PKR,Food,Local Sabzi Wala,False,True
+912,2024-03-19,Weekend grocery (atta),14279,PKR,Food,Local Sabzi Wala,False,True
+913,2023-08-15,Chicken and veggies,6205,PKR,Food,Meat One,False,True
+914,2023-01-12,Gas bill for Jan,37931,PKR,Utilities,StormFiber,True,True
+915,2023-01-29,Doctor consultation,3218,PKR,Healthcare,Chughtai Lab,False,False
+916,2023-03-11,Doctor consultation (dawa),7709,PKR,Healthcare,Aga Khan Hospital,False,False
+917,2023-12-12,Water tanker,11711,PKR,Utilities,Sui Southern Gas,True,True
+918,2023-12-04,Internet renewal (sui gas),26103,PKR,Utilities,Sui Southern Gas,True,True
+919,2024-01-10,Eid clothes (store),13541,PKR,Shopping,Outfitters,False,False
+920,2023-02-02,Monthly electricity bill (lpg),25216,PKR,Utilities,StormFiber,True,True
+921,2024-02-19,Spotify premium,2621,PKR,Subscriptions,Amazon Prime,True,False
+922,2024-02-13,Eid clothes,6383,PKR,Shopping,Local Mall,False,False
+923,2024-01-12,Flight to Lahore,38932,PKR,Travel,Serene Air,False,False
+924,2023-02-27,Weekend grocery,4026,PKR,Food,Foodpanda,False,True
+925,2023-03-10,Petrol refill,8575,PKR,Transport,Shell,False,True
+926,2023-11-03,Uber to saddar (diesel),11493,PKR,Transport,Bykea,False,True
+927,2023-09-06,Dinner with friends,10695,PKR,Food,Local Sabzi Wala,False,True
+928,2023-10-18,Chicken and veggies,4883,PKR,Food,McDonalds,False,True
+929,2023-07-28,Water tanker,168.84,USD,Utilities,WASA,True,True
+930,2023-03-18,Winter jacket (store),4223,PKR,Shopping,J.,False,False
+931,2023-08-01,Dinner with friends (qeema),11116,PKR,Food,McDonalds,False,True
+932,2023-02-12,Lunch delivery via Foodpanda,3393,PKR,Food,Local Sabzi Wala,False,True
+933,2024-03-13,Chicken and veggies,2287,PKR,Food,Chase Up,False,True
+934,2023-03-06,Eid clothes,13075,PKR,Shopping,J.,False,False
+935,2023-05-05,Lunch delivery via Foodpanda,4491,PKR,Food,KFC,False,True
+936,2023-10-05,New shoes,5150,PKR,Shopping,Local Mall,False,False
+937,2023-06-29,Petrol refill,12539,PKR,Transport,Uber,False,True
+938,2024-01-21,Winter jacket,11865,PKR,Shopping,J.,False,False
+939,2023-04-22,Gas bill for Mar,24795,PKR,Utilities,PTCL,True,True
+940,2023-06-23,Eid clothes,9042,PKR,Shopping,Local Mall,False,False
+941,2023-03-19,Eid clothes,13467,PKR,Shopping,J.,False,False
+942,2024-02-27,Weekend grocery,13008,PKR,Food,McDonalds,False,True
+943,2024-02-23,Netflix monthly charge,11465,PKR,Subscriptions,Netflix,True,False
+944,2023-07-07,Gas bill for Mar (sui gas),8218,PKR,Utilities,K-Electric,True,True
+945,2023-11-24,Chicken and veggies,10847,PKR,Food,KFC,False,True
+946,2023-10-21,Eid clothes,14626,PKR,Shopping,Outfitters,False,False
+947,2023-02-23,Eid clothes,10713,PKR,Shopping,J.,False,False
+948,2023-07-26,Uber to saddar,2641,PKR,Transport,Uber,False,True
+949,2023-03-09,Semester fee,6394,PKR,Education,School Fee,True,False
+950,2023-11-01,Gym membership fee,3790,PKR,Subscriptions,LinkedIn Premium,True,False
+951,2023-12-09,Hotel booking in Islamabad,38974,PKR,Travel,Booking.com,False,False
+952,2023-04-27,Doctor consultation,8604,PKR,Healthcare,Local Pharmacy,False,False
+953,2024-01-19,Dinner with friends,8627,PKR,Food,Local Sabzi Wala,False,True
+954,2024-03-08,Internet renewal,11731,PKR,Utilities,PTCL,True,True
+955,2023-01-20,Upwork withdrawal,198675,PKR,Salary,Fiverr,True,False
+956,2023-08-28,Monthly salary deposit,87532,PKR,Salary,Freelance Client XYZ,True,False
+957,2023-02-27,New shoes (store),1359,PKR,Shopping,Outfitters,False,False
+958,2023-09-16,Uber to saddar (rickshaw),5252,PKR,Transport,Uber,False,True
+959,2023-05-19,Weekend grocery,2379,PKR,Food,Foodpanda,False,True
+960,2023-02-14,Chicken and veggies,823,PKR,Food,McDonalds,False,True
+961,2023-09-28,Online shopping on Daraz (store),9014,PKR,Shopping,J.,False,False
+962,2023-11-10,Winter jacket,9530,PKR,Shopping,Alkaram Studio,False,False
+963,2023-02-28,Dinner with friends,1931,PKR,Food,Imtiaz Super Market,False,True
+964,2023-11-21,Weekend grocery,13633,PKR,Food,McDonalds,False,True
+965,2024-01-02,Netflix monthly charge,13029,PKR,Subscriptions,Netflix,True,False
+966,2023-12-05,New shoes (store),7909,PKR,Shopping,J.,False,False
+967,2023-06-12,Water tanker,49426,PKR,Utilities,StormFiber,True,True
+968,2023-03-28,Dinner with friends,13551,PKR,Food,Chase Up,False,True
+969,2024-02-17,Random expense,3059,PKR,Other,Edhi Foundation,False,False
+970,2023-03-27,Monthly electricity bill,28120,PKR,Utilities,Sui Southern Gas,True,True
+971,2023-02-15,Petrol refill,2206,PKR,Transport,PSO,False,True
+972,2024-03-20,Freelance project payment,218789,PKR,Salary,Upwork,True,False
+973,2023-11-09,Upwork withdrawal,221121,PKR,Salary,Freelance Client XYZ,True,False
+974,2023-10-09,Hotel booking in Islamabad,66.97,USD,Travel,Serene Air,False,False
+975,2023-09-19,Semester fee,6208,PKR,Education,School Fee,True,False
+976,2023-07-06,Weekend grocery,34.34,USD,Food,Foodpanda,False,True
+977,2023-06-29,Uber to saddar (diesel),666,PKR,Transport,Uber,False,True
+978,2024-03-17,Water tanker,32046,PKR,Utilities,PTCL,True,True
+979,2023-04-10,Monthly salary deposit,134214,PKR,Salary,Freelance Client XYZ,True,False
+980,2023-11-03,Petrol refill,7891,PKR,Transport,InDrive,False,True
+981,2024-02-15,Weekend grocery,5654,PKR,Food,McDonalds,False,True
+982,2023-03-03,New shoes,6573,PKR,Shopping,Alkaram Studio,False,False
+983,2023-06-07,Birthday gift,5919,PKR,Other,Gift,False,False
+984,2023-02-20,Dinner with friends,13838,PKR,Food,Local Sabzi Wala,False,True
+985,2023-10-23,Lunch delivery via Foodpanda,3161,PKR,Food,Local Sabzi Wala,False,True
+986,2023-05-17,Vacation trip airfare,40884,PKR,Travel,Emirates,False,False
+987,2023-04-28,Medicines from pharmacy (clinic),4312,PKR,Healthcare,Chughtai Lab,False,False
+988,2023-11-10,Lunch delivery via Foodpanda,52.14,USD,Food,Local Sabzi Wala,False,True
+989,2023-12-05,Birthday gift,10759,PKR,Other,Edhi Foundation,False,False
+990,2023-10-18,Ride to work (bus fare),2584,PKR,Transport,Careem,False,True
+991,2024-03-14,Dinner with friends (qeema),4860,PKR,Food,Meat One,False,True
+992,2023-01-29,Lunch delivery via Foodpanda (atta),2596,PKR,Food,Chase Up,False,True
+993,2024-03-21,Eid clothes,10797,PKR,Shopping,Khaadi,False,False
+994,2023-05-30,Weekend grocery (daal),4107,PKR,Food,McDonalds,False,True
+995,2023-01-05,Uber to saddar,33.66,USD,Transport,PSO,False,True
+996,2023-04-06,Winter jacket (store),11939,PKR,Shopping,J.,False,False
+997,2023-08-11,Eid clothes,3328,PKR,Shopping,Khaadi,False,False
+998,2023-03-10,Dinner with friends,7786,PKR,Food,Local Sabzi Wala,False,True
+999,2023-06-29,Winter jacket,10353,PKR,Shopping,Outfitters,False,False
+1000,2023-02-27,Dinner with friends,5725,PKR,Food,Local Sabzi Wala,False,True
+1001,2023-07-27,Careem daily commute (rickshaw),11869,PKR,Transport,PSO,False,True
+1002,2023-03-08,Chicken and veggies,588,PKR,Food,KFC,False,True
+1003,2023-02-08,Ride to work,7630,PKR,Transport,Total Parco,False,True
+1004,2023-03-23,Charity donation,11335,PKR,Other,Edhi Foundation,False,False
+1005,2023-11-26,Online shopping on Daraz,27.51,USD,Shopping,Daraz,False,False
+1006,2023-06-26,Spotify premium,3801,PKR,Subscriptions,LinkedIn Premium,True,False
+1007,2023-04-11,New shoes,12954,PKR,Shopping,J.,False,False
+1008,2023-09-06,Water tanker (wifi),29127,PKR,Utilities,K-Electric,True,True
+1009,2023-11-29,Winter jacket,4391,PKR,Shopping,Daraz,False,False
+1010,2023-08-13,Ride to work (diesel),9546,PKR,Transport,Bykea,False,True
+1011,2023-10-08,Winter jacket (store),1221,PKR,Shopping,Local Mall,False,False
+1012,2023-08-17,Vacation trip airfare,47954,PKR,Travel,Serene Air,False,False
+1013,2024-02-03,Dinner with friends,9499,PKR,Food,KFC,False,True
+1014,2023-01-24,Lunch delivery via Foodpanda,12055,PKR,Food,Imtiaz Super Market,False,True
+1015,2024-03-06,Careem daily commute,6901,PKR,Transport,Total Parco,False,True
+1016,2023-05-06,Dinner with friends,4629,PKR,Food,McDonalds,False,True
+1017,2024-01-16,Online shopping on Daraz (store),10240,PKR,Shopping,J.,False,False
+1018,2024-01-22,Ride to work,2071,PKR,Transport,Total Parco,False,True
+1019,2023-05-15,Charity donation,5798,PKR,Other,Edhi Foundation,False,False
+1020,2024-02-10,Charity donation,4620,PKR,Other,Miscellaneous,False,False
+1021,2023-07-28,Uber to saddar,4383,PKR,Transport,Uber,False,True
+1022,2023-03-24,Spotify premium,11409,PKR,Subscriptions,Spotify,True,False
+1023,2023-02-08,Eid clothes,10233,PKR,Shopping,Khaadi,False,False
+1024,2023-09-20,Gas bill for Apr,33497,PKR,Utilities,StormFiber,True,True
+1025,2023-12-03,Online shopping on Daraz,13720,PKR,Shopping,Khaadi,False,False
+1026,2023-01-02,Monthly electricity bill (lpg),25472,PKR,Utilities,Sui Southern Gas,True,True
+1027,2024-03-18,Hotel booking in Islamabad,34940,PKR,Travel,Emirates,False,False
+1028,2023-06-21,Medicines from pharmacy,8442,PKR,Healthcare,Chughtai Lab,False,False
+1029,2023-07-21,Lunch delivery via Foodpanda (daal),11698,PKR,Food,Chase Up,False,True
+1030,2023-04-03,Random expense,1557,PKR,Other,Donation,False,False
+1031,2023-07-15,Ride to work,676,PKR,Transport,Shell,False,True
+1032,2023-07-04,Uber to saddar,14236,PKR,Transport,Uber,False,True
+1033,2023-02-24,Netflix monthly charge,1000,PKR,Subscriptions,Netflix,True,False
+1034,2023-05-13,Upwork withdrawal,155746,PKR,Salary,Fiverr,True,False
+1035,2023-11-07,Careem daily commute,14219,PKR,Transport,PSO,False,True
+1036,2024-02-10,Winter jacket (store),12024,PKR,Shopping,Khaadi,False,False
+1037,2023-12-31,Gas bill for Feb,31.55,USD,Utilities,WASA,True,True
+1038,2023-04-29,Online shopping on Daraz,3651,PKR,Shopping,Outfitters,False,False
+1039,2023-09-26,New shoes,5695,PKR,Shopping,J.,False,False
+1040,2023-02-15,Course registration,35834,PKR,Education,NUST,True,False
+1041,2024-02-19,New shoes,10222,PKR,Shopping,Alkaram Studio,False,False
+1042,2023-01-07,New shoes,2318,PKR,Shopping,Local Mall,False,False
+1043,2023-08-24,Petrol refill,2594,PKR,Transport,PSO,False,True
+1044,2024-03-16,Eid clothes,2796,PKR,Shopping,J.,False,False
+1045,2023-04-26,Monthly salary deposit,102068,PKR,Salary,Employer A,True,False
+1046,2023-06-30,Blood test lab,13061,PKR,Healthcare,Chughtai Lab,False,False
+1047,2023-09-09,Ride to work,13289,PKR,Transport,Shell,False,True
+1048,2023-12-27,Monthly electricity bill,5399,PKR,Utilities,WASA,True,True
+1049,2023-06-08,Winter jacket (store),7907,PKR,Shopping,Daraz,False,False
+1050,2024-03-11,Winter jacket,3545,PKR,Shopping,Outfitters,False,False
+1051,2023-03-05,New shoes,10890,PKR,Shopping,Khaadi,False,False
+1052,2024-01-26,Freelance project payment,162206,PKR,Salary,Employer A,True,False
+1053,2024-03-17,Water tanker,34947,PKR,Utilities,StormFiber,True,True
+1054,2023-06-01,Weekend grocery,3497,PKR,Food,Meat One,False,True
+1055,2023-06-08,Vacation trip airfare,22089,PKR,Travel,Airbnb,False,False
+1056,2023-08-16,Random expense,36.38,USD,Other,Donation,False,False
+1057,2023-03-02,Winter jacket,1116,PKR,Shopping,Alkaram Studio,False,False
+1058,2023-01-31,Birthday gift,13671,PKR,Other,Donation,False,False
+1059,2024-01-14,Online shopping on Daraz,6431,PKR,Shopping,Local Mall,False,False
+1060,2023-10-16,Winter jacket (store),8212,PKR,Shopping,Khaadi,False,False
+1061,2023-01-26,Careem daily commute (diesel),11693,PKR,Transport,Shell,False,True
+1062,2023-02-02,Petrol refill,12331,PKR,Transport,Total Parco,False,True
+1063,2024-03-09,Uber to saddar,5531,PKR,Transport,PSO,False,True
+1064,2024-01-29,Dinner with friends,14946,PKR,Food,Local Sabzi Wala,False,True
+1065,2023-12-23,Ride to work (rickshaw),14861,PKR,Transport,Total Parco,False,True
+1066,2023-06-23,Monthly electricity bill,13407,PKR,Utilities,K-Electric,True,True
+1067,2023-08-17,Internet renewal,35588,PKR,Utilities,Sui Southern Gas,True,True
+1068,2023-09-20,Online shopping on Daraz,12647,PKR,Shopping,Khaadi,False,False
+1069,2024-01-24,Monthly salary deposit,125130,PKR,Salary,Freelance Client XYZ,True,False
+1070,2024-03-07,Upwork withdrawal,134495,PKR,Salary,Employer A,True,False
+1071,2023-08-19,Uber to saddar,14611,PKR,Transport,PSO,False,True
+1072,2023-10-19,Medicines from pharmacy (clinic),7494,PKR,Healthcare,Aga Khan Hospital,False,False
+1073,2023-10-10,Weekend grocery,979,PKR,Food,KFC,False,True
+1074,2023-08-04,Freelance project payment,299188,PKR,Salary,Upwork,True,False
+1075,2023-06-21,Petrol refill,7964,PKR,Transport,InDrive,False,True
+1076,2024-02-03,Blood test lab,5844,PKR,Healthcare,Chughtai Lab,False,False
+1077,2023-01-07,Careem daily commute,5706,PKR,Transport,PSO,False,True
+1078,2024-02-15,Weekend grocery,9607,PKR,Food,Local Sabzi Wala,False,True
+1079,2023-06-28,Online shopping on Daraz,8616,PKR,Shopping,Outfitters,False,False
+1080,2023-04-14,Ride to work,12129,PKR,Transport,Bykea,False,True
+1081,2023-08-24,Dinner with friends,3106,PKR,Food,Local Sabzi Wala,False,True
+1082,2023-09-05,Gym membership fee,7610,PKR,Subscriptions,Netflix,True,False
+1083,2023-04-29,Internet renewal,46562,PKR,Utilities,Sui Southern Gas,True,True
+1084,2023-10-13,Lunch delivery via Foodpanda (daal),3458,PKR,Food,Imtiaz Super Market,False,True
+1085,2023-10-10,Online shopping on Daraz,13362,PKR,Shopping,J.,False,False
+1086,2024-02-12,Online shopping on Daraz,3781,PKR,Shopping,Outfitters,False,False
+1087,2023-11-15,Weekend grocery,2984,PKR,Food,Meat One,False,True
+1088,2023-02-25,Upwork withdrawal,352.35,USD,Salary,Fiverr,True,False
+1089,2023-03-20,Dinner with friends,8494,PKR,Food,McDonalds,False,True
+1090,2024-03-10,Freelance project payment,97505,PKR,Salary,Freelance Client XYZ,True,False
+1091,2023-03-15,Doctor consultation,6839,PKR,Healthcare,Aga Khan Hospital,False,False
+1092,2023-07-11,Lunch delivery via Foodpanda (qeema),5416,PKR,Food,Imtiaz Super Market,False,True
+1093,2023-04-17,Flight to Lahore,22705,PKR,Travel,Booking.com,False,False
+1094,2023-10-07,Netflix monthly charge,12499,PKR,Subscriptions,LinkedIn Premium,True,False
+1095,2023-09-18,Semester fee,39978,PKR,Education,IBA,True,False
+1096,2024-02-10,Chicken and veggies (atta),9146,PKR,Food,Imtiaz Super Market,False,True
+1097,2023-01-04,Blood test lab,4510,PKR,Healthcare,Sehat Kahani,False,False
+1098,2023-05-06,Weekend grocery (qeema),11708,PKR,Food,Chase Up,False,True
+1099,2023-10-20,Random expense,7678,PKR,Other,Edhi Foundation,False,False
+1100,2024-02-22,New shoes,1940,PKR,Shopping,J.,False,False
+1101,2024-01-09,Chicken and veggies,3418,PKR,Food,KFC,False,True
+1102,2023-11-14,Spotify premium,2027,PKR,Subscriptions,LinkedIn Premium,True,False
+1103,2023-08-20,Medicines from pharmacy,7313,PKR,Healthcare,Shaukat Khanum,False,False
+1104,2023-07-24,Monthly salary deposit,202616,PKR,Salary,Freelance Client XYZ,True,False
+1105,2023-11-30,Birthday gift,9358,PKR,Other,Donation,False,False
+1106,2023-05-04,Petrol refill,3766,PKR,Transport,InDrive,False,True
+1107,2023-09-29,Blood test lab (dawa),1854,PKR,Healthcare,Chughtai Lab,False,False
+1108,2023-08-21,Careem daily commute,8197,PKR,Transport,PSO,False,True
+1109,2023-04-12,Chicken and veggies,13920,PKR,Food,Local Sabzi Wala,False,True
+1110,2023-10-21,Course registration,45686,PKR,Education,Coursera,True,False
+1111,2023-02-10,Dinner with friends (qeema),43.22,USD,Food,Local Sabzi Wala,False,True
+1112,2023-08-24,Netflix monthly charge,10508,PKR,Subscriptions,Amazon Prime,True,False
+1113,2023-06-10,Spotify premium,2990,PKR,Subscriptions,LinkedIn Premium,True,False
+1114,2023-10-18,Upwork withdrawal,244646,PKR,Salary,Employer A,True,False
+1115,2023-10-13,Monthly salary deposit,123841,PKR,Salary,Fiverr,True,False
+1116,2023-03-21,Vacation trip airfare,17118,PKR,Travel,Booking.com,False,False
+1117,2023-05-29,Lunch delivery via Foodpanda,12791,PKR,Food,Imtiaz Super Market,False,True
+1118,2023-05-20,Monthly electricity bill (sui gas),26552,PKR,Utilities,StormFiber,True,True
+1119,2023-09-20,Dinner with friends (atta),14199,PKR,Food,Imtiaz Super Market,False,True
+1120,2023-04-17,Flight to Lahore,17852,PKR,Travel,Emirates,False,False
+1121,2024-03-20,Lunch delivery via Foodpanda,10506,PKR,Food,Local Sabzi Wala,False,True
+1122,2023-01-27,Course registration,23199,PKR,Education,Coursera,True,False
+1123,2023-06-18,Monthly electricity bill (sui gas),23883,PKR,Utilities,Sui Southern Gas,True,True
+1124,2023-03-25,Careem daily commute,10384,PKR,Transport,PSO,False,True
+1125,2023-03-03,Chicken and veggies,6436,PKR,Food,KFC,False,True
+1126,2023-04-09,Gas bill for Jan (wifi),33779,PKR,Utilities,PTCL,True,True
+1127,2023-11-26,Petrol refill (rickshaw),7064,PKR,Transport,Total Parco,False,True
+1128,2023-03-05,Gym membership fee,13571,PKR,Subscriptions,LinkedIn Premium,True,False
+1129,2024-01-17,Hotel booking in Islamabad,31410,PKR,Travel,Emirates,False,False
+1130,2023-07-21,Lunch delivery via Foodpanda (qeema),12502,PKR,Food,KFC,False,True
+1131,2024-03-08,Weekend grocery (daal),8150,PKR,Food,Foodpanda,False,True
+1132,2023-09-08,Eid clothes (store),4051,PKR,Shopping,Daraz,False,False
+1133,2023-05-04,New shoes,24.01,USD,Shopping,Daraz,False,False
+1134,2023-08-19,Weekend grocery,8799,PKR,Food,Chase Up,False,True
+1135,2023-11-14,Ride to work,1570,PKR,Transport,Uber,False,True
+1136,2023-02-11,Netflix monthly charge,5511,PKR,Subscriptions,Netflix,True,False
+1137,2023-10-12,Uber to saddar,11030,PKR,Transport,Bykea,False,True
+1138,2023-08-21,Upwork withdrawal,189209,PKR,Salary,Upwork,True,False
+1139,2023-04-05,Charity donation,34.86,USD,Other,Donation,False,False
+1140,2023-11-14,Uber to saddar (bus fare),4471,PKR,Transport,Uber,False,True
+1141,2023-06-29,Dinner with friends (daal),7770,PKR,Food,Foodpanda,False,True
+1142,2023-09-07,Random expense,4150,PKR,Other,Edhi Foundation,False,False
+1143,2023-04-17,Internet renewal (wifi),10386,PKR,Utilities,Sui Southern Gas,True,True
+1144,2024-03-10,Monthly salary deposit,760.89,USD,Salary,Employer A,True,False
+1145,2024-03-13,Chicken and veggies,6301,PKR,Food,McDonalds,False,True
+1146,2023-10-01,Freelance project payment,107390,PKR,Salary,Upwork,True,False
+1147,2023-11-24,Charity donation,3138,PKR,Other,Gift,False,False
+1148,2023-07-08,Gas bill for Mar,28327,PKR,Utilities,StormFiber,True,True
+1149,2024-02-24,Uber to saddar,12900,PKR,Transport,Bykea,False,True
+1150,2023-10-22,Monthly electricity bill,49231,PKR,Utilities,K-Electric,True,True
+1151,2023-08-04,Medicines from pharmacy (clinic),8001,PKR,Healthcare,Aga Khan Hospital,False,False
+1152,2023-05-30,Chicken and veggies,12891,PKR,Food,Foodpanda,False,True
+1153,2023-02-06,Ride to work,3439,PKR,Transport,Total Parco,False,True
+1154,2024-01-13,Dinner with friends,13191,PKR,Food,Foodpanda,False,True
+1155,2023-12-16,Ride to work (diesel),2358,PKR,Transport,Bykea,False,True
+1156,2023-04-03,Freelance project payment,116831,PKR,Salary,Upwork,True,False
+1157,2023-07-21,Monthly salary deposit,1034.42,USD,Salary,Fiverr,True,False
+1158,2024-01-19,Careem daily commute,608,PKR,Transport,Careem,False,True
+1159,2023-03-09,Spotify premium,6549,PKR,Subscriptions,Spotify,True,False
+1160,2023-03-17,Ride to work,5728,PKR,Transport,Careem,False,True
+1161,2024-03-03,Chicken and veggies,9601,PKR,Food,McDonalds,False,True
+1162,2023-03-01,Eid clothes,9415,PKR,Shopping,Alkaram Studio,False,False
+1163,2024-01-05,Hotel booking in Islamabad,137.94,USD,Travel,Emirates,False,False
+1164,2024-02-28,Lunch delivery via Foodpanda (daal),12903,PKR,Food,Local Sabzi Wala,False,True
+1165,2023-02-02,Winter jacket (store),11306,PKR,Shopping,Local Mall,False,False
+1166,2023-12-14,Chicken and veggies (atta),2001,PKR,Food,Meat One,False,True
+1167,2023-01-23,Dinner with friends (qeema),6501,PKR,Food,McDonalds,False,True
+1168,2024-01-09,Weekend grocery,7635,PKR,Food,Local Sabzi Wala,False,True
+1169,2023-06-22,Lunch delivery via Foodpanda,9137,PKR,Food,Meat One,False,True
+1170,2023-07-11,Dinner with friends,10799,PKR,Food,Imtiaz Super Market,False,True
+1171,2023-08-29,Dinner with friends,10183,PKR,Food,Imtiaz Super Market,False,True
+1172,2023-09-03,Petrol refill (rickshaw),12024,PKR,Transport,Careem,False,True
+1173,2023-07-10,Internet renewal (lpg),30283,PKR,Utilities,Sui Southern Gas,True,True
+1174,2023-03-10,New shoes (store),9788,PKR,Shopping,Daraz,False,False
+1175,2023-10-31,Lunch delivery via Foodpanda (atta),2618,PKR,Food,KFC,False,True
+1176,2023-02-19,Winter jacket,2937,PKR,Shopping,J.,False,False
+1177,2023-03-29,Internet renewal,39404,PKR,Utilities,Sui Southern Gas,True,True
+1178,2023-01-09,Careem daily commute,14568,PKR,Transport,InDrive,False,True
+1179,2023-09-15,Textbooks purchase,41830,PKR,Education,School Fee,True,False
+1180,2023-11-12,Medicines from pharmacy,5643,PKR,Healthcare,Chughtai Lab,False,False
+1181,2023-06-05,Chicken and veggies,7398,PKR,Food,McDonalds,False,True
+1182,2023-05-14,Semester fee,14569,PKR,Education,School Fee,True,False
+1183,2023-04-22,Textbooks purchase,47069,PKR,Education,LUMS,True,False
+1184,2023-01-26,Petrol refill (rickshaw),4263,PKR,Transport,InDrive,False,True
+1185,2023-05-26,New shoes,1835,PKR,Shopping,Outfitters,False,False
+1186,2023-02-19,Dinner with friends (daal),14664,PKR,Food,Imtiaz Super Market,False,True
+1187,2023-06-08,Monthly electricity bill,32331,PKR,Utilities,Sui Southern Gas,True,True
+1188,2023-04-23,Dinner with friends (daal),7530,PKR,Food,Meat One,False,True
+1189,2023-12-11,Eid clothes,8575,PKR,Shopping,Local Mall,False,False
+1190,2024-03-01,Online shopping on Daraz (store),552,PKR,Shopping,J.,False,False
+1191,2024-02-27,Hotel booking in Islamabad,25447,PKR,Travel,Booking.com,False,False
+1192,2023-03-12,Netflix monthly charge,12124,PKR,Subscriptions,Spotify,True,False
+1193,2023-04-22,Careem daily commute (bus fare),1327,PKR,Transport,InDrive,False,True
+1194,2023-07-17,Uber to saddar,11970,PKR,Transport,InDrive,False,True
+1195,2023-01-08,Online shopping on Daraz,12940,PKR,Shopping,J.,False,False
+1196,2023-10-03,Winter jacket,11735,PKR,Shopping,Outfitters,False,False
+1197,2024-03-07,New shoes,12246,PKR,Shopping,J.,False,False
+1198,2023-07-25,New shoes,5878,PKR,Shopping,Local Mall,False,False
+1199,2023-02-06,Random expense,1267,PKR,Other,Edhi Foundation,False,False
+1200,2023-12-09,Uber to saddar,4210,PKR,Transport,InDrive,False,True
+1201,2023-02-23,Chicken and veggies,47.63,USD,Food,Chase Up,False,True
+1202,2023-04-03,Medicines from pharmacy (clinic),11716,PKR,Healthcare,Shaukat Khanum,False,False
+1203,2023-03-12,Lunch delivery via Foodpanda,11409,PKR,Food,Imtiaz Super Market,False,True
+1204,2024-03-14,Careem daily commute (rickshaw),11013,PKR,Transport,Bykea,False,True
+1205,2023-09-01,Weekend grocery,8285,PKR,Food,Foodpanda,False,True
+1206,2023-07-18,Water tanker,32025,PKR,Utilities,WASA,True,True
+1207,2024-03-05,Freelance project payment,297441,PKR,Salary,Upwork,True,False
+1208,2023-09-10,Netflix monthly charge,12532,PKR,Subscriptions,Amazon Prime,True,False
+1209,2023-02-11,Petrol refill (diesel),6604,PKR,Transport,Uber,False,True
+1210,2023-11-25,Dinner with friends,2665,PKR,Food,McDonalds,False,True
+1211,2023-11-30,Careem daily commute (rickshaw),4564,PKR,Transport,Uber,False,True
+1212,2023-06-12,Ride to work,12090,PKR,Transport,Uber,False,True
+1213,2024-01-26,Chicken and veggies,7622,PKR,Food,KFC,False,True
+1214,2023-12-31,Water tanker,13364,PKR,Utilities,StormFiber,True,True
+1215,2023-05-17,Water tanker (lpg),21931,PKR,Utilities,PTCL,True,True
+1216,2023-06-06,Weekend grocery,44.34,USD,Food,Meat One,False,True
+1217,2023-12-11,Medicines from pharmacy,5885,PKR,Healthcare,Chughtai Lab,False,False
+1218,2023-08-25,Dinner with friends (atta),14867,PKR,Food,Local Sabzi Wala,False,True
+1219,2023-11-17,Winter jacket (store),4942,PKR,Shopping,J.,False,False
+1220,2023-05-06,Charity donation,9081,PKR,Other,Miscellaneous,False,False
+1221,2023-11-10,Petrol refill,2246,PKR,Transport,Bykea,False,True
+1222,2024-02-26,Freelance project payment,62836,PKR,Salary,Upwork,True,False
+1223,2023-04-27,Blood test lab (clinic),1091,PKR,Healthcare,Sehat Kahani,False,False
+1224,2023-06-11,Semester fee,40185,PKR,Education,LUMS,True,False
+1225,2023-01-08,Chicken and veggies,14526,PKR,Food,McDonalds,False,True
+1226,2023-07-24,Dinner with friends (atta),11586,PKR,Food,Local Sabzi Wala,False,True
+1227,2023-12-01,Random expense,12424,PKR,Other,Miscellaneous,False,False
+1228,2023-11-11,Chicken and veggies,13520,PKR,Food,Chase Up,False,True
+1229,2023-12-13,Uber to saddar,9127,PKR,Transport,PSO,False,True
+1230,2023-08-22,Eid clothes,5431,PKR,Shopping,Alkaram Studio,False,False
+1231,2023-02-23,Monthly salary deposit,119458,PKR,Salary,Upwork,True,False
+1232,2023-03-09,Careem daily commute (bus fare),4236,PKR,Transport,InDrive,False,True
+1233,2023-01-01,Petrol refill (rickshaw),6891,PKR,Transport,Uber,False,True
+1234,2023-04-22,Monthly salary deposit,240306,PKR,Salary,Upwork,True,False
+1235,2023-01-10,Petrol refill,12219,PKR,Transport,Shell,False,True
+1236,2024-02-07,Lunch delivery via Foodpanda,10067,PKR,Food,McDonalds,False,True
+1237,2023-08-19,Lunch delivery via Foodpanda,5849,PKR,Food,McDonalds,False,True
+1238,2023-01-03,Petrol refill,546,PKR,Transport,InDrive,False,True
+1239,2023-03-25,Textbooks purchase,12881,PKR,Education,NUST,True,False
+1240,2023-01-06,Dinner with friends,14645,PKR,Food,Meat One,False,True
+1241,2023-11-23,New shoes,8620,PKR,Shopping,Local Mall,False,False
+1242,2023-10-10,Monthly electricity bill,7716,PKR,Utilities,Sui Southern Gas,True,True
+1243,2023-03-10,Dinner with friends (daal),4911,PKR,Food,Chase Up,False,True
+1244,2024-01-18,Blood test lab (clinic),7391,PKR,Healthcare,Aga Khan Hospital,False,False
+1245,2023-11-11,Weekend grocery,13029,PKR,Food,Meat One,False,True
+1246,2023-10-24,Netflix monthly charge,5940,PKR,Subscriptions,Netflix,True,False
+1247,2023-02-16,Careem daily commute,14793,PKR,Transport,PSO,False,True
+1248,2023-07-20,Lunch delivery via Foodpanda,13321,PKR,Food,Meat One,False,True
+1249,2024-01-21,Ride to work (bus fare),13822,PKR,Transport,Uber,False,True
+1250,2023-06-01,Lunch delivery via Foodpanda,3169,PKR,Food,Meat One,False,True
+1251,2023-10-12,Water tanker,31412,PKR,Utilities,PTCL,True,True
+1252,2023-11-05,Ride to work,9836,PKR,Transport,Shell,False,True
+1253,2024-01-13,New shoes,1484,PKR,Shopping,Khaadi,False,False
+1254,2024-01-06,Careem daily commute,10811,PKR,Transport,InDrive,False,True
+1255,2023-04-08,Uber to saddar (diesel),788,PKR,Transport,Shell,False,True
+1256,2023-11-09,Charity donation,6.25,USD,Other,Edhi Foundation,False,False
+1257,2023-07-10,Eid clothes,13293,PKR,Shopping,Khaadi,False,False
+1258,2023-07-04,Winter jacket,14768,PKR,Shopping,Local Mall,False,False
+1259,2023-06-19,Online shopping on Daraz (store),7667,PKR,Shopping,Daraz,False,False
+1260,2023-03-18,Lunch delivery via Foodpanda (qeema),1283,PKR,Food,Imtiaz Super Market,False,True
+1261,2023-05-27,Chicken and veggies,6610,PKR,Food,Meat One,False,True
+1262,2024-01-02,Petrol refill,11289,PKR,Transport,Total Parco,False,True
+1263,2023-12-21,Freelance project payment,134433,PKR,Salary,Fiverr,True,False
+1264,2023-02-21,Careem daily commute (bus fare),13507,PKR,Transport,PSO,False,True
+1265,2023-12-25,Uber to saddar (rickshaw),619,PKR,Transport,Careem,False,True
+1266,2023-12-14,Spotify premium,3952,PKR,Subscriptions,Spotify,True,False
+1267,2024-01-08,Dinner with friends,10907,PKR,Food,McDonalds,False,True
+1268,2023-08-31,Textbooks purchase,11360,PKR,Education,NUST,True,False
+1269,2023-06-06,Weekend grocery (daal),10525,PKR,Food,Imtiaz Super Market,False,True
+1270,2023-04-06,Water tanker,26637,PKR,Utilities,PTCL,True,True
+1271,2024-03-19,Internet renewal,11952,PKR,Utilities,PTCL,True,True
+1272,2024-01-08,Lunch delivery via Foodpanda,13662,PKR,Food,KFC,False,True
+1273,2023-09-18,Lunch delivery via Foodpanda,2771,PKR,Food,Chase Up,False,True
+1274,2023-01-29,Eid clothes,13474,PKR,Shopping,Outfitters,False,False
+1275,2023-11-18,New shoes (store),6513,PKR,Shopping,Daraz,False,False
+1276,2023-02-19,Dinner with friends (atta),3753,PKR,Food,Chase Up,False,True
+1277,2023-02-17,Monthly salary deposit,177902,PKR,Salary,Fiverr,True,False
+1278,2023-08-14,Gym membership fee,13711,PKR,Subscriptions,Spotify,True,False
+1279,2023-06-15,New shoes,2575,PKR,Shopping,Khaadi,False,False
+1280,2023-04-11,Gym membership fee,11540,PKR,Subscriptions,Spotify,True,False
+1281,2023-03-07,Random expense,14293,PKR,Other,Miscellaneous,False,False
+1282,2023-10-13,Online shopping on Daraz,15.56,USD,Shopping,J.,False,False
+1283,2023-02-26,Semester fee,41921,PKR,Education,School Fee,True,False
+1284,2023-05-16,Medicines from pharmacy,12461,PKR,Healthcare,Local Pharmacy,False,False
+1285,2023-11-30,Uber to saddar,8490,PKR,Transport,Uber,False,True
+1286,2024-01-20,Dinner with friends,12602,PKR,Food,Imtiaz Super Market,False,True
+1287,2023-04-06,Semester fee,30808,PKR,Education,School Fee,True,False
+1288,2024-01-15,Eid clothes (store),2996,PKR,Shopping,Daraz,False,False
+1289,2023-10-02,Medicines from pharmacy (clinic),10653,PKR,Healthcare,Aga Khan Hospital,False,False
+1290,2023-09-20,Chicken and veggies (atta),10956,PKR,Food,Local Sabzi Wala,False,True
+1291,2024-02-24,Gym membership fee,6677,PKR,Subscriptions,Gym,True,False
+1292,2023-09-28,Netflix monthly charge,8788,PKR,Subscriptions,LinkedIn Premium,True,False
+1293,2023-08-13,Chicken and veggies,11819,PKR,Food,Local Sabzi Wala,False,True
+1294,2023-05-13,Eid clothes (store),509,PKR,Shopping,Daraz,False,False
+1295,2023-09-21,Lunch delivery via Foodpanda,4934,PKR,Food,Chase Up,False,True
+1296,2023-05-21,Internet renewal,24257,PKR,Utilities,StormFiber,True,True
+1297,2023-11-11,Online shopping on Daraz,11161,PKR,Shopping,Alkaram Studio,False,False
+1298,2024-01-24,Chicken and veggies,13574,PKR,Food,Imtiaz Super Market,False,True
+1299,2023-04-20,Eid clothes,14006,PKR,Shopping,Outfitters,False,False
+1300,2023-03-04,Ride to work,14781,PKR,Transport,InDrive,False,True
+1301,2024-02-18,Chicken and veggies (atta),3384,PKR,Food,KFC,False,True
+1302,2024-02-08,Chicken and veggies,14838,PKR,Food,Foodpanda,False,True
+1303,2023-04-15,Online shopping on Daraz,3609,PKR,Shopping,J.,False,False
+1304,2023-09-13,New shoes,12762,PKR,Shopping,Khaadi,False,False
+1305,2023-11-15,Winter jacket (store),1441,PKR,Shopping,Local Mall,False,False
+1306,2024-02-29,Weekend grocery,4968,PKR,Food,Foodpanda,False,True
+1307,2023-09-18,Blood test lab,8868,PKR,Healthcare,Sehat Kahani,False,False
+1308,2023-01-11,Online shopping on Daraz,10075,PKR,Shopping,Alkaram Studio,False,False
+1309,2023-10-06,Vacation trip airfare,14618,PKR,Travel,Pearl Continental,False,False
+1310,2023-06-03,Weekend grocery,2769,PKR,Food,Local Sabzi Wala,False,True
+1311,2023-05-17,Petrol refill,11347,PKR,Transport,InDrive,False,True
+1312,2023-02-17,Chicken and veggies,7220,PKR,Food,Chase Up,False,True
+1313,2023-09-30,Chicken and veggies,1186,PKR,Food,Local Sabzi Wala,False,True
+1314,2023-06-12,Eid clothes,7132,PKR,Shopping,Local Mall,False,False
+1315,2023-08-28,Weekend grocery (atta),3423,PKR,Food,Imtiaz Super Market,False,True
+1316,2023-12-01,Uber to saddar,6756,PKR,Transport,InDrive,False,True
+1317,2024-03-11,Chicken and veggies (daal),10667,PKR,Food,KFC,False,True
+1318,2023-10-15,Weekend grocery,11878,PKR,Food,Chase Up,False,True
+1319,2023-03-08,Textbooks purchase,24867,PKR,Education,FAST NUCES,True,False
+1320,2024-01-11,Gas bill for Feb,12386,PKR,Utilities,PTCL,True,True
+1321,2023-11-24,Doctor consultation,10.47,USD,Healthcare,Chughtai Lab,False,False
+1322,2023-03-02,Monthly electricity bill (lpg),93.62,USD,Utilities,Sui Southern Gas,True,True
+1323,2023-12-31,Lunch delivery via Foodpanda,12492,PKR,Food,McDonalds,False,True
+1324,2023-11-06,Winter jacket,6966,PKR,Shopping,Local Mall,False,False
+1325,2023-03-13,Water tanker,6079,PKR,Utilities,PTCL,True,True
+1326,2023-02-08,Water tanker,10553,PKR,Utilities,PTCL,True,True
+1327,2023-08-16,Internet renewal,15521,PKR,Utilities,PTCL,True,True
+1328,2023-06-11,Careem daily commute (bus fare),7504,PKR,Transport,Total Parco,False,True
+1329,2023-07-04,Ride to work,14841,PKR,Transport,Uber,False,True
+1330,2023-08-28,Chicken and veggies (qeema),6183,PKR,Food,McDonalds,False,True
+1331,2023-02-14,Dinner with friends,2212,PKR,Food,McDonalds,False,True
+1332,2023-02-16,Semester fee,18531,PKR,Education,NUST,True,False
+1333,2023-03-13,Eid clothes (store),6886,PKR,Shopping,J.,False,False
+1334,2023-01-07,Dinner with friends,8950,PKR,Food,McDonalds,False,True
+1335,2023-05-26,Careem daily commute (bus fare),9856,PKR,Transport,Shell,False,True
+1336,2024-03-22,Dinner with friends (atta),3975,PKR,Food,Imtiaz Super Market,False,True
+1337,2023-02-23,Textbooks purchase,48014,PKR,Education,School Fee,True,False
+1338,2023-12-07,Gas bill for Mar (lpg),38841,PKR,Utilities,PTCL,True,True
+1339,2023-05-24,Gas bill for Mar (wifi),40588,PKR,Utilities,StormFiber,True,True
+1340,2023-05-17,Careem daily commute (bus fare),11843,PKR,Transport,InDrive,False,True
+1341,2023-05-31,Petrol refill,53.05,USD,Transport,Bykea,False,True
+1342,2023-09-25,Eid clothes,1415,PKR,Shopping,Alkaram Studio,False,False
+1343,2023-09-08,Monthly salary deposit,175360,PKR,Salary,Freelance Client XYZ,True,False
+1344,2023-12-25,Winter jacket,12422,PKR,Shopping,Daraz,False,False
+1345,2023-04-08,Dinner with friends (atta),6538,PKR,Food,McDonalds,False,True
+1346,2023-01-29,Charity donation,31.94,USD,Other,Donation,False,False
+1347,2023-01-11,Upwork withdrawal,246887,PKR,Salary,Freelance Client XYZ,True,False
+1348,2023-05-06,Blood test lab (dawa),1567,PKR,Healthcare,Aga Khan Hospital,False,False
+1349,2023-04-19,Chicken and veggies,12045,PKR,Food,McDonalds,False,True
+1350,2023-05-02,Upwork withdrawal,158250,PKR,Salary,Upwork,True,False
+1351,2023-02-04,Monthly salary deposit,237271,PKR,Salary,Upwork,True,False
+1352,2024-02-26,Course registration,17054,PKR,Education,IBA,True,False
+1353,2024-03-09,Course registration,12810,PKR,Education,FAST NUCES,True,False
+1354,2023-05-11,Water tanker,24666,PKR,Utilities,StormFiber,True,True
+1355,2023-12-07,Online shopping on Daraz,3259,PKR,Shopping,J.,False,False
+1356,2023-09-03,Monthly electricity bill,18508,PKR,Utilities,PTCL,True,True
+1357,2023-12-27,Dinner with friends,7785,PKR,Food,Meat One,False,True
+1358,2023-12-12,Gas bill for Feb,21932,PKR,Utilities,Sui Southern Gas,True,True
+1359,2024-02-22,Ride to work,3753,PKR,Transport,Uber,False,True
+1360,2024-02-14,Eid clothes,51.74,USD,Shopping,Outfitters,False,False
+1361,2023-10-14,Ride to work,14746,PKR,Transport,PSO,False,True
+1362,2023-06-15,Upwork withdrawal,114258,PKR,Salary,Freelance Client XYZ,True,False
+1363,2023-02-27,Lunch delivery via Foodpanda,9531,PKR,Food,Meat One,False,True
+1364,2023-03-11,New shoes (store),26.06,USD,Shopping,Daraz,False,False
+1365,2023-11-06,Uber to saddar,8828,PKR,Transport,Bykea,False,True
+1366,2023-09-26,Lunch delivery via Foodpanda,4931,PKR,Food,KFC,False,True
+1367,2024-02-08,Water tanker,38900,PKR,Utilities,Sui Southern Gas,True,True
+1368,2023-01-26,Dinner with friends,3555,PKR,Food,McDonalds,False,True
+1369,2023-10-14,Weekend grocery (daal),4651,PKR,Food,Meat One,False,True
+1370,2023-06-29,Weekend grocery (atta),3782,PKR,Food,McDonalds,False,True
+1371,2023-03-06,Petrol refill,8153,PKR,Transport,PSO,False,True
+1372,2024-01-17,Flight to Lahore,10952,PKR,Travel,PIA,False,False
+1373,2023-05-14,Random expense,2934,PKR,Other,Miscellaneous,False,False
+1374,2023-09-17,Blood test lab,5326,PKR,Healthcare,Chughtai Lab,False,False
+1375,2023-09-12,Chicken and veggies,590,PKR,Food,Foodpanda,False,True
+1376,2023-01-26,Weekend grocery (qeema),3352,PKR,Food,Meat One,False,True
+1377,2023-01-02,Dinner with friends (qeema),8056,PKR,Food,Imtiaz Super Market,False,True
+1378,2023-07-02,Weekend grocery,3516,PKR,Food,Chase Up,False,True
+1379,2023-12-23,Blood test lab,5712,PKR,Healthcare,Chughtai Lab,False,False
+1380,2023-05-11,Internet renewal (sui gas),22184,PKR,Utilities,K-Electric,True,True
+1381,2023-06-12,Gas bill for Feb (wifi),43241,PKR,Utilities,WASA,True,True
+1382,2023-05-11,Upwork withdrawal,81729,PKR,Salary,Fiverr,True,False
+1383,2023-04-05,Freelance project payment,272477,PKR,Salary,Fiverr,True,False
+1384,2023-06-29,Chicken and veggies,7088,PKR,Food,Imtiaz Super Market,False,True
+1385,2023-04-16,New shoes (store),11878,PKR,Shopping,J.,False,False
+1386,2023-07-03,Spotify premium,6230,PKR,Subscriptions,Spotify,True,False
+1387,2024-01-10,Hotel booking in Islamabad,18968,PKR,Travel,Serene Air,False,False
+1388,2023-07-07,Internet renewal (sui gas),27631,PKR,Utilities,K-Electric,True,True
+1389,2023-03-20,Course registration,68.63,USD,Education,LUMS,True,False
+1390,2023-06-30,Eid clothes,6362,PKR,Shopping,Local Mall,False,False
+1391,2024-03-03,Semester fee,24865,PKR,Education,School Fee,True,False
+1392,2024-02-01,Monthly salary deposit,223643,PKR,Salary,Upwork,True,False
+1393,2023-09-20,Chicken and veggies (qeema),4819,PKR,Food,Imtiaz Super Market,False,True
+1394,2023-05-09,Lunch delivery via Foodpanda,7544,PKR,Food,Foodpanda,False,True
+1395,2023-11-10,Lunch delivery via Foodpanda (qeema),8445,PKR,Food,Meat One,False,True
+1396,2023-11-25,Medicines from pharmacy,4881,PKR,Healthcare,Chughtai Lab,False,False
+1397,2023-02-07,Dinner with friends (qeema),4323,PKR,Food,Imtiaz Super Market,False,True
+1398,2023-08-04,Gas bill for Jan,46952,PKR,Utilities,K-Electric,True,True
+1399,2024-01-02,Online shopping on Daraz,585,PKR,Shopping,Daraz,False,False
+1400,2023-10-25,Petrol refill,13069,PKR,Transport,Shell,False,True
+1401,2024-03-06,Doctor consultation,4805,PKR,Healthcare,Chughtai Lab,False,False
+1402,2023-12-06,Weekend grocery (daal),10099,PKR,Food,Local Sabzi Wala,False,True
+1403,2023-01-19,Monthly salary deposit,201320,PKR,Salary,Freelance Client XYZ,True,False
+1404,2024-02-03,Ride to work,4831,PKR,Transport,Bykea,False,True
+1405,2023-08-12,Dinner with friends,12174,PKR,Food,Foodpanda,False,True
+1406,2023-07-02,Blood test lab,48.01,USD,Healthcare,Aga Khan Hospital,False,False
+1407,2023-02-18,Eid clothes (store),2813,PKR,Shopping,Outfitters,False,False
+1408,2023-10-13,Freelance project payment,71942,PKR,Salary,Upwork,True,False
+1409,2023-05-22,Monthly salary deposit,212496,PKR,Salary,Upwork,True,False
+1410,2023-10-16,Lunch delivery via Foodpanda,12877,PKR,Food,Meat One,False,True
+1411,2023-09-20,Netflix monthly charge,11698,PKR,Subscriptions,Amazon Prime,True,False
+1412,2023-04-18,Upwork withdrawal,185678,PKR,Salary,Fiverr,True,False
+1413,2023-04-26,Netflix monthly charge,8175,PKR,Subscriptions,Gym,True,False
+1414,2023-12-03,Gas bill for Mar,65.46,USD,Utilities,K-Electric,True,True
+1415,2023-03-20,Winter jacket,2069,PKR,Shopping,J.,False,False
+1416,2023-05-23,Course registration,10431,PKR,Education,School Fee,True,False
+1417,2023-01-30,Ride to work (bus fare),8016,PKR,Transport,Total Parco,False,True
+1418,2023-03-12,Lunch delivery via Foodpanda,1320,PKR,Food,Chase Up,False,True
+1419,2023-04-06,Weekend grocery,7851,PKR,Food,Chase Up,False,True
+1420,2023-10-18,Internet renewal,49701,PKR,Utilities,StormFiber,True,True
+1421,2023-01-10,Uber to saddar (bus fare),9493,PKR,Transport,InDrive,False,True
+1422,2023-11-14,Ride to work (bus fare),3845,PKR,Transport,Bykea,False,True
+1423,2023-10-31,Online shopping on Daraz,1588,PKR,Shopping,Local Mall,False,False
+1424,2023-07-24,Gym membership fee,9026,PKR,Subscriptions,Amazon Prime,True,False
+1425,2023-08-19,Online shopping on Daraz (store),4390,PKR,Shopping,Local Mall,False,False
+1426,2024-01-01,Freelance project payment,241926,PKR,Salary,Freelance Client XYZ,True,False
+1427,2024-01-29,Vacation trip airfare,30486,PKR,Travel,Emirates,False,False
+1428,2023-03-17,Hotel booking in Islamabad,45919,PKR,Travel,Emirates,False,False
+1429,2024-03-22,Freelance project payment,181848,PKR,Salary,Upwork,True,False
+1430,2023-10-11,Dinner with friends,4363,PKR,Food,Local Sabzi Wala,False,True
+1431,2023-09-28,Chicken and veggies,9270,PKR,Food,Meat One,False,True
+1432,2023-12-30,Lunch delivery via Foodpanda (qeema),9728,PKR,Food,Local Sabzi Wala,False,True
+1433,2023-01-27,Random expense,11655,PKR,Other,Gift,False,False
+1434,2023-04-29,Dinner with friends,1710,PKR,Food,McDonalds,False,True
+1435,2023-11-17,Uber to saddar (diesel),2919,PKR,Transport,InDrive,False,True
+1436,2023-04-12,New shoes,8438,PKR,Shopping,Local Mall,False,False
+1437,2023-12-02,Water tanker,39323,PKR,Utilities,PTCL,True,True
+1438,2023-11-25,Petrol refill (diesel),12049,PKR,Transport,Total Parco,False,True
+1439,2023-10-02,Upwork withdrawal,77975,PKR,Salary,Freelance Client XYZ,True,False
+1440,2024-01-09,Charity donation,2659,PKR,Other,Gift,False,False
+1441,2023-08-14,Petrol refill,7573,PKR,Transport,Shell,False,True
+1442,2023-04-26,Spotify premium,1038,PKR,Subscriptions,Netflix,True,False
+1443,2024-01-07,Chicken and veggies,8681,PKR,Food,Local Sabzi Wala,False,True
+1444,2023-10-09,Gas bill for Apr (lpg),48463,PKR,Utilities,Sui Southern Gas,True,True
+1445,2024-02-13,Winter jacket,10800,PKR,Shopping,Local Mall,False,False
+1446,2024-01-12,Semester fee,34600,PKR,Education,FAST NUCES,True,False
+1447,2023-03-23,Winter jacket,2597,PKR,Shopping,Outfitters,False,False
+1448,2023-09-30,Internet renewal,31666,PKR,Utilities,PTCL,True,True
+1449,2023-12-23,Uber to saddar (rickshaw),10589,PKR,Transport,Bykea,False,True
+1450,2024-01-18,Hotel booking in Islamabad,27.68,USD,Travel,Pearl Continental,False,False
+1451,2023-05-13,Netflix monthly charge,845,PKR,Subscriptions,Amazon Prime,True,False
+1452,2023-06-19,Careem daily commute,1623,PKR,Transport,Uber,False,True
+1453,2023-06-02,Careem daily commute,2822,PKR,Transport,InDrive,False,True
+1454,2023-05-27,Weekend grocery,13937,PKR,Food,Chase Up,False,True
+1455,2023-08-25,Spotify premium,12490,PKR,Subscriptions,Netflix,True,False
+1456,2023-09-13,Monthly salary deposit,231538,PKR,Salary,Fiverr,True,False
+1457,2023-04-28,Monthly salary deposit,229.21,USD,Salary,Employer A,True,False
+1458,2023-02-01,Ride to work,48.01,USD,Transport,InDrive,False,True
+1459,2023-12-13,Dinner with friends (qeema),5113,PKR,Food,Meat One,False,True
+1460,2023-04-03,Winter jacket (store),6415,PKR,Shopping,Alkaram Studio,False,False
+1461,2023-04-20,Chicken and veggies,6247,PKR,Food,McDonalds,False,True
+1462,2023-06-23,Flight to Lahore,18327,PKR,Travel,PIA,False,False
+1463,2023-04-30,Random expense,10067,PKR,Other,Edhi Foundation,False,False
+1464,2023-06-29,Weekend grocery (atta),41.7,USD,Food,KFC,False,True
+1465,2023-01-12,Dinner with friends,13613,PKR,Food,Foodpanda,False,True
+1466,2023-10-03,Careem daily commute,7212,PKR,Transport,Shell,False,True
+1467,2024-01-28,Flight to Lahore,30778,PKR,Travel,Airbnb,False,False
+1468,2023-01-04,Chicken and veggies (daal),6282,PKR,Food,KFC,False,True
+1469,2023-04-03,Uber to saddar,916,PKR,Transport,Shell,False,True
+1470,2023-04-15,Chicken and veggies (atta),8028,PKR,Food,Chase Up,False,True
+1471,2023-05-11,Upwork withdrawal,219934,PKR,Salary,Employer A,True,False
+1472,2023-11-15,Careem daily commute,2949,PKR,Transport,Uber,False,True
+1473,2023-06-10,Netflix monthly charge,7473,PKR,Subscriptions,Netflix,True,False
+1474,2023-01-07,Gas bill for Feb,37223,PKR,Utilities,PTCL,True,True
+1475,2023-05-28,Spotify premium,6154,PKR,Subscriptions,LinkedIn Premium,True,False
+1476,2023-11-18,Careem daily commute (diesel),5938,PKR,Transport,Shell,False,True
+1477,2023-11-06,Vacation trip airfare,35701,PKR,Travel,Booking.com,False,False
+1478,2023-11-19,Lunch delivery via Foodpanda,8961,PKR,Food,KFC,False,True
+1479,2023-06-03,Doctor consultation (clinic),14915,PKR,Healthcare,Aga Khan Hospital,False,False
+1480,2023-09-01,Charity donation,7875,PKR,Other,Donation,False,False
+1481,2023-09-10,Chicken and veggies,14792,PKR,Food,Foodpanda,False,True
+1482,2023-11-14,Charity donation,5111,PKR,Other,Gift,False,False
+1483,2023-06-16,Upwork withdrawal,266061,PKR,Salary,Employer A,True,False
+1484,2023-06-02,Weekend grocery,4401,PKR,Food,McDonalds,False,True
+1485,2023-12-29,Gas bill for Mar (wifi),34101,PKR,Utilities,PTCL,True,True
+1486,2023-09-06,Medicines from pharmacy,2949,PKR,Healthcare,Aga Khan Hospital,False,False
+1487,2023-06-02,Random expense,2846,PKR,Other,Edhi Foundation,False,False
+1488,2023-10-15,Medicines from pharmacy,11181,PKR,Healthcare,Local Pharmacy,False,False
+1489,2023-02-09,Dinner with friends,524,PKR,Food,Chase Up,False,True
+1490,2023-07-07,Chicken and veggies (daal),11270,PKR,Food,Foodpanda,False,True
+1491,2023-02-02,Internet renewal,47021,PKR,Utilities,WASA,True,True
+1492,2023-02-05,Winter jacket,14949,PKR,Shopping,J.,False,False
+1493,2023-02-19,Weekend grocery,6808,PKR,Food,Imtiaz Super Market,False,True
+1494,2023-01-22,Monthly salary deposit,130463,PKR,Salary,Employer A,True,False
+1495,2023-12-15,Lunch delivery via Foodpanda (atta),12416,PKR,Food,Meat One,False,True
+1496,2023-09-28,Monthly electricity bill,48019,PKR,Utilities,K-Electric,True,True
+1497,2023-03-04,Flight to Lahore,15927,PKR,Travel,PIA,False,False
+1498,2023-04-02,Uber to saddar (bus fare),3434,PKR,Transport,Total Parco,False,True
+1499,2024-01-26,Hotel booking in Islamabad,14514,PKR,Travel,Booking.com,False,False
+1500,2023-03-08,Gas bill for Jan,9245,PKR,Utilities,Sui Southern Gas,True,True
+1501,2023-12-30,Weekend grocery,8509,PKR,Food,Meat One,False,True
+1502,2023-01-03,Semester fee,39474,PKR,Education,FAST NUCES,True,False
+1503,2023-08-19,Careem daily commute,10133,PKR,Transport,Careem,False,True
+1504,2024-01-11,Upwork withdrawal,923.29,USD,Salary,Freelance Client XYZ,True,False
+1505,2023-12-28,Dinner with friends,4525,PKR,Food,KFC,False,True
+1506,2024-02-08,Upwork withdrawal,91401,PKR,Salary,Fiverr,True,False
+1507,2024-03-09,Chicken and veggies (qeema),3634,PKR,Food,Foodpanda,False,True
+1508,2023-08-25,New shoes,1972,PKR,Shopping,J.,False,False
+1509,2024-02-07,Water tanker,46914,PKR,Utilities,Sui Southern Gas,True,True
+1510,2023-11-24,Charity donation,4798,PKR,Other,Edhi Foundation,False,False
+1511,2024-03-18,New shoes,718,PKR,Shopping,J.,False,False
+1512,2023-01-02,Chicken and veggies,1591,PKR,Food,McDonalds,False,True
+1513,2023-01-12,Chicken and veggies,5734,PKR,Food,Imtiaz Super Market,False,True
+1514,2023-06-02,Course registration,48846,PKR,Education,School Fee,True,False
+1515,2024-02-18,Weekend grocery,14880,PKR,Food,McDonalds,False,True
+1516,2024-01-02,Blood test lab (dawa),7025,PKR,Healthcare,Chughtai Lab,False,False
+1517,2023-12-22,Chicken and veggies (daal),11419,PKR,Food,Imtiaz Super Market,False,True
+1518,2023-04-11,New shoes (store),3756,PKR,Shopping,J.,False,False
+1519,2023-05-26,Eid clothes,695,PKR,Shopping,Outfitters,False,False
+1520,2023-08-18,Weekend grocery (atta),4237,PKR,Food,KFC,False,True
+1521,2024-01-11,Chicken and veggies,4087,PKR,Food,McDonalds,False,True
+1522,2023-02-17,Lunch delivery via Foodpanda,8439,PKR,Food,Meat One,False,True
+1523,2023-03-19,Vacation trip airfare,36332,PKR,Travel,Booking.com,False,False
+1524,2023-08-03,Hotel booking in Islamabad,152.27,USD,Travel,Booking.com,False,False
+1525,2023-02-22,Weekend grocery,9180,PKR,Food,Chase Up,False,True
+1526,2023-05-03,Weekend grocery,14042,PKR,Food,Foodpanda,False,True
+1527,2024-01-31,Chicken and veggies (atta),12710,PKR,Food,Meat One,False,True
+1528,2023-01-31,Hotel booking in Islamabad,15110,PKR,Travel,PIA,False,False
+1529,2024-02-20,Petrol refill,6852,PKR,Transport,Total Parco,False,True
+1530,2023-10-06,Monthly salary deposit,283254,PKR,Salary,Upwork,True,False
+1531,2023-08-21,Flight to Lahore,46357,PKR,Travel,Emirates,False,False
+1532,2023-03-16,Medicines from pharmacy,5265,PKR,Healthcare,Sehat Kahani,False,False
+1533,2023-04-21,Random expense,1376,PKR,Other,Edhi Foundation,False,False
+1534,2023-11-04,Dinner with friends,1952,PKR,Food,Chase Up,False,True
+1535,2023-02-19,Course registration,45594,PKR,Education,IBA,True,False
+1536,2023-02-24,Eid clothes (store),13886,PKR,Shopping,Alkaram Studio,False,False
+1537,2023-11-15,Weekend grocery (daal),7444,PKR,Food,KFC,False,True
+1538,2023-04-06,Chicken and veggies,13375,PKR,Food,Imtiaz Super Market,False,True
+1539,2023-03-18,Online shopping on Daraz,9621,PKR,Shopping,Daraz,False,False
+1540,2023-08-12,Weekend grocery,14224,PKR,Food,Chase Up,False,True
+1541,2023-09-19,Internet renewal,44509,PKR,Utilities,Sui Southern Gas,True,True
+1542,2024-01-13,Water tanker,10375,PKR,Utilities,K-Electric,True,True
+1543,2023-05-18,Petrol refill (rickshaw),2362,PKR,Transport,InDrive,False,True
+1544,2023-10-10,Petrol refill (diesel),12508,PKR,Transport,InDrive,False,True
+1545,2024-01-18,Weekend grocery,1232,PKR,Food,Imtiaz Super Market,False,True
+1546,2023-09-16,Gas bill for Jan (wifi),29455,PKR,Utilities,Sui Southern Gas,True,True
+1547,2023-07-10,Chicken and veggies,10339,PKR,Food,Local Sabzi Wala,False,True
+1548,2023-06-17,Spotify premium,6633,PKR,Subscriptions,Spotify,True,False
+1549,2023-12-03,Netflix monthly charge,13121,PKR,Subscriptions,Netflix,True,False
+1550,2023-08-16,Online shopping on Daraz (store),9704,PKR,Shopping,J.,False,False
+1551,2023-08-17,Careem daily commute,6788,PKR,Transport,Total Parco,False,True
+1552,2023-08-16,Freelance project payment,268788,PKR,Salary,Fiverr,True,False
+1553,2023-08-04,Flight to Lahore,43819,PKR,Travel,Airbnb,False,False
+1554,2023-04-30,Dinner with friends (atta),7099,PKR,Food,Local Sabzi Wala,False,True
+1555,2023-06-20,Dinner with friends,1668,PKR,Food,Local Sabzi Wala,False,True
+1556,2023-08-18,Internet renewal (lpg),11665,PKR,Utilities,K-Electric,True,True
+1557,2023-03-11,Chicken and veggies (qeema),14469,PKR,Food,Local Sabzi Wala,False,True
+1558,2023-01-11,Water tanker,76.03,USD,Utilities,Sui Southern Gas,True,True
+1559,2023-05-18,Chicken and veggies (daal),10215,PKR,Food,McDonalds,False,True
+1560,2024-01-15,Careem daily commute,10.19,USD,Transport,InDrive,False,True
+1561,2023-09-15,Careem daily commute (bus fare),24.47,USD,Transport,Shell,False,True
+1562,2023-10-19,Gas bill for Feb (sui gas),20613,PKR,Utilities,Sui Southern Gas,True,True
+1563,2023-04-19,Dinner with friends (daal),9761,PKR,Food,Meat One,False,True
+1564,2023-08-11,Online shopping on Daraz,13080,PKR,Shopping,J.,False,False
+1565,2024-02-13,Flight to Lahore,17566,PKR,Travel,Serene Air,False,False
+1566,2023-03-17,Semester fee,41351,PKR,Education,FAST NUCES,True,False
+1567,2023-09-21,Petrol refill,14576,PKR,Transport,Shell,False,True
+1568,2023-04-08,Online shopping on Daraz,3878,PKR,Shopping,J.,False,False
+1569,2024-02-10,New shoes,9447,PKR,Shopping,Alkaram Studio,False,False
+1570,2023-07-30,Water tanker,34525,PKR,Utilities,WASA,True,True
+1571,2023-12-09,Internet renewal (wifi),19793,PKR,Utilities,StormFiber,True,True
+1572,2023-11-05,Monthly electricity bill (wifi),33517,PKR,Utilities,Sui Southern Gas,True,True
+1573,2023-01-19,Uber to saddar,46.9,USD,Transport,Careem,False,True
+1574,2023-08-15,Water tanker (sui gas),16079,PKR,Utilities,WASA,True,True
+1575,2023-06-02,Petrol refill (rickshaw),9616,PKR,Transport,Bykea,False,True
+1576,2023-08-28,Doctor consultation,9604,PKR,Healthcare,Shaukat Khanum,False,False
+1577,2024-01-25,Charity donation,7782,PKR,Other,Donation,False,False
+1578,2023-06-17,Careem daily commute,3100,PKR,Transport,InDrive,False,True
+1579,2023-03-28,Chicken and veggies (atta),1496,PKR,Food,Local Sabzi Wala,False,True
+1580,2023-02-24,Eid clothes,14046,PKR,Shopping,Alkaram Studio,False,False
+1581,2024-01-11,Eid clothes,12418,PKR,Shopping,Outfitters,False,False
+1582,2023-08-13,Upwork withdrawal,186504,PKR,Salary,Employer A,True,False
+1583,2024-01-29,Lunch delivery via Foodpanda,8227,PKR,Food,Meat One,False,True
+1584,2023-11-26,New shoes,12016,PKR,Shopping,Alkaram Studio,False,False
+1585,2023-01-09,Vacation trip airfare,18580,PKR,Travel,PIA,False,False
+1586,2024-01-16,Gas bill for Apr (sui gas),35758,PKR,Utilities,PTCL,True,True
+1587,2023-09-30,Charity donation,11259,PKR,Other,Miscellaneous,False,False
+1588,2023-03-09,Ride to work,5719,PKR,Transport,InDrive,False,True
+1589,2023-01-16,Textbooks purchase,159.01,USD,Education,FAST NUCES,True,False
+1590,2023-08-09,Blood test lab,10537,PKR,Healthcare,Aga Khan Hospital,False,False
+1591,2023-01-04,Lunch delivery via Foodpanda,8294,PKR,Food,Imtiaz Super Market,False,True
+1592,2023-09-06,Dinner with friends,2931,PKR,Food,Imtiaz Super Market,False,True
+1593,2023-10-05,Lunch delivery via Foodpanda,5100,PKR,Food,Meat One,False,True
+1594,2023-01-12,Uber to saddar (rickshaw),4651,PKR,Transport,Careem,False,True
+1595,2024-01-09,Winter jacket,4546,PKR,Shopping,J.,False,False
+1596,2023-10-27,Netflix monthly charge,1799,PKR,Subscriptions,Gym,True,False
+1597,2023-05-01,Chicken and veggies,2393,PKR,Food,Local Sabzi Wala,False,True
+1598,2023-08-19,Uber to saddar,3206,PKR,Transport,Bykea,False,True
+1599,2023-10-19,New shoes,14838,PKR,Shopping,Outfitters,False,False
+1600,2023-06-29,Water tanker (sui gas),23473,PKR,Utilities,K-Electric,True,True
+1601,2023-08-01,Upwork withdrawal,274431,PKR,Salary,Upwork,True,False
+1602,2024-02-18,Ride to work,2.79,USD,Transport,Total Parco,False,True
+1603,2023-08-26,Weekend grocery,5739,PKR,Food,KFC,False,True
+1604,2023-07-16,Ride to work,7139,PKR,Transport,InDrive,False,True
+1605,2023-10-08,Dinner with friends,1612,PKR,Food,McDonalds,False,True
+1606,2023-11-13,Uber to saddar,6505,PKR,Transport,InDrive,False,True
+1607,2023-07-05,Chicken and veggies,7795,PKR,Food,KFC,False,True
+1608,2023-07-31,Spotify premium,2495,PKR,Subscriptions,Netflix,True,False
+1609,2023-02-21,Flight to Lahore,9078,PKR,Travel,Pearl Continental,False,False
+1610,2023-07-17,Eid clothes (store),10744,PKR,Shopping,Khaadi,False,False
+1611,2023-11-08,Eid clothes (store),1313,PKR,Shopping,Alkaram Studio,False,False
+1612,2023-10-02,Charity donation,7673,PKR,Other,Donation,False,False
+1613,2024-02-23,Lunch delivery via Foodpanda,9842,PKR,Food,Chase Up,False,True
+1614,2023-08-01,Monthly electricity bill (lpg),36470,PKR,Utilities,WASA,True,True
+1615,2024-02-14,Hotel booking in Islamabad,19245,PKR,Travel,Serene Air,False,False
+1616,2023-04-10,Monthly electricity bill,42936,PKR,Utilities,StormFiber,True,True
+1617,2024-02-28,Ride to work,7647,PKR,Transport,Careem,False,True
+1618,2023-04-15,Weekend grocery,5542,PKR,Food,KFC,False,True
+1619,2023-12-23,Lunch delivery via Foodpanda,4192,PKR,Food,Meat One,False,True
+1620,2023-04-21,Monthly electricity bill,16328,PKR,Utilities,StormFiber,True,True
+1621,2024-02-11,Semester fee,10748,PKR,Education,NUST,True,False
+1622,2023-03-29,Medicines from pharmacy,5560,PKR,Healthcare,Local Pharmacy,False,False
+1623,2023-05-01,Winter jacket,13549,PKR,Shopping,Outfitters,False,False
+1624,2023-11-27,Textbooks purchase,19163,PKR,Education,School Fee,True,False
+1625,2023-12-08,Weekend grocery,12605,PKR,Food,Foodpanda,False,True
+1626,2023-04-16,Eid clothes,5621,PKR,Shopping,Daraz,False,False
+1627,2024-01-02,Winter jacket,12689,PKR,Shopping,J.,False,False
+1628,2023-07-17,Winter jacket,3340,PKR,Shopping,J.,False,False
+1629,2023-09-16,Textbooks purchase,27349,PKR,Education,IBA,True,False
+1630,2024-02-19,Petrol refill,13550,PKR,Transport,Shell,False,True
+1631,2023-05-10,New shoes,7823,PKR,Shopping,J.,False,False
+1632,2023-09-19,Netflix monthly charge,3034,PKR,Subscriptions,Netflix,True,False
+1633,2024-03-23,Course registration,29089,PKR,Education,FAST NUCES,True,False
+1634,2023-11-23,Weekend grocery,5120,PKR,Food,Imtiaz Super Market,False,True
+1635,2023-10-01,Flight to Lahore,43279,PKR,Travel,Pearl Continental,False,False
+1636,2023-10-06,Upwork withdrawal,180572,PKR,Salary,Employer A,True,False
+1637,2023-04-25,Lunch delivery via Foodpanda,14513,PKR,Food,McDonalds,False,True
+1638,2023-04-12,Freelance project payment,70313,PKR,Salary,Fiverr,True,False
+1639,2023-09-11,Careem daily commute,11205,PKR,Transport,Total Parco,False,True
+1640,2023-10-21,Medicines from pharmacy,7124,PKR,Healthcare,Chughtai Lab,False,False
+1641,2023-06-22,Vacation trip airfare,30458,PKR,Travel,Pearl Continental,False,False
+1642,2023-08-08,Winter jacket,17.34,USD,Shopping,Alkaram Studio,False,False
+1643,2024-02-02,Chicken and veggies (daal),11055,PKR,Food,KFC,False,True
+1644,2023-02-08,Lunch delivery via Foodpanda (atta),12644,PKR,Food,Foodpanda,False,True
+1645,2023-04-10,Monthly electricity bill (sui gas),15558,PKR,Utilities,PTCL,True,True
+1646,2023-10-22,Eid clothes,6887,PKR,Shopping,Alkaram Studio,False,False
+1647,2023-04-10,Internet renewal (sui gas),18162,PKR,Utilities,PTCL,True,True
+1648,2023-05-19,Lunch delivery via Foodpanda (qeema),8240,PKR,Food,Local Sabzi Wala,False,True
+1649,2023-02-12,Flight to Lahore,28650,PKR,Travel,Booking.com,False,False
+1650,2024-02-09,Blood test lab (clinic),1580,PKR,Healthcare,Chughtai Lab,False,False
+1651,2023-06-15,Careem daily commute,10954,PKR,Transport,Shell,False,True
+1652,2023-08-16,Freelance project payment,238533,PKR,Salary,Freelance Client XYZ,True,False
+1653,2023-03-21,Water tanker,48431,PKR,Utilities,Sui Southern Gas,True,True
+1654,2023-03-10,Uber to saddar,11019,PKR,Transport,Careem,False,True
+1655,2023-08-11,Petrol refill,1434,PKR,Transport,Uber,False,True
+1656,2023-01-01,Winter jacket,13292,PKR,Shopping,Outfitters,False,False
+1657,2023-12-19,Dinner with friends (qeema),14417,PKR,Food,Meat One,False,True
+1658,2023-07-31,Monthly salary deposit,127381,PKR,Salary,Fiverr,True,False
+1659,2023-01-04,Monthly electricity bill (sui gas),19145,PKR,Utilities,StormFiber,True,True
+1660,2023-09-02,New shoes,1413,PKR,Shopping,J.,False,False
+1661,2023-12-22,Internet renewal (wifi),48669,PKR,Utilities,Sui Southern Gas,True,True
+1662,2024-01-25,New shoes (store),5555,PKR,Shopping,Local Mall,False,False
+1663,2023-10-03,Monthly electricity bill,15059,PKR,Utilities,Sui Southern Gas,True,True
+1664,2023-12-11,Course registration,15104,PKR,Education,Coursera,True,False
+1665,2023-08-12,Ride to work (diesel),14718,PKR,Transport,PSO,False,True
+1666,2023-10-06,Uber to saddar,6231,PKR,Transport,Uber,False,True
+1667,2024-01-18,Eid clothes (store),2.98,USD,Shopping,Khaadi,False,False
+1668,2023-04-24,Petrol refill,8512,PKR,Transport,Bykea,False,True
+1669,2023-02-10,Spotify premium,8891,PKR,Subscriptions,Spotify,True,False
+1670,2023-12-13,Petrol refill (bus fare),14267,PKR,Transport,InDrive,False,True
+1671,2024-02-22,Dinner with friends (atta),3451,PKR,Food,KFC,False,True
+1672,2024-02-25,Online shopping on Daraz (store),3950,PKR,Shopping,Daraz,False,False
+1673,2023-11-28,Dinner with friends,2838,PKR,Food,Chase Up,False,True
+1674,2023-08-17,Ride to work,3527,PKR,Transport,PSO,False,True
+1675,2023-09-18,Winter jacket,8368,PKR,Shopping,Alkaram Studio,False,False
+1676,2023-03-22,Careem daily commute,6770,PKR,Transport,Careem,False,True
+1677,2023-11-03,Chicken and veggies (daal),4982,PKR,Food,Chase Up,False,True
+1678,2024-02-26,Dinner with friends,12532,PKR,Food,McDonalds,False,True
+1679,2023-01-23,Chicken and veggies,14763,PKR,Food,McDonalds,False,True
+1680,2024-02-02,Vacation trip airfare,36084,PKR,Travel,Emirates,False,False
+1681,2023-01-12,Textbooks purchase,25146,PKR,Education,FAST NUCES,True,False
+1682,2023-11-28,Online shopping on Daraz (store),4807,PKR,Shopping,Daraz,False,False
+1683,2024-01-14,Water tanker,49047,PKR,Utilities,WASA,True,True
+1684,2023-08-26,Hotel booking in Islamabad,26650,PKR,Travel,Serene Air,False,False
+1685,2023-02-25,New shoes,9522,PKR,Shopping,Khaadi,False,False
+1686,2023-01-18,Charity donation,9387,PKR,Other,Miscellaneous,False,False
+1687,2023-06-22,Internet renewal,39142,PKR,Utilities,Sui Southern Gas,True,True
+1688,2023-06-19,Netflix monthly charge,1441,PKR,Subscriptions,LinkedIn Premium,True,False
+1689,2023-09-25,Blood test lab (dawa),1390,PKR,Healthcare,Sehat Kahani,False,False
+1690,2023-10-12,Gym membership fee,10355,PKR,Subscriptions,LinkedIn Premium,True,False
+1691,2023-09-25,Careem daily commute (diesel),6.58,USD,Transport,Uber,False,True
+1692,2023-01-31,Hotel booking in Islamabad,42259,PKR,Travel,Booking.com,False,False
+1693,2023-06-29,Freelance project payment,95081,PKR,Salary,Freelance Client XYZ,True,False
+1694,2023-11-13,Upwork withdrawal,60132,PKR,Salary,Employer A,True,False
+1695,2023-03-10,Eid clothes,7639,PKR,Shopping,Alkaram Studio,False,False
+1696,2023-04-05,Freelance project payment,257428,PKR,Salary,Upwork,True,False
+1697,2023-02-27,Gym membership fee,8882,PKR,Subscriptions,LinkedIn Premium,True,False
+1698,2023-04-11,Gym membership fee,9158,PKR,Subscriptions,Amazon Prime,True,False
+1699,2023-05-25,Gas bill for Apr,26479,PKR,Utilities,K-Electric,True,True
+1700,2023-06-28,Charity donation,8707,PKR,Other,Edhi Foundation,False,False
+1701,2023-08-22,Weekend grocery,7103,PKR,Food,Foodpanda,False,True
+1702,2023-12-23,Monthly electricity bill (sui gas),34913,PKR,Utilities,StormFiber,True,True
+1703,2024-01-19,Ride to work (bus fare),14680,PKR,Transport,Careem,False,True
+1704,2024-01-21,Netflix monthly charge,9927,PKR,Subscriptions,Netflix,True,False
+1705,2023-04-24,Blood test lab (clinic),1097,PKR,Healthcare,Shaukat Khanum,False,False
+1706,2023-02-11,Chicken and veggies,14617,PKR,Food,Local Sabzi Wala,False,True
+1707,2023-12-19,Lunch delivery via Foodpanda,5121,PKR,Food,Imtiaz Super Market,False,True
+1708,2024-03-18,Course registration,37262,PKR,Education,Coursera,True,False
+1709,2023-03-12,Upwork withdrawal,103755,PKR,Salary,Upwork,True,False
+1710,2023-07-27,New shoes,13058,PKR,Shopping,Khaadi,False,False
+1711,2023-03-20,Weekend grocery,6972,PKR,Food,Meat One,False,True
+1712,2023-12-28,Weekend grocery,699,PKR,Food,McDonalds,False,True
+1713,2023-11-07,Doctor consultation,2964,PKR,Healthcare,Sehat Kahani,False,False
+1714,2024-01-17,Upwork withdrawal,76477,PKR,Salary,Freelance Client XYZ,True,False
+1715,2023-06-18,Dinner with friends,12916,PKR,Food,Chase Up,False,True
+1716,2023-10-19,Ride to work,909,PKR,Transport,Bykea,False,True
+1717,2023-03-02,Weekend grocery,6572,PKR,Food,Meat One,False,True
+1718,2023-06-06,Flight to Lahore,48832,PKR,Travel,Booking.com,False,False
+1719,2023-02-15,Monthly salary deposit,67007,PKR,Salary,Freelance Client XYZ,True,False
+1720,2024-03-17,Semester fee,45444,PKR,Education,Coursera,True,False
+1721,2023-09-05,Textbooks purchase,44130,PKR,Education,School Fee,True,False
+1722,2023-12-25,Random expense,9678,PKR,Other,Gift,False,False
+1723,2023-11-30,Lunch delivery via Foodpanda,5437,PKR,Food,Foodpanda,False,True
+1724,2024-03-01,Lunch delivery via Foodpanda (atta),14742,PKR,Food,Foodpanda,False,True
+1725,2023-12-06,Weekend grocery,12254,PKR,Food,Foodpanda,False,True
+1726,2023-10-11,Ride to work,11358,PKR,Transport,Uber,False,True
+1727,2024-03-16,Random expense,9951,PKR,Other,Donation,False,False
+1728,2023-12-17,Weekend grocery (atta),14678,PKR,Food,McDonalds,False,True
+1729,2023-10-13,Weekend grocery,3711,PKR,Food,KFC,False,True
+1730,2023-07-23,Lunch delivery via Foodpanda,3727,PKR,Food,McDonalds,False,True
+1731,2023-03-06,Netflix monthly charge,13092,PKR,Subscriptions,Amazon Prime,True,False
+1732,2023-10-20,Medicines from pharmacy (dawa),4219,PKR,Healthcare,Chughtai Lab,False,False
+1733,2023-11-11,Gas bill for Apr (lpg),13868,PKR,Utilities,K-Electric,True,True
+1734,2023-06-13,Dinner with friends (daal),4721,PKR,Food,McDonalds,False,True
+1735,2023-05-11,Uber to saddar,8433,PKR,Transport,PSO,False,True
+1736,2023-02-21,Chicken and veggies,14779,PKR,Food,Chase Up,False,True
+1737,2023-10-17,Uber to saddar,42.69,USD,Transport,Uber,False,True
+1738,2024-01-25,Uber to saddar,4398,PKR,Transport,Shell,False,True
+1739,2024-02-03,Chicken and veggies (daal),12460,PKR,Food,Imtiaz Super Market,False,True
+1740,2023-04-26,New shoes,12941,PKR,Shopping,Alkaram Studio,False,False
+1741,2024-03-09,Lunch delivery via Foodpanda (qeema),10.44,USD,Food,Chase Up,False,True
+1742,2024-02-20,Flight to Lahore,29887,PKR,Travel,Emirates,False,False
+1743,2023-04-08,Dinner with friends,1970,PKR,Food,McDonalds,False,True
+1744,2023-07-04,Weekend grocery,14470,PKR,Food,Local Sabzi Wala,False,True
+1745,2023-08-19,Internet renewal,13691,PKR,Utilities,StormFiber,True,True
+1746,2023-05-04,Water tanker,15178,PKR,Utilities,StormFiber,True,True
+1747,2023-01-15,Winter jacket,3049,PKR,Shopping,Alkaram Studio,False,False
+1748,2023-10-06,Medicines from pharmacy (dawa),5977,PKR,Healthcare,Sehat Kahani,False,False
+1749,2023-02-13,Careem daily commute,11562,PKR,Transport,PSO,False,True
+1750,2023-10-05,Internet renewal,17861,PKR,Utilities,WASA,True,True
+1751,2023-03-23,Internet renewal,27235,PKR,Utilities,StormFiber,True,True
+1752,2024-02-04,Water tanker (sui gas),30194,PKR,Utilities,PTCL,True,True
+1753,2023-08-05,Monthly salary deposit,96873,PKR,Salary,Fiverr,True,False
+1754,2023-06-07,Freelance project payment,92736,PKR,Salary,Freelance Client XYZ,True,False
+1755,2024-01-18,Ride to work,9912,PKR,Transport,Careem,False,True
+1756,2023-02-11,Flight to Lahore,41079,PKR,Travel,Pearl Continental,False,False
+1757,2023-10-12,Eid clothes,8683,PKR,Shopping,J.,False,False
+1758,2023-12-09,Eid clothes,6124,PKR,Shopping,Local Mall,False,False
+1759,2023-05-21,Careem daily commute,13057,PKR,Transport,Shell,False,True
+1760,2023-02-21,Online shopping on Daraz,7463,PKR,Shopping,Alkaram Studio,False,False
+1761,2024-02-10,Petrol refill (bus fare),13024,PKR,Transport,Uber,False,True
+1762,2024-02-15,Uber to saddar,12979,PKR,Transport,PSO,False,True
+1763,2023-10-07,Lunch delivery via Foodpanda,6437,PKR,Food,McDonalds,False,True
+1764,2023-07-25,Chicken and veggies (qeema),6318,PKR,Food,Imtiaz Super Market,False,True
+1765,2023-05-12,Upwork withdrawal,149864,PKR,Salary,Upwork,True,False
+1766,2024-01-31,Course registration,49561,PKR,Education,NUST,True,False
+1767,2023-02-13,Monthly salary deposit,233104,PKR,Salary,Employer A,True,False
+1768,2023-02-09,Weekend grocery,9027,PKR,Food,McDonalds,False,True
+1769,2023-12-29,Chicken and veggies,9555,PKR,Food,Foodpanda,False,True
+1770,2023-05-04,Doctor consultation (clinic),3475,PKR,Healthcare,Sehat Kahani,False,False
+1771,2023-02-09,Upwork withdrawal,87954,PKR,Salary,Freelance Client XYZ,True,False
+1772,2023-09-23,New shoes (store),10824,PKR,Shopping,J.,False,False
+1773,2023-11-08,Upwork withdrawal,137456,PKR,Salary,Freelance Client XYZ,True,False
+1774,2023-05-23,Freelance project payment,158419,PKR,Salary,Employer A,True,False
+1775,2023-08-11,Freelance project payment,198519,PKR,Salary,Freelance Client XYZ,True,False
+1776,2024-01-03,Doctor consultation,11481,PKR,Healthcare,Aga Khan Hospital,False,False
+1777,2023-09-12,Gym membership fee,9992,PKR,Subscriptions,Spotify,True,False
+1778,2023-05-03,Chicken and veggies,1221,PKR,Food,Imtiaz Super Market,False,True
+1779,2024-02-25,Online shopping on Daraz,3101,PKR,Shopping,Khaadi,False,False
+1780,2023-02-28,Careem daily commute (bus fare),14931,PKR,Transport,PSO,False,True
+1781,2023-03-31,Medicines from pharmacy (clinic),2166,PKR,Healthcare,Local Pharmacy,False,False
+1782,2023-02-07,Eid clothes,8067,PKR,Shopping,Daraz,False,False
+1783,2023-05-13,Eid clothes,8532,PKR,Shopping,Alkaram Studio,False,False
+1784,2023-12-22,Weekend grocery,10888,PKR,Food,McDonalds,False,True
+1785,2023-10-06,Gas bill for Apr,11075,PKR,Utilities,K-Electric,True,True
+1786,2023-03-09,Online shopping on Daraz,826,PKR,Shopping,Alkaram Studio,False,False
+1787,2023-04-12,Water tanker (lpg),20006,PKR,Utilities,StormFiber,True,True
+1788,2023-08-03,Semester fee,11601,PKR,Education,Coursera,True,False
+1789,2023-06-09,Weekend grocery,2733,PKR,Food,KFC,False,True
+1790,2023-01-09,Uber to saddar (diesel),14514,PKR,Transport,Careem,False,True
+1791,2023-04-27,Lunch delivery via Foodpanda,10564,PKR,Food,Meat One,False,True
+1792,2023-10-29,New shoes (store),9346,PKR,Shopping,Daraz,False,False
+1793,2024-02-09,Charity donation,8916,PKR,Other,Edhi Foundation,False,False
+1794,2024-02-25,Charity donation,1078,PKR,Other,Gift,False,False
+1795,2023-11-05,Internet renewal,39241,PKR,Utilities,Sui Southern Gas,True,True
+1796,2024-02-06,Petrol refill (diesel),26.35,USD,Transport,PSO,False,True
+1797,2023-08-25,Winter jacket,4870,PKR,Shopping,Local Mall,False,False
+1798,2023-03-31,Upwork withdrawal,116876,PKR,Salary,Freelance Client XYZ,True,False
+1799,2023-05-08,Upwork withdrawal,174344,PKR,Salary,Employer A,True,False
+1800,2024-02-25,Water tanker,42392,PKR,Utilities,PTCL,True,True
+1801,2023-01-05,Chicken and veggies,2546,PKR,Food,Imtiaz Super Market,False,True
+1802,2024-03-14,Petrol refill (bus fare),3247,PKR,Transport,Uber,False,True
+1803,2023-07-03,Lunch delivery via Foodpanda (daal),3537,PKR,Food,McDonalds,False,True
+1804,2023-03-17,Chicken and veggies (daal),13093,PKR,Food,McDonalds,False,True
+1805,2023-11-23,Lunch delivery via Foodpanda,11719,PKR,Food,Foodpanda,False,True
+1806,2023-04-02,Petrol refill (bus fare),7981,PKR,Transport,Shell,False,True
+1807,2023-05-13,Winter jacket,3770,PKR,Shopping,Local Mall,False,False
+1808,2024-03-15,Weekend grocery,13032,PKR,Food,Chase Up,False,True
+1809,2023-08-04,Semester fee,43043,PKR,Education,Coursera,True,False
+1810,2023-07-26,Freelance project payment,134423,PKR,Salary,Upwork,True,False
+1811,2023-08-10,Eid clothes,8639,PKR,Shopping,Alkaram Studio,False,False
+1812,2023-11-30,Internet renewal,53.45,USD,Utilities,WASA,True,True
+1813,2023-01-02,Semester fee,46157,PKR,Education,LUMS,True,False
+1814,2023-07-15,New shoes,3805,PKR,Shopping,Khaadi,False,False
+1815,2023-06-24,Spotify premium,7692,PKR,Subscriptions,Amazon Prime,True,False
+1816,2023-07-25,Dinner with friends,13225,PKR,Food,Local Sabzi Wala,False,True
+1817,2023-11-09,Gas bill for Jan,43825,PKR,Utilities,K-Electric,True,True
+1818,2023-06-25,Weekend grocery,6354,PKR,Food,Chase Up,False,True
+1819,2023-06-27,Weekend grocery,2100,PKR,Food,Foodpanda,False,True
+1820,2024-02-11,Semester fee,22922,PKR,Education,LUMS,True,False
+1821,2023-09-19,Lunch delivery via Foodpanda,3632,PKR,Food,Local Sabzi Wala,False,True
+1822,2023-03-27,Internet renewal,170.8,USD,Utilities,StormFiber,True,True
+1823,2023-06-15,Eid clothes (store),2.94,USD,Shopping,Daraz,False,False
+1824,2023-05-19,Flight to Lahore,10772,PKR,Travel,Emirates,False,False
+1825,2023-01-18,Chicken and veggies,12026,PKR,Food,Chase Up,False,True
+1826,2023-08-25,Dinner with friends,12685,PKR,Food,Imtiaz Super Market,False,True
+1827,2023-02-21,Careem daily commute,13643,PKR,Transport,Careem,False,True
+1828,2023-02-19,Water tanker,41936,PKR,Utilities,StormFiber,True,True
+1829,2023-09-27,Eid clothes,12233,PKR,Shopping,J.,False,False
+1830,2023-04-27,Monthly salary deposit,224517,PKR,Salary,Employer A,True,False
+1831,2024-01-10,Winter jacket,578,PKR,Shopping,J.,False,False
+1832,2023-07-01,Charity donation,48.08,USD,Other,Gift,False,False
+1833,2023-07-31,Online shopping on Daraz (store),5899,PKR,Shopping,Daraz,False,False
+1834,2024-01-04,Gas bill for Feb (sui gas),21109,PKR,Utilities,Sui Southern Gas,True,True
+1835,2024-02-05,Textbooks purchase,31162,PKR,Education,FAST NUCES,True,False
+1836,2023-07-14,Doctor consultation (dawa),14449,PKR,Healthcare,Sehat Kahani,False,False
+1837,2023-11-29,Random expense,5717,PKR,Other,Donation,False,False
+1838,2023-03-19,New shoes (store),24.86,USD,Shopping,Outfitters,False,False
+1839,2023-06-24,Gas bill for Jan,32454,PKR,Utilities,WASA,True,True
+1840,2023-08-11,Chicken and veggies,1197,PKR,Food,KFC,False,True
+1841,2024-03-14,Flight to Lahore,30.34,USD,Travel,PIA,False,False
+1842,2023-08-04,Lunch delivery via Foodpanda,10782,PKR,Food,McDonalds,False,True
+1843,2023-01-15,Chicken and veggies (daal),8072,PKR,Food,Foodpanda,False,True
+1844,2023-06-02,Online shopping on Daraz (store),14035,PKR,Shopping,J.,False,False
+1845,2023-08-02,Dinner with friends,5240,PKR,Food,Imtiaz Super Market,False,True
+1846,2023-08-15,Water tanker (wifi),24624,PKR,Utilities,StormFiber,True,True
+1847,2023-01-31,Upwork withdrawal,70417,PKR,Salary,Upwork,True,False
+1848,2024-03-03,Textbooks purchase,43200,PKR,Education,School Fee,True,False
+1849,2023-12-30,New shoes,11712,PKR,Shopping,Outfitters,False,False
+1850,2023-10-09,Online shopping on Daraz,10583,PKR,Shopping,Alkaram Studio,False,False
+1851,2023-04-07,Lunch delivery via Foodpanda,5119,PKR,Food,McDonalds,False,True
+1852,2023-04-09,Weekend grocery (daal),1460,PKR,Food,KFC,False,True
+1853,2023-03-06,Textbooks purchase,31860,PKR,Education,NUST,True,False
+1854,2023-03-14,Monthly electricity bill,26.38,USD,Utilities,K-Electric,True,True
+1855,2023-02-28,Dinner with friends,1273,PKR,Food,Chase Up,False,True
+1856,2024-02-13,Course registration,15090,PKR,Education,LUMS,True,False
+1857,2023-11-22,Weekend grocery,12451,PKR,Food,Local Sabzi Wala,False,True
+1858,2023-10-10,Eid clothes,3775,PKR,Shopping,Outfitters,False,False
+1859,2023-12-27,Upwork withdrawal,94921,PKR,Salary,Fiverr,True,False
+1860,2023-04-02,Dinner with friends (daal),8751,PKR,Food,McDonalds,False,True
+1861,2023-10-23,New shoes,6450,PKR,Shopping,Khaadi,False,False
+1862,2023-07-18,Birthday gift,14332,PKR,Other,Edhi Foundation,False,False
+1863,2023-03-20,Lunch delivery via Foodpanda,8753,PKR,Food,Meat One,False,True
+1864,2023-08-25,Petrol refill,1250,PKR,Transport,Uber,False,True
+1865,2024-01-26,Birthday gift,7662,PKR,Other,Gift,False,False
+1866,2023-01-13,Uber to saddar,5464,PKR,Transport,PSO,False,True
+1867,2023-12-12,Winter jacket (store),7269,PKR,Shopping,J.,False,False
+1868,2023-08-27,Lunch delivery via Foodpanda,12411,PKR,Food,KFC,False,True
+1869,2023-07-21,Careem daily commute (rickshaw),7484,PKR,Transport,Uber,False,True
+1870,2024-01-27,Eid clothes,13697,PKR,Shopping,Local Mall,False,False
+1871,2023-09-28,Flight to Lahore,33145,PKR,Travel,Serene Air,False,False
+1872,2023-11-19,Petrol refill (rickshaw),520,PKR,Transport,PSO,False,True
+1873,2024-03-23,Flight to Lahore,20056,PKR,Travel,Pearl Continental,False,False
+1874,2023-10-10,Online shopping on Daraz,2418,PKR,Shopping,Daraz,False,False
+1875,2023-06-11,Lunch delivery via Foodpanda (qeema),3337,PKR,Food,Chase Up,False,True
+1876,2023-05-21,Internet renewal,42392,PKR,Utilities,Sui Southern Gas,True,True
+1877,2023-07-12,Lunch delivery via Foodpanda,6943,PKR,Food,KFC,False,True
+1878,2023-01-31,Birthday gift,2760,PKR,Other,Miscellaneous,False,False
+1879,2024-01-23,Winter jacket,5967,PKR,Shopping,Outfitters,False,False
+1880,2024-03-06,Dinner with friends,13402,PKR,Food,Meat One,False,True
+1881,2024-03-24,Water tanker,32812,PKR,Utilities,StormFiber,True,True
+1882,2023-09-12,Chicken and veggies,7834,PKR,Food,Chase Up,False,True
+1883,2023-12-21,Eid clothes,857,PKR,Shopping,Local Mall,False,False
+1884,2023-12-22,Monthly salary deposit,213.08,USD,Salary,Freelance Client XYZ,True,False
+1885,2023-10-16,Winter jacket,13196,PKR,Shopping,Daraz,False,False
+1886,2023-06-09,Water tanker (lpg),18079,PKR,Utilities,Sui Southern Gas,True,True
+1887,2023-07-07,Chicken and veggies,7336,PKR,Food,Meat One,False,True
+1888,2023-03-19,Netflix monthly charge,9117,PKR,Subscriptions,LinkedIn Premium,True,False
+1889,2023-11-28,Internet renewal (wifi),18069,PKR,Utilities,WASA,True,True
+1890,2024-02-07,New shoes (store),1570,PKR,Shopping,Local Mall,False,False
+1891,2023-08-28,Dinner with friends (qeema),8024,PKR,Food,McDonalds,False,True
+1892,2023-09-11,Ride to work (rickshaw),7337,PKR,Transport,Shell,False,True
+1893,2023-03-16,Chicken and veggies,2575,PKR,Food,Imtiaz Super Market,False,True
+1894,2023-01-22,Weekend grocery (atta),11040,PKR,Food,Chase Up,False,True
+1895,2023-05-13,Charity donation,12379,PKR,Other,Miscellaneous,False,False
+1896,2023-06-23,Lunch delivery via Foodpanda,5188,PKR,Food,Meat One,False,True
+1897,2023-04-11,Water tanker,42800,PKR,Utilities,Sui Southern Gas,True,True
+1898,2023-11-16,Gas bill for Mar (sui gas),37729,PKR,Utilities,PTCL,True,True
+1899,2023-08-06,Dinner with friends (qeema),6963,PKR,Food,Meat One,False,True
+1900,2023-08-07,Monthly salary deposit,51771,PKR,Salary,Upwork,True,False
+1901,2023-10-17,Chicken and veggies,1077,PKR,Food,Local Sabzi Wala,False,True
+1902,2023-03-23,Dinner with friends,11112,PKR,Food,Meat One,False,True
+1903,2024-01-09,Online shopping on Daraz (store),5401,PKR,Shopping,Khaadi,False,False
+1904,2024-01-11,Upwork withdrawal,73776,PKR,Salary,Upwork,True,False
+1905,2023-03-06,Weekend grocery,1371,PKR,Food,Local Sabzi Wala,False,True
+1906,2023-12-25,Random expense,5273,PKR,Other,Miscellaneous,False,False
+1907,2023-07-09,Dinner with friends,4372,PKR,Food,Local Sabzi Wala,False,True
+1908,2023-08-09,New shoes (store),11930,PKR,Shopping,Outfitters,False,False
+1909,2023-12-09,Eid clothes,9174,PKR,Shopping,Daraz,False,False
+1910,2024-02-23,Lunch delivery via Foodpanda (atta),6297,PKR,Food,McDonalds,False,True
+1911,2024-02-22,Water tanker,32729,PKR,Utilities,K-Electric,True,True
+1912,2023-09-27,Charity donation,1531,PKR,Other,Edhi Foundation,False,False
+1913,2023-06-14,Petrol refill (diesel),11729,PKR,Transport,Total Parco,False,True
+1914,2023-10-28,Lunch delivery via Foodpanda,11974,PKR,Food,McDonalds,False,True
+1915,2023-07-10,Monthly salary deposit,242535,PKR,Salary,Employer A,True,False
+1916,2023-05-05,Chicken and veggies,11000,PKR,Food,Foodpanda,False,True
+1917,2023-12-19,Course registration,36670,PKR,Education,LUMS,True,False
+1918,2023-05-07,Eid clothes,5243,PKR,Shopping,Outfitters,False,False
+1919,2023-05-29,Chicken and veggies,3215,PKR,Food,Chase Up,False,True
+1920,2023-09-08,Eid clothes,2383,PKR,Shopping,Khaadi,False,False
+1921,2024-03-20,Ride to work (rickshaw),5712,PKR,Transport,Total Parco,False,True
+1922,2023-10-14,Online shopping on Daraz (store),11005,PKR,Shopping,J.,False,False
+1923,2023-03-23,Chicken and veggies (daal),11116,PKR,Food,Chase Up,False,True
+1924,2023-01-15,Weekend grocery (daal),4061,PKR,Food,McDonalds,False,True
+1925,2023-01-05,Dinner with friends,8143,PKR,Food,Imtiaz Super Market,False,True
+1926,2023-09-05,Uber to saddar,11912,PKR,Transport,PSO,False,True
+1927,2023-04-11,Netflix monthly charge,9257,PKR,Subscriptions,Gym,True,False
+1928,2023-08-31,Eid clothes (store),14549,PKR,Shopping,Khaadi,False,False
+1929,2023-10-05,Vacation trip airfare,100.62,USD,Travel,Pearl Continental,False,False
+1930,2023-09-24,Freelance project payment,167417,PKR,Salary,Freelance Client XYZ,True,False
+1931,2023-07-29,Freelance project payment,256362,PKR,Salary,Freelance Client XYZ,True,False
+1932,2024-03-21,Petrol refill,2447,PKR,Transport,PSO,False,True
+1933,2023-06-16,Chicken and veggies,14958,PKR,Food,Meat One,False,True
+1934,2023-11-30,Random expense,10774,PKR,Other,Miscellaneous,False,False
+1935,2023-07-01,Freelance project payment,154396,PKR,Salary,Fiverr,True,False
+1936,2023-02-06,Upwork withdrawal,137204,PKR,Salary,Freelance Client XYZ,True,False
+1937,2023-07-01,Uber to saddar,11566,PKR,Transport,PSO,False,True
+1938,2023-06-02,Weekend grocery,6933,PKR,Food,KFC,False,True
+1939,2023-12-16,Petrol refill (rickshaw),14221,PKR,Transport,Total Parco,False,True
+1940,2023-01-02,Monthly salary deposit,190883,PKR,Salary,Employer A,True,False
+1941,2023-05-29,Uber to saddar (bus fare),3610,PKR,Transport,PSO,False,True
+1942,2023-07-22,Monthly electricity bill,26215,PKR,Utilities,Sui Southern Gas,True,True
+1943,2023-01-16,Dinner with friends,1317,PKR,Food,Foodpanda,False,True
+1944,2023-11-20,Doctor consultation (clinic),10834,PKR,Healthcare,Aga Khan Hospital,False,False
+1945,2023-04-30,Lunch delivery via Foodpanda,4898,PKR,Food,Local Sabzi Wala,False,True
+1946,2023-07-08,Random expense,10920,PKR,Other,Miscellaneous,False,False
+1947,2023-02-17,Monthly electricity bill,26255,PKR,Utilities,WASA,True,True
+1948,2023-02-09,Charity donation,6513,PKR,Other,Miscellaneous,False,False
+1949,2023-09-03,Lunch delivery via Foodpanda,3307,PKR,Food,Foodpanda,False,True
+1950,2023-09-14,Dinner with friends (qeema),11633,PKR,Food,Local Sabzi Wala,False,True
+1951,2024-02-05,Monthly salary deposit,116600,PKR,Salary,Freelance Client XYZ,True,False
+1952,2023-02-11,Monthly salary deposit,267695,PKR,Salary,Upwork,True,False
+1953,2023-08-16,Careem daily commute,3141,PKR,Transport,PSO,False,True
+1954,2023-04-12,Dinner with friends,11079,PKR,Food,Foodpanda,False,True
+1955,2023-12-29,Upwork withdrawal,155072,PKR,Salary,Fiverr,True,False
+1956,2023-03-09,Eid clothes (store),8409,PKR,Shopping,Khaadi,False,False
+1957,2023-03-18,Flight to Lahore,7083,PKR,Travel,Serene Air,False,False
+1958,2023-06-09,Netflix monthly charge,4479,PKR,Subscriptions,Netflix,True,False
+1959,2023-06-23,Gas bill for Jan (wifi),35375,PKR,Utilities,Sui Southern Gas,True,True
+1960,2023-12-12,Water tanker,8617,PKR,Utilities,Sui Southern Gas,True,True
+1961,2023-09-27,Blood test lab,8431,PKR,Healthcare,Sehat Kahani,False,False
+1962,2023-01-26,Lunch delivery via Foodpanda,12279,PKR,Food,Foodpanda,False,True
+1963,2023-11-30,Winter jacket,11305,PKR,Shopping,J.,False,False
+1964,2023-07-15,Careem daily commute,2494,PKR,Transport,Careem,False,True
+1965,2023-06-11,Chicken and veggies,9268,PKR,Food,McDonalds,False,True
+1966,2023-01-23,Blood test lab,12815,PKR,Healthcare,Chughtai Lab,False,False
+1967,2024-01-31,Uber to saddar,4027,PKR,Transport,Bykea,False,True
+1968,2023-07-01,Upwork withdrawal,211286,PKR,Salary,Upwork,True,False
+1969,2024-01-01,Textbooks purchase,15031,PKR,Education,IBA,True,False
+1970,2024-03-22,Weekend grocery (atta),1121,PKR,Food,Imtiaz Super Market,False,True
+1971,2023-01-14,Petrol refill,8450,PKR,Transport,Uber,False,True
+1972,2023-05-20,Dinner with friends (atta),14183,PKR,Food,Imtiaz Super Market,False,True
+1973,2023-04-25,Textbooks purchase,24090,PKR,Education,School Fee,True,False
+1974,2023-07-21,Gas bill for Apr,43459,PKR,Utilities,WASA,True,True
+1975,2023-11-09,Flight to Lahore,27956,PKR,Travel,Serene Air,False,False
+1976,2024-02-24,Gas bill for Jan,13428,PKR,Utilities,WASA,True,True
+1977,2023-11-02,Freelance project payment,178105,PKR,Salary,Employer A,True,False
+1978,2023-10-30,Freelance project payment,81526,PKR,Salary,Fiverr,True,False
+1979,2023-02-20,Water tanker,26165,PKR,Utilities,StormFiber,True,True
+1980,2023-05-15,Vacation trip airfare,42277,PKR,Travel,PIA,False,False
+1981,2023-03-27,Gas bill for Mar (wifi),48903,PKR,Utilities,WASA,True,True
+1982,2023-08-08,Freelance project payment,128493,PKR,Salary,Employer A,True,False
+1983,2024-01-23,New shoes,5700,PKR,Shopping,J.,False,False
+1984,2023-02-21,Online shopping on Daraz,4362,PKR,Shopping,J.,False,False
+1985,2023-04-07,Hotel booking in Islamabad,16438,PKR,Travel,Pearl Continental,False,False
+1986,2023-09-23,Weekend grocery (daal),6503,PKR,Food,Foodpanda,False,True
+1987,2023-08-20,Weekend grocery,3744,PKR,Food,Chase Up,False,True
+1988,2023-04-24,Ride to work,4017,PKR,Transport,InDrive,False,True
+1989,2024-03-04,Course registration,46.31,USD,Education,IBA,True,False
+1990,2024-02-17,Gas bill for Jan,32799,PKR,Utilities,Sui Southern Gas,True,True
+1991,2023-08-20,Uber to saddar,3660,PKR,Transport,Bykea,False,True
+1992,2023-03-20,Winter jacket,9025,PKR,Shopping,Daraz,False,False
+1993,2023-04-23,Hotel booking in Islamabad,49059,PKR,Travel,PIA,False,False
+1994,2023-04-25,Weekend grocery,8824,PKR,Food,Meat One,False,True
+1995,2023-11-23,Ride to work (diesel),9703,PKR,Transport,Total Parco,False,True
+1996,2023-03-12,Dinner with friends (qeema),5407,PKR,Food,KFC,False,True
+1997,2023-01-25,Monthly salary deposit,164982,PKR,Salary,Freelance Client XYZ,True,False
+1998,2023-06-02,Course registration,21507,PKR,Education,School Fee,True,False
+1999,2023-03-08,Dinner with friends,8307,PKR,Food,KFC,False,True
+2000,2024-01-08,Lunch delivery via Foodpanda (atta),8007,PKR,Food,Meat One,False,True

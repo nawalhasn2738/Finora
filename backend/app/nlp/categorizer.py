@@ -8,61 +8,57 @@ import spacy
 # Load model once at module load (server startup)
 nlp = spacy.load("en_core_web_sm")
 
-# One category per list of trigger words (lowercase). First match wins.
-CATEGORY_KEYWORDS = {
-    "Utilities": [
-        "oil", "gas", "sui gas", "lpg", "electricity", "water", "internet", "wifi"
-    ],
-    "Transport": [
-        "petrol", "diesel", "fuel", "cng", "filling", "uber", "careem", "rickshaw", "bus fare"
-    ],
-    "Food": [
-        "grocery", "groceries", "sabzi", "qeema", "daal", "vegetables", "atta", "flour", "rice", "chicken"
-    ],
-    "Subscriptions": [
-        "netflix", "spotify", "youtube", "amazon prime", "membership", "subscription", "renewal", "monthly plan"
-    ],
-    "Healthcare": [
-        "doctor", "hospital", "medicine", "pharmacy", "clinic", "checkup", "dawa"
-    ],
-    "Education": [
-        "school", "university", "tuition", "books", "course", "fee", "exam"
-    ],
-    "Shopping": [
-        "eid", "clothes", "shopping", "mall", "store", "amazon", "daraz"
-    ],
-    "Travel": [
-        "flight", "hotel", "visa", "travel", "trip", "tour", "airbnb"
-    ],
-    "Salary": [
-        "salary", "income", "bonus", "freelance", "payment received", "wages"
-    ]
-}
+import os
+import torch
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
+MODEL_DIR = "backend/models/expense_bert"
+LABEL_FILE = "data/processed/label_classes.txt"
+
+# Attempt to load HuggingFace Model
+tokenizer = None
+model = None
+labels_map = {}
+
+# Load labels
+if os.path.exists(LABEL_FILE):
+    with open(LABEL_FILE, "r", encoding="utf-8") as f:
+        for line in f:
+            idx, cls = line.strip().split(":", 1)
+            labels_map[int(idx)] = cls
+
+if os.path.exists(MODEL_DIR):
+    try:
+        tokenizer = AutoTokenizer.from_pretrained(MODEL_DIR)
+        model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIR)
+        model.eval()
+        print("✅ Successfully loaded fine-tuned BERT model for categories.")
+    except Exception as e:
+        print(f"⚠️ Failed to load BERT model: {e}")
+
+# Fallback basic categorizer just in case model is missing or fails
+def fallback_categorize(description: str) -> str:
+    desc_lower = description.lower()
+    if "bill" in desc_lower or "electric" in desc_lower or "gas" in desc_lower: return "Utilities"
+    if "food" in desc_lower or "grocery" in desc_lower or "restaurant" in desc_lower: return "Food"
+    if "fuel" in desc_lower or "uber" in desc_lower or "careem" in desc_lower: return "Transport"
+    if "salary" in desc_lower: return "Salary"
+    return "Other"
 
 def categorize(description: str) -> str:
     """
-    Tokenize description with spaCy and match keywords to a category.
-    Returns 'Other' if no category matches.
+    Transforms the description into a category using the fine-tuned BERT model.
+    Falls back to simple keyword matching if model isn't active.
     """
     if not description or not description.strip():
         return "Other"
         
-    desc_lower = description.strip().lower()
-    
-    # Priority Rules
-    if "bill" in desc_lower:
-        return "Utilities"
-    if "subscription" in desc_lower or "renewal" in desc_lower:
-        return "Subscriptions"
+    if model is None or tokenizer is None or not labels_map:
+        return fallback_categorize(description)
         
-    doc = nlp(desc_lower)
-    token_texts = {t.text.lower() for t in doc}
-    # Also add lemmas for better matching
-    for t in doc:
-        token_texts.add(t.lemma_.lower())
+    with torch.no_grad():
+        inputs = tokenizer(description.strip(), return_tensors="pt", truncation=True, padding=True, max_length=64)
+        outputs = model(**inputs)
+        predicted_idx = outputs.logits.argmax(-1).item()
         
-    for category, keywords in CATEGORY_KEYWORDS.items():
-        if any(kw in token_texts for kw in keywords):
-            return category
-    return "Other"
+    return labels_map.get(predicted_idx, "Other")
