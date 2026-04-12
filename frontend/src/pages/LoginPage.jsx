@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useGoogleLogin } from '@react-oauth/google';
+import { loginUser, registerUser, loginWithGoogle } from '../api/client';
 
 export default function LoginPage() {
   const navigate = useNavigate();
@@ -10,7 +11,7 @@ export default function LoginPage() {
 
   const handleChange = (e) => setFormData({ ...formData, [e.target.name]: e.target.value });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
@@ -19,11 +20,18 @@ export default function LoginPage() {
       return;
     }
 
-    const name = mode === 'signup' ? formData.name || 'New User' : 'Existing User';
-    const email = formData.email || 'user@example.com';
-    
-    localStorage.setItem('finora_user', JSON.stringify({ name, email }));
-    navigate('/home');
+    try {
+      if (mode === 'signup') {
+        const data = await registerUser(formData.name || 'New User', formData.email, formData.password);
+        localStorage.setItem('finora_user', JSON.stringify(data));
+      } else {
+        const data = await loginUser(formData.email, formData.password);
+        localStorage.setItem('finora_user', JSON.stringify(data));
+      }
+      navigate('/home');
+    } catch (err) {
+      setError(err.message || 'Authentication failed. Incorrect email or password.');
+    }
   };
 
   const handleGoogleAuth = useGoogleLogin({
@@ -33,14 +41,11 @@ export default function LoginPage() {
           headers: { Authorization: `Bearer ${tokenResponse.access_token}` },
         }).then(res => res.json());
         
-        localStorage.setItem('finora_user', JSON.stringify({ 
-          name: userInfo.name, 
-          email: userInfo.email,
-          picture: userInfo.picture,
-        }));
+        const data = await loginWithGoogle(userInfo);
+        localStorage.setItem('finora_user', JSON.stringify(data));
         navigate('/home');
       } catch (err) {
-        console.error("Failed to fetch Google user info", err);
+        console.error("Failed to authenticate with Google", err);
         setError("Failed to authenticate with Google.");
       }
     },

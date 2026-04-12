@@ -1,12 +1,28 @@
-export const API_URL = "http://localhost:8000";
+export const API_URL = "http://127.0.0.1:8000";
 
 const fetchWithTimeout = async (url, options = {}, timeoutMs = 8000) => {
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), timeoutMs);
 
+  // Auto-inject JWT token if it exists in local storage
+  const userStr = localStorage.getItem('finora_user');
+  let authHeaders = {};
+  if (userStr) {
+     try {
+       const user = JSON.parse(userStr);
+       if (user.access_token) {
+         authHeaders["Authorization"] = `Bearer ${user.access_token}`;
+       }
+     } catch(e) {}
+  }
+
   try {
     const response = await fetch(url, {
       ...options,
+      headers: {
+        ...authHeaders,
+        ...(options.headers || {})
+      },
       signal: controller.signal
     });
     clearTimeout(id);
@@ -34,6 +50,33 @@ const handleResponse = async (response) => {
   return response.json();
 };
 
+export const loginUser = async (email, password) => {
+  const response = await fetchWithTimeout(`${API_URL}/auth/login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email, password }),
+  });
+  return handleResponse(response);
+};
+
+export const registerUser = async (name, email, password) => {
+  const response = await fetchWithTimeout(`${API_URL}/auth/register`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name, email, password }),
+  });
+  return handleResponse(response);
+};
+
+export const loginWithGoogle = async (googlePayload) => {
+  const response = await fetchWithTimeout(`${API_URL}/auth/google`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(googlePayload),
+  });
+  return handleResponse(response);
+};
+
 export const addExpense = async (amount, description) => {
   const response = await fetchWithTimeout(`${API_URL}/expenses`, {
     method: "POST",
@@ -58,4 +101,20 @@ export const getStats = async () => {
 export const getForecasts = async (months = 3) => {
   const response = await fetchWithTimeout(`${API_URL}/forecasts?months=${months}`);
   return handleResponse(response);
+};
+
+export const getBudget = async () => {
+  const response = await fetchWithTimeout(`${API_URL}/expenses/budget`);
+  return handleResponse(response);
+};
+
+export const deleteExpense = async (id) => {
+  const response = await fetchWithTimeout(`${API_URL}/expenses/${id}`, {
+    method: "DELETE"
+  });
+  // 204 No Content is normally returned, so we shouldn't strictly require json()
+  if (!response.ok) {
+    throw new Error("Failed to delete expense");
+  }
+  return true;
 };

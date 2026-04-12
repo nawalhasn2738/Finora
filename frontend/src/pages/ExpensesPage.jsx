@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import AddExpenseForm from '../components/AddExpenseForm';
-import { getExpenses } from '../api/client';
+import { getExpenses, deleteExpense } from '../api/client';
 import { CategoryIcon } from '../components/ExpenseList';
-import { RefreshCw, Sun, TrendingUp, DollarSign } from 'lucide-react';
+import { RefreshCw, Sun, TrendingUp, DollarSign, Trash2 } from 'lucide-react';
 
 export default function ExpensesPage() {
   const [expenses, setExpenses] = useState([]);
@@ -25,6 +25,17 @@ export default function ExpensesPage() {
   useEffect(() => {
     loadExpenses();
   }, []);
+
+  const handleDelete = async (id) => {
+    if (window.confirm("Are you sure you want to delete this expense?")) {
+      try {
+        await deleteExpense(id);
+        setExpenses(prev => prev.filter(e => e.id !== id));
+      } catch (err) {
+        alert("Failed to delete expense");
+      }
+    }
+  };
 
   const getCategoryTheme = (cat) => {
     const map = {
@@ -107,8 +118,18 @@ export default function ExpensesPage() {
                   <div style={{ fontWeight: '700', fontSize: '1.1rem', color: 'var(--text)' }}>
                     Rs. {parseFloat(expense.amount).toLocaleString()}
                   </div>
-                  <div className="pill" style={{ background: theme.bg, color: 'white', fontSize: '0.75rem', fontWeight: 'bold' }}>
-                    {expense.category || 'Other'}
+                  <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
+                    <div className="pill" style={{ background: theme.bg, color: 'white', fontSize: '0.75rem', fontWeight: 'bold' }}>
+                      {expense.category || 'Other'}
+                    </div>
+                    <div 
+                      onClick={() => handleDelete(expense.id)}
+                      style={{ padding: '0.2rem', cursor: 'pointer', opacity: 0.7, transition: 'opacity 0.2s', display: 'flex', alignItems: 'center' }}
+                      onMouseOver={(e) => e.currentTarget.style.opacity = 1}
+                      onMouseOut={(e) => e.currentTarget.style.opacity = 0.7}
+                    >
+                      <Trash2 size={18} color="var(--danger)" />
+                    </div>
                   </div>
                 </div>
               </div>
