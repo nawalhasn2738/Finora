@@ -1,0 +1,10 @@
+0:Education
+1:Food
+2:Healthcare
+3:Other
+4:Salary
+5:Shopping
+6:Subscriptions
+7:Transport
+8:Travel
+9:Utilities

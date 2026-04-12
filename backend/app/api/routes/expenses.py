@@ -12,6 +12,9 @@ from app.nlp import categorize, is_recurring, extract_insights
 from sqlalchemy import func
 import logging
 
+from app.currency_converter import normalize_to_pkr
+from app.nlp.anomaly_detector import detect_anomaly
+
 logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/expenses", tags=["expenses"])
@@ -21,9 +24,11 @@ router = APIRouter(prefix="/expenses", tags=["expenses"])
 def create_expense(payload: ExpenseCreate, db: Session = Depends(get_db)):
     """
     Create an expense from amount and description, then enrich with NLP:
-    category, is_recurring, is_seasonal, is_inflation_sensitive, currency_flagged.
+    category, is_recurring, is_seasonal, is_inflation_sensitive, currency_flagged, is_anomaly.
     """
-    expense = Expense(amount=payload.amount, description=payload.description)
+    # Standardize foreign currencies if required
+    normalized_amount = normalize_to_pkr(payload.amount, payload.currency)
+    expense = Expense(amount=normalized_amount, description=payload.description)
     db.add(expense)
     db.commit()
     db.refresh(expense)
@@ -36,6 +41,12 @@ def create_expense(payload: ExpenseCreate, db: Session = Depends(get_db)):
         expense.is_seasonal = insights.get("is_seasonal", False)
         expense.is_inflation_sensitive = insights.get("is_inflation_sensitive", False)
         expense.currency_flagged = insights.get("currency_flagged", False)
+        
+        # Compute Anomaly
+        category_encoded_map = {"Education": 0, "Food": 1, "Healthcare": 2, "Other": 3, "Salary": 4, "Shopping": 5, "Subscriptions": 6, "Transport": 7, "Travel": 8, "Utilities": 9}
+        cat_int = category_encoded_map.get(expense.category, 3)
+        expense.is_anomaly = detect_anomaly(cat_int, expense.amount)
+        
     except Exception as e:
         print(f"NLP processing failed for expense ID {expense.id}: {e}")
         expense.category = "Other"
@@ -43,6 +54,7 @@ def create_expense(payload: ExpenseCreate, db: Session = Depends(get_db)):
         expense.is_seasonal = False
         expense.is_inflation_sensitive = False
         expense.currency_flagged = False
+        expense.is_anomaly = False
         
     db.commit()
     db.refresh(expense)
@@ -55,6 +67,28 @@ def list_expenses(db: Session = Depends(get_db)):
     result = db.execute(select(Expense).order_by(Expense.date.desc()))
     return list(result.scalars().all())
 
+@router.get("/budget")
+def get_budget(db: Session = Depends(get_db)):
+    """Return strict budgeting boundaries."""
+    from datetime import datetime
+    now = datetime.now()
+    this_month_start = datetime(now.year, now.month, 1)
+    
+    this_month_amount = db.scalar(
+        select(func.sum(Expense.amount))
+        .where(Expense.date >= this_month_start)
+    ) or 0.0
+
+    # Hardcoded limits for proactive limits tracking
+    total_budget = 100000.0
+    spent = float(this_month_amount)
+    
+    return {
+        "budget_limit": total_budget,
+        "spent_this_month": spent,
+        "remaining": max(0.0, total_budget - spent),
+        "utilization_percentage": round((spent / total_budget) * 100, 2)
+    }
 
 @router.get("/stats")
 def get_expenses_stats(db: Session = Depends(get_db)):

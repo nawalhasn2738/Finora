@@ -9,9 +9,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.data.db import Base, engine
-from app.models import expense  # noqa: F401 — register models with Base
+from app.models import expense  # noqa: F401
+from app.models import user     # noqa: F401 -- register User w/ Base
 from app.api.routes import expenses as expenses_router
 from app.api.routes import forecasts as forecasts_router
+from app.api.routes import auth as auth_router
 
 
 @asynccontextmanager
@@ -34,8 +36,12 @@ app.add_middleware(
 
 app.include_router(expenses_router.router)
 app.include_router(forecasts_router.router)
+app.include_router(auth_router.router)
 
 
 @app.get("/health")
 def health():
     return {"status": "ok", "app": "Finora", "version": "1.0.0"}
+
+# Remote Database Initialized (Pooler Bound)
+# AI Natural Language Engine Deployed Natively

@@ -26,6 +26,7 @@ class Expense(Base):
     is_seasonal: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     is_inflation_sensitive: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     currency_flagged: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_anomaly: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     date: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, nullable=False)
 
     def __repr__(self) -> str:
@@ -36,9 +37,10 @@ class Expense(Base):
 
 
 class ExpenseCreate(BaseModel):
-    """Payload for creating an expense (amount + description)."""
+    """Payload for creating an expense (amount + description + currency)."""
     amount: float
     description: str
+    currency: Optional[str] = "PKR"
 
 
 class ExpenseOut(BaseModel):
@@ -53,4 +55,5 @@ class ExpenseOut(BaseModel):
     is_seasonal: bool = False
     is_inflation_sensitive: bool = False
     currency_flagged: bool = False
+    is_anomaly: bool = False
     date: datetime
