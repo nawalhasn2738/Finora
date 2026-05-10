@@ -103,6 +103,11 @@ export const getForecasts = async (months = 3) => {
   return handleResponse(response);
 };
 
+export const getShortTermForecast = async (source = "synthetic") => {
+  const response = await fetchWithTimeout(`${API_URL}/forecasts/short-term?source=${source}`);
+  return handleResponse(response);
+};
+
 export const getBudget = async () => {
   const response = await fetchWithTimeout(`${API_URL}/expenses/budget`);
   return handleResponse(response);

@@ -1,11 +1,14 @@
 import { useState, useEffect } from 'react';
-import { getForecasts } from '../api/client';
+import { getForecasts, getShortTermForecast } from '../api/client';
 
 export default function ForecastPage() {
     const [forecastData, setForecastData] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
     const [monthsParam, setMonthsParam] = useState(3);
+    const [shortTerm, setShortTerm] = useState(null);
+    const [shortTermError, setShortTermError] = useState(null);
+    const [shortTermSource, setShortTermSource] = useState('synthetic');
 
     useEffect(() => {
         const fetchForecasts = async () => {
@@ -26,6 +29,26 @@ export default function ForecastPage() {
         };
         fetchForecasts();
     }, [monthsParam]);
+
+    useEffect(() => {
+        const fetchShortTerm = async () => {
+            try {
+                setShortTermError(null);
+                const data = await getShortTermForecast(shortTermSource);
+                if (data.error === "not_enough_data") {
+                    setShortTermError(data.message || "Need at least 3 months of expense data.");
+                    setShortTerm(null);
+                } else {
+                    setShortTerm(data);
+                }
+            } catch (err) {
+                console.error("Short-term forecast fetch failed:", err);
+                setShortTermError(err.message || 'Could not load short-term forecast');
+                setShortTerm(null);
+            }
+        };
+        fetchShortTerm();
+    }, [shortTermSource]);
 
     const getCategoryTheme = (cat) => {
         const map = {
@@ -106,6 +129,135 @@ export default function ForecastPage() {
                             </div>
                         </div>
 
+                    </div>
+
+                    {/* Next Month (3-Month Pattern) section */}
+                    <div className="card" style={{ marginTop: '1rem', padding: '1.25rem' }}>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                            <div>
+                                <h3 style={{ fontSize: '1rem', fontWeight: '600', margin: 0 }}>Next Month (3-Month Pattern)</h3>
+                                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
+                                    {shortTerm
+                                        ? `Window ${shortTerm.window.join(' → ')} → Predict ${shortTerm.predicted_for}`
+                                        : 'Predicting next month from recent 3 months'}
+                                </div>
+                            </div>
+                            <select
+                                value={shortTermSource}
+                                onChange={(e) => setShortTermSource(e.target.value)}
+                                style={{ width: 'auto', padding: '0.4rem 0.8rem', borderRadius: 'var(--radius-pill)', fontWeight: '600', fontSize: '0.8rem' }}
+                            >
+                                <option value="synthetic">Dataset (synthetic)</option>
+                                <option value="db">Live DB</option>
+                            </select>
+                        </div>
+
+                        {shortTermError ? (
+                            <div style={{ padding: '1rem', color: 'var(--text-muted)' }}>{shortTermError}</div>
+                        ) : !shortTerm ? (
+                            <div style={{ padding: '1rem', color: 'var(--text-muted)' }}>Loading…</div>
+                        ) : (
+                            <>
+                                <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.5rem', marginBottom: '1rem' }}>
+                                    <div style={{ fontSize: '2rem', fontWeight: '700' }}>
+                                        Rs. {shortTerm.scenarios.likely.total.toLocaleString()}
+                                    </div>
+                                    <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+                                        likely · best Rs. {shortTerm.scenarios.best.total.toLocaleString()} · worst Rs. {shortTerm.scenarios.worst.total.toLocaleString()}
+                                    </div>
+                                </div>
+
+                                {(() => {
+                                    const hist = shortTerm.monthly_history || [];
+                                    if (hist.length < 2) return null;
+                                    const W = 400, H = 200, PAD_X = 40, PAD_Y = 30;
+                                    const innerW = W - PAD_X * 2;
+                                    const innerH = H - PAD_Y * 2;
+                                    const totals = hist.map((p) => p.total);
+                                    const maxV = Math.max(...totals, 1);
+                                    const minV = Math.min(...totals, 0);
+                                    const span = maxV - minV || 1;
+                                    const xs = hist.map((_, i) => PAD_X + (innerW * i) / (hist.length - 1));
+                                    const ys = hist.map((p) => PAD_Y + innerH - ((p.total - minV) / span) * innerH);
+                                    const lastActualIdx = hist.findIndex((p) => p.predicted);
+                                    const splitIdx = lastActualIdx === -1 ? hist.length - 1 : lastActualIdx;
+                                    const solidPath = xs.slice(0, splitIdx + 1).map((x, i) => `${i === 0 ? 'M' : 'L'} ${x} ${ys[i]}`).join(' ');
+                                    const dashedPath = `M ${xs[splitIdx]} ${ys[splitIdx]} L ${xs[splitIdx + 1] ?? xs[splitIdx]} ${ys[splitIdx + 1] ?? ys[splitIdx]}`;
+                                    return (
+                                        <svg viewBox={`0 0 ${W} ${H}`} width="100%" height="200" style={{ overflow: 'visible' }}>
+                                            <defs>
+                                                <linearGradient id="stHistGrad" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stopColor="var(--primary)" stopOpacity="0.3" />
+                                                    <stop offset="100%" stopColor="var(--primary)" stopOpacity="0" />
+                                                </linearGradient>
+                                            </defs>
+                                            {/* Gridline at zero/min */}
+                                            <line x1={PAD_X} y1={PAD_Y + innerH} x2={W - PAD_X} y2={PAD_Y + innerH} stroke="var(--border)" strokeWidth="1" />
+                                            {/* Area under solid */}
+                                            <path
+                                                d={`${solidPath} L ${xs[splitIdx]} ${PAD_Y + innerH} L ${xs[0]} ${PAD_Y + innerH} Z`}
+                                                fill="url(#stHistGrad)"
+                                            />
+                                            {/* Solid actuals */}
+                                            <path d={solidPath} fill="none" stroke="var(--primary)" strokeWidth="3" />
+                                            {/* Dashed predicted segment */}
+                                            {hist[splitIdx + 1] && (
+                                                <path d={dashedPath} fill="none" stroke="var(--accent)" strokeWidth="3" strokeDasharray="6 5" />
+                                            )}
+                                            {/* Dots + labels */}
+                                            {hist.map((p, i) => (
+                                                <g key={p.month}>
+                                                    <circle
+                                                        cx={xs[i]}
+                                                        cy={ys[i]}
+                                                        r="5"
+                                                        fill={p.predicted ? 'var(--accent)' : 'var(--primary)'}
+                                                        stroke="white"
+                                                        strokeWidth="2"
+                                                    />
+                                                    <text x={xs[i]} y={H - 8} textAnchor="middle" fontSize="11" fill="var(--text-muted)">
+                                                        {p.month}
+                                                    </text>
+                                                    <text x={xs[i]} y={ys[i] - 10} textAnchor="middle" fontSize="10" fontWeight="600" fill={p.predicted ? 'var(--accent)' : 'var(--text)'}>
+                                                        {p.total >= 1000 ? `${Math.round(p.total / 1000)}k` : p.total.toFixed(0)}
+                                                    </text>
+                                                </g>
+                                            ))}
+                                        </svg>
+                                    );
+                                })()}
+
+                                <h4 style={{ fontSize: '0.85rem', fontWeight: '600', margin: '1rem 0 0.5rem' }}>Per-category prediction</h4>
+                                <div style={{ display: 'flex', flexDirection: 'column' }}>
+                                    {Object.entries(shortTerm.scenarios.likely.by_category)
+                                        .sort((a, b) => b[1] - a[1])
+                                        .map(([cat, amount], i, arr) => {
+                                            const theme = getCategoryTheme(cat);
+                                            return (
+                                                <div key={cat} style={{
+                                                    display: 'flex',
+                                                    justifyContent: 'space-between',
+                                                    padding: '0.6rem 0.8rem',
+                                                    borderLeft: `4px solid ${theme.color}`,
+                                                    borderBottom: i < arr.length - 1 ? '1px solid var(--border)' : 'none',
+                                                    fontSize: '0.9rem'
+                                                }}>
+                                                    <span style={{ textTransform: 'capitalize' }}>{cat || 'Other'}</span>
+                                                    <span style={{ fontWeight: '600' }}>Rs. {amount.toLocaleString()}</span>
+                                                </div>
+                                            );
+                                        })}
+                                </div>
+
+                                {shortTerm.warnings && shortTerm.warnings.length > 0 && (
+                                    <div style={{ marginTop: '1rem', display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
+                                        {shortTerm.warnings.map((w, i) => (
+                                            <div key={i} style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>• {w}</div>
+                                        ))}
+                                    </div>
+                                )}
+                            </>
+                        )}
                     </div>
 
                     {/* NEW: ARIMA+LSTM Forecasting Spline Chart */}
